@@ -14,5 +14,6 @@ venv/
 outputs/
 results/
 checkpoints/
+!setup/checkpoints/
 third_party/
 wandb/
