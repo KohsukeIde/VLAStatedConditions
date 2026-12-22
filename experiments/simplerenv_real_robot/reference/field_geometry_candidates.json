@@ -1,0 +1,7947 @@
+{
+  "cells": [
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_-001_ky_-001",
+      "class": "interstitial",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.515388203202,
+      "d_c_min": 0.515388203202,
+      "lattice_index": [
+        -1,
+        -1
+      ],
+      "omega": 0.84765625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1846875,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1846875,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1846875,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.1271875,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.1271875,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.1271875,
+            0.255
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 0.446339276784,
+      "shift_vector_xy_m": [
+        -0.0071875,
+        -0.055
+      ],
+      "taint_clearance_normalized": 0.543070499206,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 5
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_-001_ky_+001",
+      "class": "interstitial",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.515388203202,
+      "d_c_min": 0.515388203202,
+      "lattice_index": [
+        -1,
+        1
+      ],
+      "omega": 0.84765625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1846875,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1846875,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1846875,
+            0.365
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.1271875,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.1271875,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.1271875,
+            0.365
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 0.446339276784,
+      "shift_vector_xy_m": [
+        -0.0071875,
+        0.055
+      ],
+      "taint_clearance_normalized": 0.543070499206,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 6
+    },
+    {
+      "axis_class": "y_shift",
+      "cell_id": "kx_+000_ky_-001",
+      "class": "interstitial",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.5,
+      "d_c_min": 0.5,
+      "lattice_index": [
+        0,
+        -1
+      ],
+      "omega": 0.875,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.5,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1775,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.5,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1775,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.5,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1775,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.5,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.12,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.5,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.12,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.5,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.12,
+            0.255
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 0.433012701892,
+      "shift_vector_xy_m": [
+        0.0,
+        -0.055
+      ],
+      "taint_clearance_normalized": 0.507505109997,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 2
+    },
+    {
+      "axis_class": "y_shift",
+      "cell_id": "kx_+000_ky_+001",
+      "class": "interstitial",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.5,
+      "d_c_min": 0.5,
+      "lattice_index": [
+        0,
+        1
+      ],
+      "omega": 0.875,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.5,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1775,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.5,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1775,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.5,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1775,
+            0.365
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.5,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.12,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.5,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.12,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.5,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.12,
+            0.365
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 0.433012701892,
+      "shift_vector_xy_m": [
+        0.0,
+        0.055
+      ],
+      "taint_clearance_normalized": 0.507505109997,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 9
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+009_ky_-002",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.625,
+      "d_c_min": 0.125,
+      "lattice_index": [
+        9,
+        -2
+      ],
+      "omega": 0.5390625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.125,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1128125,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.125,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1128125,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.125,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1128125,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.125,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0553125,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.125,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0553125,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.125,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0553125,
+            0.2
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.303540850913,
+      "shift_vector_xy_m": [
+        0.0646875,
+        -0.11
+      ],
+      "taint_clearance_normalized": 0.038043478261,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+009_ky_-001",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.873247714213,
+      "d_c_min": 0.515388203202,
+      "lattice_index": [
+        9,
+        -1
+      ],
+      "omega": 0.62890625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1128125,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1128125,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1128125,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.231107225225,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0553125,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.231107225225,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0553125,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.231107225225,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0553125,
+            0.255
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.066170131827,
+      "shift_vector_xy_m": [
+        0.0646875,
+        -0.055
+      ],
+      "taint_clearance_normalized": 0.501445217584,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 10
+    },
+    {
+      "axis_class": "x_shift",
+      "cell_id": "kx_+009_ky_+000",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.625,
+      "d_c_min": 0.125,
+      "lattice_index": [
+        9,
+        0
+      ],
+      "omega": 0.71875,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.125,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1128125,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.125,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1128125,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.125,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1128125,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.125,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0553125,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.125,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0553125,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.125,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0553125,
+            0.31
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 0.974278579257,
+      "shift_vector_xy_m": [
+        0.0646875,
+        0.0
+      ],
+      "taint_clearance_normalized": 0.038043478261,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+009_ky_+001",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.873247714213,
+      "d_c_min": 0.515388203202,
+      "lattice_index": [
+        9,
+        1
+      ],
+      "omega": 0.62890625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1128125,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1128125,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1128125,
+            0.365
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.231107225225,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0553125,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.231107225225,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0553125,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.231107225225,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0553125,
+            0.365
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.066170131827,
+      "shift_vector_xy_m": [
+        0.0646875,
+        0.055
+      ],
+      "taint_clearance_normalized": 0.501445217584,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 11
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+009_ky_+002",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.625,
+      "d_c_min": 0.125,
+      "lattice_index": [
+        9,
+        2
+      ],
+      "omega": 0.5390625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.125,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1128125,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.125,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1128125,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.125,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1128125,
+            0.42
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.125,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0553125,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.125,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0553125,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.125,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0553125,
+            0.42
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.303540850913,
+      "shift_vector_xy_m": [
+        0.0646875,
+        0.11
+      ],
+      "taint_clearance_normalized": 0.038043478261,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+010_ky_-002",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.75,
+      "d_c_min": 0.25,
+      "lattice_index": [
+        10,
+        -2
+      ],
+      "omega": 0.515625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.25,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.105625,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.25,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.105625,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.25,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.105625,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.25,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.048125,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.25,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.048125,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.25,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.048125,
+            0.2
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.386317063301,
+      "shift_vector_xy_m": [
+        0.071875,
+        -0.11
+      ],
+      "taint_clearance_normalized": 0.163043478261,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+010_ky_-001",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.952654098079,
+      "d_c_min": 0.559016994375,
+      "lattice_index": [
+        10,
+        -1
+      ],
+      "omega": 0.6015625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.105625,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.105625,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.105625,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.346291201784,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.048125,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.346291201784,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.048125,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.346291201784,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.048125,
+            0.255
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.165922381636,
+      "shift_vector_xy_m": [
+        0.071875,
+        -0.055
+      ],
+      "taint_clearance_normalized": 0.52591175667,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 7
+    },
+    {
+      "axis_class": "x_shift",
+      "cell_id": "kx_+010_ky_+000",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.75,
+      "d_c_min": 0.25,
+      "lattice_index": [
+        10,
+        0
+      ],
+      "omega": 0.6875,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.25,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.105625,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.25,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.105625,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.25,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.105625,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.25,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.048125,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.25,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.048125,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.25,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.048125,
+            0.31
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.082531754731,
+      "shift_vector_xy_m": [
+        0.071875,
+        0.0
+      ],
+      "taint_clearance_normalized": 0.163043478261,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+010_ky_+001",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.952654098079,
+      "d_c_min": 0.559016994375,
+      "lattice_index": [
+        10,
+        1
+      ],
+      "omega": 0.6015625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.105625,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.105625,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.105625,
+            0.365
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.346291201784,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.048125,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.346291201784,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.048125,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.346291201784,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.048125,
+            0.365
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.165922381636,
+      "shift_vector_xy_m": [
+        0.071875,
+        0.055
+      ],
+      "taint_clearance_normalized": 0.52591175667,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 8
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+010_ky_+002",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.75,
+      "d_c_min": 0.25,
+      "lattice_index": [
+        10,
+        2
+      ],
+      "omega": 0.515625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.25,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.105625,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.25,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.105625,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.25,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.105625,
+            0.42
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.25,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.048125,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.25,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.048125,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.25,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.048125,
+            0.42
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.386317063301,
+      "shift_vector_xy_m": [
+        0.071875,
+        0.11
+      ],
+      "taint_clearance_normalized": 0.163043478261,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+011_ky_-002",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.875,
+      "d_c_min": 0.375,
+      "lattice_index": [
+        11,
+        -2
+      ],
+      "omega": 0.4921875,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.375,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.0984375,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.375,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.0984375,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.375,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.0984375,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.375,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0409375,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.375,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0409375,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.375,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0409375,
+            0.2
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.472402373674,
+      "shift_vector_xy_m": [
+        0.0790625,
+        -0.11
+      ],
+      "taint_clearance_normalized": 0.288043478261,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 12
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+011_ky_-001",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 1.04404374442,
+      "d_c_min": 0.625,
+      "lattice_index": [
+        11,
+        -1
+      ],
+      "omega": 0.57421875,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.625,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.0984375,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.625,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.0984375,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.625,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.0984375,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.46308748884,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0409375,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.46308748884,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0409375,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.46308748884,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0409375,
+            0.255
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.267070933295,
+      "shift_vector_xy_m": [
+        0.0790625,
+        -0.055
+      ],
+      "taint_clearance_normalized": 0.577034700316,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 1
+    },
+    {
+      "axis_class": "x_shift",
+      "cell_id": "kx_+011_ky_+000",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.875,
+      "d_c_min": 0.375,
+      "lattice_index": [
+        11,
+        0
+      ],
+      "omega": 0.65625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.375,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.0984375,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.375,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.0984375,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.375,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.0984375,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.375,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0409375,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.375,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0409375,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.375,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0409375,
+            0.31
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.190784930204,
+      "shift_vector_xy_m": [
+        0.0790625,
+        0.0
+      ],
+      "taint_clearance_normalized": 0.288043478261,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 3
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+011_ky_+001",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 1.04404374442,
+      "d_c_min": 0.625,
+      "lattice_index": [
+        11,
+        1
+      ],
+      "omega": 0.57421875,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.625,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.0984375,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.625,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.0984375,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.625,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.0984375,
+            0.365
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.46308748884,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0409375,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.46308748884,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0409375,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.46308748884,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0409375,
+            0.365
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.267070933295,
+      "shift_vector_xy_m": [
+        0.0790625,
+        0.055
+      ],
+      "taint_clearance_normalized": 0.577034700316,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 4
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+011_ky_+002",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.875,
+      "d_c_min": 0.375,
+      "lattice_index": [
+        11,
+        2
+      ],
+      "omega": 0.4921875,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.375,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.0984375,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.375,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.0984375,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.375,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.0984375,
+            0.42
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.375,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0409375,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.375,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0409375,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.375,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0409375,
+            0.42
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.472402373674,
+      "shift_vector_xy_m": [
+        0.0790625,
+        0.11
+      ],
+      "taint_clearance_normalized": 0.288043478261,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 13
+    }
+  ],
+  "config": {
+    "base_subgrid": {
+      "official_column_indices": [
+        3,
+        4
+      ],
+      "official_row_indices": [
+        1,
+        2,
+        3
+      ],
+      "pairing": "rigid_translation_preserved",
+      "points_xy_m": [
+        [
+          -0.1775,
+          0.09
+        ],
+        [
+          -0.1775,
+          0.2
+        ],
+        [
+          -0.1775,
+          0.31
+        ],
+        [
+          -0.12,
+          0.09
+        ],
+        [
+          -0.12,
+          0.2
+        ],
+        [
+          -0.12,
+          0.31
+        ]
+      ]
+    },
+    "classification": {
+      "bbox_boundary_is_inside": true,
+      "extrapolative": "all_six_points_outside_official_bbox",
+      "interstitial": "all_six_points_inside_official_hull_and_each_d_c_at_least_floor",
+      "interstitial_d_c_floor": 0.45,
+      "mixed": "rejected_otherwise"
+    },
+    "determinism": {
+      "clock_metadata": "none",
+      "json_sort_keys": true,
+      "randomness": "none"
+    },
+    "distance_field": {
+      "band_boundary_convention": "NEAR_le_1.5_MID_le_3.5_FAR_gt_3.5; values below the nominal 0.5 near edge remain NEAR rather than creating a post-hoc band",
+      "bands": {
+        "FAR": [
+          3.5,
+          null
+        ],
+        "MID": [
+          1.5,
+          3.5
+        ],
+        "NEAR": [
+          0.0,
+          1.5
+        ]
+      },
+      "cell_band_statistic": "mean_of_six_point_d_c_values",
+      "definition": "min_c_norm_diag_dx_dy_inverse_p_minus_c",
+      "nominal_near_range_from_task": [
+        0.5,
+        1.5
+      ],
+      "normalizer_xy_m": [
+        0.0575,
+        0.11
+      ]
+    },
+    "frustum_evidence_constraint": {
+      "evidence": "cluster_reset_only_geometry_job_2057935",
+      "handling": "all_six_candidate_points_must_lie_inside_inclusively",
+      "shifted_y_window_m": [
+        -0.02,
+        0.42
+      ]
+    },
+    "lattice": {
+      "admissible_shift_bounds_xy_m": [
+        -0.0125,
+        0.08,
+        -0.11,
+        0.11
+      ],
+      "enumerated_index_bounds": [
+        [
+          -1,
+          11
+        ],
+        [
+          -2,
+          2
+        ]
+      ],
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "rationale": "eighth-spacing x resolves the narrow declared reach strip; half-spacing y gives distinct 5.5 cm bands inside the measured frustum window; selection remains geometry-only",
+      "spacing_divisors_xy": [
+        8,
+        2
+      ],
+      "step_xy_m": [
+        0.0071875,
+        0.055
+      ]
+    },
+    "official_support": {
+      "bbox_xy_m": [
+        -0.35,
+        -0.12,
+        -0.02,
+        0.42
+      ],
+      "definition": "discrete_25_point_grid",
+      "spacing_xy_m": [
+        0.0575,
+        0.11
+      ],
+      "x_m": [
+        -0.35,
+        -0.2925,
+        -0.235,
+        -0.1775,
+        -0.12
+      ],
+      "y_m": [
+        -0.02,
+        0.09,
+        0.2,
+        0.31,
+        0.42
+      ]
+    },
+    "ranking": {
+      "algorithm": "deterministic_greedy_lexicographic_coverage",
+      "axis_classes": [
+        "x_shift",
+        "y_shift",
+        "diagonal"
+      ],
+      "criteria": [
+        "new_class_with_extrapolative_first",
+        "new_d_c_mean_band",
+        "new_extrapolative_y_shift_sign_band",
+        "new_axis_class",
+        "maximum_minimum_normalized_clearance_from_tainted_positions",
+        "larger_d_c_mean_tiebreak",
+        "lattice_enumeration_order_final_tiebreak"
+      ],
+      "extrapolative_y_shift_sign_bands": [
+        "negative",
+        "zero",
+        "positive"
+      ],
+      "tainted_cells_ranked": false
+    },
+    "reach_domain_xy_m": [
+      -0.19,
+      -0.04,
+      -0.05,
+      0.45
+    ],
+    "rho_omega": {
+      "omega": "product_max_0_1_minus_abs_shift_divided_by_bbox_width",
+      "rho": "norm_l2_of_shift_divided_by_sigma",
+      "sigma_xy_m": [
+        0.066395280957,
+        0.127017059222
+      ]
+    },
+    "robot_base_xy_m": [
+      0.35,
+      0.2
+    ],
+    "taint": {
+      "distance_normalizer_xy_m": [
+        0.0575,
+        0.11
+      ],
+      "exact_shift_vectors_xy_m": [
+        [
+          0.235,
+          0.0
+        ],
+        [
+          0.0625,
+          0.44
+        ],
+        [
+          -0.24,
+          0.0
+        ]
+      ],
+      "handling": "emit_with_tainted_true_exclude_from_validation_rank",
+      "normalized_radius": 0.25,
+      "positions_xy_m": [
+        [
+          -0.115,
+          -0.02
+        ],
+        [
+          -0.115,
+          0.2
+        ],
+        [
+          -0.115,
+          0.42
+        ],
+        [
+          -0.0575,
+          -0.02
+        ],
+        [
+          -0.0575,
+          0.2
+        ],
+        [
+          -0.0575,
+          0.42
+        ]
+      ]
+    }
+  },
+  "generator": "build_field_geometry.py",
+  "ranked_validation_cells": [
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+011_ky_-001",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 1.04404374442,
+      "d_c_min": 0.625,
+      "lattice_index": [
+        11,
+        -1
+      ],
+      "omega": 0.57421875,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.625,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.0984375,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.625,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.0984375,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.625,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.0984375,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.46308748884,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0409375,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.46308748884,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0409375,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.46308748884,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0409375,
+            0.255
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.267070933295,
+      "shift_vector_xy_m": [
+        0.0790625,
+        -0.055
+      ],
+      "taint_clearance_normalized": 0.577034700316,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 1
+    },
+    {
+      "axis_class": "y_shift",
+      "cell_id": "kx_+000_ky_-001",
+      "class": "interstitial",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.5,
+      "d_c_min": 0.5,
+      "lattice_index": [
+        0,
+        -1
+      ],
+      "omega": 0.875,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.5,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1775,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.5,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1775,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.5,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1775,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.5,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.12,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.5,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.12,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.5,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.12,
+            0.255
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 0.433012701892,
+      "shift_vector_xy_m": [
+        0.0,
+        -0.055
+      ],
+      "taint_clearance_normalized": 0.507505109997,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 2
+    },
+    {
+      "axis_class": "x_shift",
+      "cell_id": "kx_+011_ky_+000",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.875,
+      "d_c_min": 0.375,
+      "lattice_index": [
+        11,
+        0
+      ],
+      "omega": 0.65625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.375,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.0984375,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.375,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.0984375,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.375,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.0984375,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.375,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0409375,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.375,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0409375,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.375,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0409375,
+            0.31
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.190784930204,
+      "shift_vector_xy_m": [
+        0.0790625,
+        0.0
+      ],
+      "taint_clearance_normalized": 0.288043478261,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 3
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+011_ky_+001",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 1.04404374442,
+      "d_c_min": 0.625,
+      "lattice_index": [
+        11,
+        1
+      ],
+      "omega": 0.57421875,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.625,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.0984375,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.625,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.0984375,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.625,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.0984375,
+            0.365
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.46308748884,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0409375,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.46308748884,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0409375,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.46308748884,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0409375,
+            0.365
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.267070933295,
+      "shift_vector_xy_m": [
+        0.0790625,
+        0.055
+      ],
+      "taint_clearance_normalized": 0.577034700316,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 4
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_-001_ky_-001",
+      "class": "interstitial",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.515388203202,
+      "d_c_min": 0.515388203202,
+      "lattice_index": [
+        -1,
+        -1
+      ],
+      "omega": 0.84765625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1846875,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1846875,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1846875,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.1271875,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.1271875,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.1271875,
+            0.255
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 0.446339276784,
+      "shift_vector_xy_m": [
+        -0.0071875,
+        -0.055
+      ],
+      "taint_clearance_normalized": 0.543070499206,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 5
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_-001_ky_+001",
+      "class": "interstitial",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.515388203202,
+      "d_c_min": 0.515388203202,
+      "lattice_index": [
+        -1,
+        1
+      ],
+      "omega": 0.84765625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1846875,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1846875,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1846875,
+            0.365
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.1271875,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.1271875,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.1271875,
+            0.365
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 0.446339276784,
+      "shift_vector_xy_m": [
+        -0.0071875,
+        0.055
+      ],
+      "taint_clearance_normalized": 0.543070499206,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 6
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+010_ky_-001",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.952654098079,
+      "d_c_min": 0.559016994375,
+      "lattice_index": [
+        10,
+        -1
+      ],
+      "omega": 0.6015625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.105625,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.105625,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.105625,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.346291201784,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.048125,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.346291201784,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.048125,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.346291201784,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.048125,
+            0.255
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.165922381636,
+      "shift_vector_xy_m": [
+        0.071875,
+        -0.055
+      ],
+      "taint_clearance_normalized": 0.52591175667,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 7
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+010_ky_+001",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.952654098079,
+      "d_c_min": 0.559016994375,
+      "lattice_index": [
+        10,
+        1
+      ],
+      "omega": 0.6015625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.105625,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.105625,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.105625,
+            0.365
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.346291201784,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.048125,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.346291201784,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.048125,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.346291201784,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.048125,
+            0.365
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.165922381636,
+      "shift_vector_xy_m": [
+        0.071875,
+        0.055
+      ],
+      "taint_clearance_normalized": 0.52591175667,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 8
+    },
+    {
+      "axis_class": "y_shift",
+      "cell_id": "kx_+000_ky_+001",
+      "class": "interstitial",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.5,
+      "d_c_min": 0.5,
+      "lattice_index": [
+        0,
+        1
+      ],
+      "omega": 0.875,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.5,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1775,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.5,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1775,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.5,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1775,
+            0.365
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.5,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.12,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.5,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.12,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.5,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.12,
+            0.365
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 0.433012701892,
+      "shift_vector_xy_m": [
+        0.0,
+        0.055
+      ],
+      "taint_clearance_normalized": 0.507505109997,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 9
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+009_ky_-001",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.873247714213,
+      "d_c_min": 0.515388203202,
+      "lattice_index": [
+        9,
+        -1
+      ],
+      "omega": 0.62890625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1128125,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1128125,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1128125,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.231107225225,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0553125,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.231107225225,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0553125,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.231107225225,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0553125,
+            0.255
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.066170131827,
+      "shift_vector_xy_m": [
+        0.0646875,
+        -0.055
+      ],
+      "taint_clearance_normalized": 0.501445217584,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 10
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+009_ky_+001",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.873247714213,
+      "d_c_min": 0.515388203202,
+      "lattice_index": [
+        9,
+        1
+      ],
+      "omega": 0.62890625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1128125,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1128125,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1128125,
+            0.365
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.231107225225,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0553125,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.231107225225,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0553125,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.231107225225,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0553125,
+            0.365
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.066170131827,
+      "shift_vector_xy_m": [
+        0.0646875,
+        0.055
+      ],
+      "taint_clearance_normalized": 0.501445217584,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 11
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+011_ky_-002",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.875,
+      "d_c_min": 0.375,
+      "lattice_index": [
+        11,
+        -2
+      ],
+      "omega": 0.4921875,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.375,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.0984375,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.375,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.0984375,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.375,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.0984375,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.375,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0409375,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.375,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0409375,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.375,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0409375,
+            0.2
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.472402373674,
+      "shift_vector_xy_m": [
+        0.0790625,
+        -0.11
+      ],
+      "taint_clearance_normalized": 0.288043478261,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 12
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+011_ky_+002",
+      "class": "extrapolative",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.875,
+      "d_c_min": 0.375,
+      "lattice_index": [
+        11,
+        2
+      ],
+      "omega": 0.4921875,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.375,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.0984375,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.375,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.0984375,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.375,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.0984375,
+            0.42
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.375,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0409375,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.375,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0409375,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.375,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0409375,
+            0.42
+          ]
+        }
+      ],
+      "rejected": false,
+      "rejection_reason": null,
+      "rho": 1.472402373674,
+      "shift_vector_xy_m": [
+        0.0790625,
+        0.11
+      ],
+      "taint_clearance_normalized": 0.288043478261,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": 13
+    }
+  ],
+  "rejected_cells": [
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_-001_ky_-002",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.125,
+      "d_c_min": 0.125,
+      "lattice_index": [
+        -1,
+        -2
+      ],
+      "omega": 0.7265625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.125,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1846875,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.125,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1846875,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.125,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1846875,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.125,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.1271875,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.125,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.1271875,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.125,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.1271875,
+            0.2
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_hull_below_interstitial_d_c_floor",
+      "rho": 0.872765002736,
+      "shift_vector_xy_m": [
+        -0.0071875,
+        -0.11
+      ],
+      "taint_clearance_normalized": 0.211956521739,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "x_shift",
+      "cell_id": "kx_-001_ky_+000",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.125,
+      "d_c_min": 0.125,
+      "lattice_index": [
+        -1,
+        0
+      ],
+      "omega": 0.96875,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.125,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1846875,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.125,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1846875,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.125,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1846875,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.125,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.1271875,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.125,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.1271875,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.125,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.1271875,
+            0.31
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_hull_below_interstitial_d_c_floor",
+      "rho": 0.108253175473,
+      "shift_vector_xy_m": [
+        -0.0071875,
+        0.0
+      ],
+      "taint_clearance_normalized": 0.211956521739,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_-001_ky_+002",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.125,
+      "d_c_min": 0.125,
+      "lattice_index": [
+        -1,
+        2
+      ],
+      "omega": 0.7265625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.125,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1846875,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.125,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1846875,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.125,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1846875,
+            0.42
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.125,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.1271875,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.125,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.1271875,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.125,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.1271875,
+            0.42
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_hull_below_interstitial_d_c_floor",
+      "rho": 0.872765002736,
+      "shift_vector_xy_m": [
+        -0.0071875,
+        0.11
+      ],
+      "taint_clearance_normalized": 0.211956521739,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "y_shift",
+      "cell_id": "kx_+000_ky_-002",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.0,
+      "d_c_min": 0.0,
+      "lattice_index": [
+        0,
+        -2
+      ],
+      "omega": 0.75,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.0,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1775,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.0,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1775,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.0,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1775,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.0,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.12,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.0,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.12,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.0,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.12,
+            0.2
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_hull_below_interstitial_d_c_floor",
+      "rho": 0.866025403784,
+      "shift_vector_xy_m": [
+        0.0,
+        -0.11
+      ],
+      "taint_clearance_normalized": 0.086956521739,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "zero_shift",
+      "cell_id": "kx_+000_ky_+000",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.0,
+      "d_c_min": 0.0,
+      "lattice_index": [
+        0,
+        0
+      ],
+      "omega": 1.0,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.0,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1775,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.0,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1775,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.0,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1775,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.0,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.12,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.0,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.12,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.0,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.12,
+            0.31
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_hull_below_interstitial_d_c_floor",
+      "rho": 0.0,
+      "shift_vector_xy_m": [
+        0.0,
+        0.0
+      ],
+      "taint_clearance_normalized": 0.086956521739,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "y_shift",
+      "cell_id": "kx_+000_ky_+002",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.0,
+      "d_c_min": 0.0,
+      "lattice_index": [
+        0,
+        2
+      ],
+      "omega": 0.75,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.0,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1775,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.0,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1775,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.0,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1775,
+            0.42
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.0,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.12,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.0,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.12,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.0,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.12,
+            0.42
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_hull_below_interstitial_d_c_floor",
+      "rho": 0.866025403784,
+      "shift_vector_xy_m": [
+        0.0,
+        0.11
+      ],
+      "taint_clearance_normalized": 0.086956521739,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+001_ky_-002",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.125,
+      "d_c_min": 0.125,
+      "lattice_index": [
+        1,
+        -2
+      ],
+      "omega": 0.7265625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.125,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1703125,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.125,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1703125,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.125,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1703125,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.125,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.1128125,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.125,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.1128125,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.125,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.1128125,
+            0.2
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.872765002736,
+      "shift_vector_xy_m": [
+        0.0071875,
+        -0.11
+      ],
+      "taint_clearance_normalized": 0.038043478261,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+001_ky_-001",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.515388203202,
+      "d_c_min": 0.515388203202,
+      "lattice_index": [
+        1,
+        -1
+      ],
+      "omega": 0.84765625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1703125,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1703125,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1703125,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.1128125,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.1128125,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.1128125,
+            0.255
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.446339276784,
+      "shift_vector_xy_m": [
+        0.0071875,
+        -0.055
+      ],
+      "taint_clearance_normalized": 0.501445217584,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "x_shift",
+      "cell_id": "kx_+001_ky_+000",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.125,
+      "d_c_min": 0.125,
+      "lattice_index": [
+        1,
+        0
+      ],
+      "omega": 0.96875,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.125,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1703125,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.125,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1703125,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.125,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1703125,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.125,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.1128125,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.125,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.1128125,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.125,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.1128125,
+            0.31
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.108253175473,
+      "shift_vector_xy_m": [
+        0.0071875,
+        0.0
+      ],
+      "taint_clearance_normalized": 0.038043478261,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+001_ky_+001",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.515388203202,
+      "d_c_min": 0.515388203202,
+      "lattice_index": [
+        1,
+        1
+      ],
+      "omega": 0.84765625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1703125,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1703125,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1703125,
+            0.365
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.1128125,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.1128125,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.1128125,
+            0.365
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.446339276784,
+      "shift_vector_xy_m": [
+        0.0071875,
+        0.055
+      ],
+      "taint_clearance_normalized": 0.501445217584,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+001_ky_+002",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.125,
+      "d_c_min": 0.125,
+      "lattice_index": [
+        1,
+        2
+      ],
+      "omega": 0.7265625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.125,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1703125,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.125,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1703125,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.125,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1703125,
+            0.42
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.125,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.1128125,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.125,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.1128125,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.125,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.1128125,
+            0.42
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.872765002736,
+      "shift_vector_xy_m": [
+        0.0071875,
+        0.11
+      ],
+      "taint_clearance_normalized": 0.038043478261,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+002_ky_-002",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.25,
+      "d_c_min": 0.25,
+      "lattice_index": [
+        2,
+        -2
+      ],
+      "omega": 0.703125,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.25,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.163125,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.25,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.163125,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.25,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.163125,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.25,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.105625,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.25,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.105625,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.25,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.105625,
+            0.2
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.892678553568,
+      "shift_vector_xy_m": [
+        0.014375,
+        -0.11
+      ],
+      "taint_clearance_normalized": 0.163043478261,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+002_ky_-001",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.559016994375,
+      "d_c_min": 0.559016994375,
+      "lattice_index": [
+        2,
+        -1
+      ],
+      "omega": 0.8203125,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.163125,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.163125,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.163125,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.105625,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.105625,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.105625,
+            0.255
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.484122918276,
+      "shift_vector_xy_m": [
+        0.014375,
+        -0.055
+      ],
+      "taint_clearance_normalized": 0.52591175667,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "x_shift",
+      "cell_id": "kx_+002_ky_+000",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.25,
+      "d_c_min": 0.25,
+      "lattice_index": [
+        2,
+        0
+      ],
+      "omega": 0.9375,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.25,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.163125,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.25,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.163125,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.25,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.163125,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.25,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.105625,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.25,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.105625,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.25,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.105625,
+            0.31
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.216506350946,
+      "shift_vector_xy_m": [
+        0.014375,
+        0.0
+      ],
+      "taint_clearance_normalized": 0.163043478261,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+002_ky_+001",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.559016994375,
+      "d_c_min": 0.559016994375,
+      "lattice_index": [
+        2,
+        1
+      ],
+      "omega": 0.8203125,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.163125,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.163125,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.163125,
+            0.365
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.105625,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.105625,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.105625,
+            0.365
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.484122918276,
+      "shift_vector_xy_m": [
+        0.014375,
+        0.055
+      ],
+      "taint_clearance_normalized": 0.52591175667,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+002_ky_+002",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.25,
+      "d_c_min": 0.25,
+      "lattice_index": [
+        2,
+        2
+      ],
+      "omega": 0.703125,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.25,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.163125,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.25,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.163125,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.25,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.163125,
+            0.42
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.25,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.105625,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.25,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.105625,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.25,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.105625,
+            0.42
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.892678553568,
+      "shift_vector_xy_m": [
+        0.014375,
+        0.11
+      ],
+      "taint_clearance_normalized": 0.163043478261,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+003_ky_-002",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.375,
+      "d_c_min": 0.375,
+      "lattice_index": [
+        3,
+        -2
+      ],
+      "omega": 0.6796875,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.375,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1559375,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.375,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1559375,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.375,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1559375,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.375,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0984375,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.375,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0984375,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.375,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0984375,
+            0.2
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.924915536684,
+      "shift_vector_xy_m": [
+        0.0215625,
+        -0.11
+      ],
+      "taint_clearance_normalized": 0.288043478261,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+003_ky_-001",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.625,
+      "d_c_min": 0.625,
+      "lattice_index": [
+        3,
+        -1
+      ],
+      "omega": 0.79296875,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.625,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1559375,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.625,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1559375,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.625,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1559375,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.625,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0984375,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.625,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0984375,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.625,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0984375,
+            0.255
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.541265877365,
+      "shift_vector_xy_m": [
+        0.0215625,
+        -0.055
+      ],
+      "taint_clearance_normalized": 0.577034700316,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "x_shift",
+      "cell_id": "kx_+003_ky_+000",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.375,
+      "d_c_min": 0.375,
+      "lattice_index": [
+        3,
+        0
+      ],
+      "omega": 0.90625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.375,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1559375,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.375,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1559375,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.375,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1559375,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.375,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0984375,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.375,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0984375,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.375,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0984375,
+            0.31
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.324759526419,
+      "shift_vector_xy_m": [
+        0.0215625,
+        0.0
+      ],
+      "taint_clearance_normalized": 0.288043478261,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+003_ky_+001",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.625,
+      "d_c_min": 0.625,
+      "lattice_index": [
+        3,
+        1
+      ],
+      "omega": 0.79296875,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.625,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1559375,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.625,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1559375,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.625,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1559375,
+            0.365
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.625,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0984375,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.625,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0984375,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.625,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0984375,
+            0.365
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.541265877365,
+      "shift_vector_xy_m": [
+        0.0215625,
+        0.055
+      ],
+      "taint_clearance_normalized": 0.577034700316,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+003_ky_+002",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.375,
+      "d_c_min": 0.375,
+      "lattice_index": [
+        3,
+        2
+      ],
+      "omega": 0.6796875,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.375,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1559375,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.375,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1559375,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.375,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1559375,
+            0.42
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.375,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0984375,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.375,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0984375,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.375,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0984375,
+            0.42
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.924915536684,
+      "shift_vector_xy_m": [
+        0.0215625,
+        0.11
+      ],
+      "taint_clearance_normalized": 0.288043478261,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+004_ky_-002",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.5,
+      "d_c_min": 0.5,
+      "lattice_index": [
+        4,
+        -2
+      ],
+      "omega": 0.65625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.5,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.14875,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.5,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.14875,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.5,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.14875,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.5,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.09125,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.5,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.09125,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.5,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.09125,
+            0.2
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.968245836552,
+      "shift_vector_xy_m": [
+        0.02875,
+        -0.11
+      ],
+      "taint_clearance_normalized": 0.413043478261,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+004_ky_-001",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.707106781187,
+      "d_c_min": 0.707106781187,
+      "lattice_index": [
+        4,
+        -1
+      ],
+      "omega": 0.765625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.707106781187,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.14875,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.707106781187,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.14875,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.707106781187,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.14875,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.707106781187,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.09125,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.707106781187,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.09125,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.707106781187,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.09125,
+            0.255
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.612372435696,
+      "shift_vector_xy_m": [
+        0.02875,
+        -0.055
+      ],
+      "taint_clearance_normalized": 0.648540603921,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "x_shift",
+      "cell_id": "kx_+004_ky_+000",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.5,
+      "d_c_min": 0.5,
+      "lattice_index": [
+        4,
+        0
+      ],
+      "omega": 0.875,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.5,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.14875,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.5,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.14875,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.5,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.14875,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.5,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.09125,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.5,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.09125,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.5,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.09125,
+            0.31
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.433012701892,
+      "shift_vector_xy_m": [
+        0.02875,
+        0.0
+      ],
+      "taint_clearance_normalized": 0.413043478261,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+004_ky_+001",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.707106781187,
+      "d_c_min": 0.707106781187,
+      "lattice_index": [
+        4,
+        1
+      ],
+      "omega": 0.765625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.707106781187,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.14875,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.707106781187,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.14875,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.707106781187,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.14875,
+            0.365
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.707106781187,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.09125,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.707106781187,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.09125,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.707106781187,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.09125,
+            0.365
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.612372435696,
+      "shift_vector_xy_m": [
+        0.02875,
+        0.055
+      ],
+      "taint_clearance_normalized": 0.648540603921,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+004_ky_+002",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.5,
+      "d_c_min": 0.5,
+      "lattice_index": [
+        4,
+        2
+      ],
+      "omega": 0.65625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.5,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.14875,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.5,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.14875,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.5,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.14875,
+            0.42
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.5,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.09125,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.5,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.09125,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.5,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.09125,
+            0.42
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.968245836552,
+      "shift_vector_xy_m": [
+        0.02875,
+        0.11
+      ],
+      "taint_clearance_normalized": 0.413043478261,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+005_ky_-002",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.5,
+      "d_c_min": 0.375,
+      "lattice_index": [
+        5,
+        -2
+      ],
+      "omega": 0.6328125,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.375,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1415625,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.375,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1415625,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.375,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1415625,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.625,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0840625,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.625,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0840625,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.625,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0840625,
+            0.2
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 1.021258414898,
+      "shift_vector_xy_m": [
+        0.0359375,
+        -0.11
+      ],
+      "taint_clearance_normalized": 0.461956521739,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+005_ky_-001",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.71269526484,
+      "d_c_min": 0.625,
+      "lattice_index": [
+        5,
+        -1
+      ],
+      "omega": 0.73828125,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.625,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1415625,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.625,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1415625,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.625,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1415625,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.800390529679,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0840625,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.800390529679,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0840625,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.800390529679,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0840625,
+            0.255
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.693158531651,
+      "shift_vector_xy_m": [
+        0.0359375,
+        -0.055
+      ],
+      "taint_clearance_normalized": 0.680737708649,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "x_shift",
+      "cell_id": "kx_+005_ky_+000",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.5,
+      "d_c_min": 0.375,
+      "lattice_index": [
+        5,
+        0
+      ],
+      "omega": 0.84375,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.375,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1415625,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.375,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1415625,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.375,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1415625,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.625,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0840625,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.625,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0840625,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.625,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0840625,
+            0.31
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.541265877365,
+      "shift_vector_xy_m": [
+        0.0359375,
+        0.0
+      ],
+      "taint_clearance_normalized": 0.461956521739,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+005_ky_+001",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.71269526484,
+      "d_c_min": 0.625,
+      "lattice_index": [
+        5,
+        1
+      ],
+      "omega": 0.73828125,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.625,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1415625,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.625,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1415625,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.625,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1415625,
+            0.365
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.800390529679,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0840625,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.800390529679,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0840625,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.800390529679,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0840625,
+            0.365
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.693158531651,
+      "shift_vector_xy_m": [
+        0.0359375,
+        0.055
+      ],
+      "taint_clearance_normalized": 0.680737708649,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+005_ky_+002",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.5,
+      "d_c_min": 0.375,
+      "lattice_index": [
+        5,
+        2
+      ],
+      "omega": 0.6328125,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.375,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1415625,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.375,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1415625,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.375,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1415625,
+            0.42
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.625,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0840625,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.625,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0840625,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.625,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0840625,
+            0.42
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 1.021258414898,
+      "shift_vector_xy_m": [
+        0.0359375,
+        0.11
+      ],
+      "taint_clearance_normalized": 0.461956521739,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+006_ky_-002",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.5,
+      "d_c_min": 0.25,
+      "lattice_index": [
+        6,
+        -2
+      ],
+      "omega": 0.609375,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.25,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.134375,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.25,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.134375,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.25,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.134375,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.75,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.076875,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.75,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.076875,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.75,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.076875,
+            0.2
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 1.082531754731,
+      "shift_vector_xy_m": [
+        0.043125,
+        -0.11
+      ],
+      "taint_clearance_normalized": 0.336956521739,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+006_ky_-001",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.73020240662,
+      "d_c_min": 0.559016994375,
+      "lattice_index": [
+        6,
+        -1
+      ],
+      "omega": 0.7109375,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.134375,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.134375,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.134375,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.901387818866,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.076875,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.901387818866,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.076875,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.901387818866,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.076875,
+            0.255
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.7806247498,
+      "shift_vector_xy_m": [
+        0.043125,
+        -0.055
+      ],
+      "taint_clearance_normalized": 0.602942532537,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "x_shift",
+      "cell_id": "kx_+006_ky_+000",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.5,
+      "d_c_min": 0.25,
+      "lattice_index": [
+        6,
+        0
+      ],
+      "omega": 0.8125,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.25,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.134375,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.25,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.134375,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.25,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.134375,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.75,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.076875,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.75,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.076875,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.75,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.076875,
+            0.31
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.649519052838,
+      "shift_vector_xy_m": [
+        0.043125,
+        0.0
+      ],
+      "taint_clearance_normalized": 0.336956521739,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+006_ky_+001",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.73020240662,
+      "d_c_min": 0.559016994375,
+      "lattice_index": [
+        6,
+        1
+      ],
+      "omega": 0.7109375,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.134375,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.134375,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.559016994375,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.134375,
+            0.365
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.901387818866,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.076875,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.901387818866,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.076875,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.901387818866,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.076875,
+            0.365
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.7806247498,
+      "shift_vector_xy_m": [
+        0.043125,
+        0.055
+      ],
+      "taint_clearance_normalized": 0.602942532537,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+006_ky_+002",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.5,
+      "d_c_min": 0.25,
+      "lattice_index": [
+        6,
+        2
+      ],
+      "omega": 0.609375,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.25,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.134375,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.25,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.134375,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.25,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.134375,
+            0.42
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.75,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.076875,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.75,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.076875,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.75,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.076875,
+            0.42
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 1.082531754731,
+      "shift_vector_xy_m": [
+        0.043125,
+        0.11
+      ],
+      "taint_clearance_normalized": 0.336956521739,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+007_ky_-002",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.5,
+      "d_c_min": 0.125,
+      "lattice_index": [
+        7,
+        -2
+      ],
+      "omega": 0.5859375,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.125,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1271875,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.125,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1271875,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.125,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1271875,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.875,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0696875,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.875,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0696875,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.875,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0696875,
+            0.2
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 1.15074703997,
+      "shift_vector_xy_m": [
+        0.0503125,
+        -0.11
+      ],
+      "taint_clearance_normalized": 0.211956521739,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+007_ky_-001",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.76158521087,
+      "d_c_min": 0.515388203202,
+      "lattice_index": [
+        7,
+        -1
+      ],
+      "omega": 0.68359375,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1271875,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1271875,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1271875,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.007782218537,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0696875,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.007782218537,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0696875,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.007782218537,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0696875,
+            0.255
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.872765002736,
+      "shift_vector_xy_m": [
+        0.0503125,
+        -0.055
+      ],
+      "taint_clearance_normalized": 0.543070499206,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "x_shift",
+      "cell_id": "kx_+007_ky_+000",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.5,
+      "d_c_min": 0.125,
+      "lattice_index": [
+        7,
+        0
+      ],
+      "omega": 0.78125,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.125,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1271875,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.125,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1271875,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.125,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1271875,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.875,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0696875,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.875,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0696875,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.875,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0696875,
+            0.31
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.757772228311,
+      "shift_vector_xy_m": [
+        0.0503125,
+        0.0
+      ],
+      "taint_clearance_normalized": 0.211956521739,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+007_ky_+001",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.76158521087,
+      "d_c_min": 0.515388203202,
+      "lattice_index": [
+        7,
+        1
+      ],
+      "omega": 0.68359375,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1271875,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1271875,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.515388203202,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1271875,
+            0.365
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.007782218537,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0696875,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.007782218537,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0696875,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.007782218537,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0696875,
+            0.365
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.872765002736,
+      "shift_vector_xy_m": [
+        0.0503125,
+        0.055
+      ],
+      "taint_clearance_normalized": 0.543070499206,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+007_ky_+002",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.5,
+      "d_c_min": 0.125,
+      "lattice_index": [
+        7,
+        2
+      ],
+      "omega": 0.5859375,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.125,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.1271875,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.125,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.1271875,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.125,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.1271875,
+            0.42
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 0.875,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0696875,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 0.875,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0696875,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 0.875,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0696875,
+            0.42
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 1.15074703997,
+      "shift_vector_xy_m": [
+        0.0503125,
+        0.11
+      ],
+      "taint_clearance_normalized": 0.211956521739,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+008_ky_-002",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.5,
+      "d_c_min": 0.0,
+      "lattice_index": [
+        8,
+        -2
+      ],
+      "omega": 0.5625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.0,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.12,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.0,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.12,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.0,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.12,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.0,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0625,
+            -0.02
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.0,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0625,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.0,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0625,
+            0.2
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 1.224744871392,
+      "shift_vector_xy_m": [
+        0.0575,
+        -0.11
+      ],
+      "taint_clearance_normalized": 0.086956521739,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+008_ky_-001",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.809016994375,
+      "d_c_min": 0.5,
+      "lattice_index": [
+        8,
+        -1
+      ],
+      "omega": 0.65625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.5,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.12,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.5,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.12,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.5,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.12,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.11803398875,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0625,
+            0.035
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.11803398875,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0625,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.11803398875,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0625,
+            0.255
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.968245836552,
+      "shift_vector_xy_m": [
+        0.0575,
+        -0.055
+      ],
+      "taint_clearance_normalized": 0.507505109997,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "x_shift",
+      "cell_id": "kx_+008_ky_+000",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.5,
+      "d_c_min": 0.0,
+      "lattice_index": [
+        8,
+        0
+      ],
+      "omega": 0.75,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.0,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.12,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.0,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.12,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.0,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.12,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.0,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0625,
+            0.09
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.0,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0625,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.0,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0625,
+            0.31
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.866025403784,
+      "shift_vector_xy_m": [
+        0.0575,
+        0.0
+      ],
+      "taint_clearance_normalized": 0.086956521739,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+008_ky_+001",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.809016994375,
+      "d_c_min": 0.5,
+      "lattice_index": [
+        8,
+        1
+      ],
+      "omega": 0.65625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.5,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.12,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.5,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.12,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.5,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.12,
+            0.365
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.11803398875,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0625,
+            0.145
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.11803398875,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0625,
+            0.255
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.11803398875,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0625,
+            0.365
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 0.968245836552,
+      "shift_vector_xy_m": [
+        0.0575,
+        0.055
+      ],
+      "taint_clearance_normalized": 0.507505109997,
+      "taint_reasons": [],
+      "tainted": false,
+      "validation_rank": null
+    },
+    {
+      "axis_class": "diagonal",
+      "cell_id": "kx_+008_ky_+002",
+      "class": "mixed",
+      "d_c_band": "NEAR",
+      "d_c_mean": 0.5,
+      "d_c_min": 0.0,
+      "lattice_index": [
+        8,
+        2
+      ],
+      "omega": 0.5625,
+      "points": [
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.09
+          ],
+          "d_c": 0.0,
+          "point_index": 0,
+          "requested_xy_m": [
+            -0.12,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.2
+          ],
+          "d_c": 0.0,
+          "point_index": 1,
+          "requested_xy_m": [
+            -0.12,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.1775,
+            0.31
+          ],
+          "d_c": 0.0,
+          "point_index": 2,
+          "requested_xy_m": [
+            -0.12,
+            0.42
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.09
+          ],
+          "d_c": 1.0,
+          "point_index": 3,
+          "requested_xy_m": [
+            -0.0625,
+            0.2
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.2
+          ],
+          "d_c": 1.0,
+          "point_index": 4,
+          "requested_xy_m": [
+            -0.0625,
+            0.31
+          ]
+        },
+        {
+          "base_xy_m": [
+            -0.12,
+            0.31
+          ],
+          "d_c": 1.0,
+          "point_index": 5,
+          "requested_xy_m": [
+            -0.0625,
+            0.42
+          ]
+        }
+      ],
+      "rejected": true,
+      "rejection_reason": "inside_outside_mixture",
+      "rho": 1.224744871392,
+      "shift_vector_xy_m": [
+        0.0575,
+        0.11
+      ],
+      "taint_clearance_normalized": 0.086956521739,
+      "taint_reasons": [
+        "shifted_point_within_taint_radius"
+      ],
+      "tainted": true,
+      "validation_rank": null
+    }
+  ],
+  "schema_version": "field-geometry-candidates-v1",
+  "summary": {
+    "n_admissible_cells": 19,
+    "n_domain_lattice_cells": 65,
+    "n_extrapolative": 15,
+    "n_interstitial": 4,
+    "n_rejected_cells": 46,
+    "n_tainted_admissible": 6,
+    "n_untainted": 13,
+    "n_untainted_extrapolative": 9,
+    "n_untainted_interstitial": 4
+  }
+}

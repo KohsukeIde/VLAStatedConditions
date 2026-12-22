@@ -1,0 +1,35 @@
+{
+ "tokenizer": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+ "tokenizer_max_length": 48,
+ "n_instructions": 10,
+ "per_k": {
+  "0": {
+   "min": 10,
+   "max": 12,
+   "median": 11,
+   "over_limit": 0,
+   "n": 10
+  },
+  "2": {
+   "min": 12,
+   "max": 14,
+   "median": 13,
+   "over_limit": 0,
+   "n": 10
+  },
+  "8": {
+   "min": 18,
+   "max": 20,
+   "median": 19,
+   "over_limit": 0,
+   "n": 10
+  },
+  "32": {
+   "min": 42,
+   "max": 44,
+   "median": 43,
+   "over_limit": 0,
+   "n": 10
+  }
+ }
+}

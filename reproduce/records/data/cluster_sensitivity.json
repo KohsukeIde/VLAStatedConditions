@@ -1,0 +1,3162 @@
+{
+ "libero_object": {
+  "n_instances": 2518,
+  "n_base_tasks": 10,
+  "pairs": {
+   "pi0|pi05": {
+    "point": 1.71,
+    "instance": {
+     "lo": -0.6,
+     "hi": 4.13,
+     "resolved": false,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -1.79,
+     "hi": 5.78,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi0|smolvla": {
+    "point": -19.5,
+    "instance": {
+     "lo": -22.16,
+     "hi": -17.0,
+     "resolved": true,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -26.58,
+     "hi": -13.83,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "pi0|smolvla_plus": {
+    "point": -48.89,
+    "instance": {
+     "lo": -51.63,
+     "hi": -46.15,
+     "resolved": true,
+     "reversal": true,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -53.31,
+     "hi": -44.28,
+     "resolved": true,
+     "reversal": true
+    }
+   },
+   "pi0|vlajepa": {
+    "point": 0.24,
+    "instance": {
+     "lo": -1.83,
+     "hi": 2.38,
+     "resolved": false,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -4.05,
+     "hi": 4.49,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi0|molmoact2": {
+    "point": 0.36,
+    "instance": {
+     "lo": -1.79,
+     "hi": 2.58,
+     "resolved": false,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -3.93,
+     "hi": 4.8,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi0|evo1": {
+    "point": -0.71,
+    "instance": {
+     "lo": -3.22,
+     "hi": 1.55,
+     "resolved": false,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -4.13,
+     "hi": 2.58,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi0|xvla": {
+    "point": 2.54,
+    "instance": {
+     "lo": 0.56,
+     "hi": 4.61,
+     "resolved": true,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -0.68,
+     "hi": 6.09,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi0|oft": {
+    "point": 2.27,
+    "instance": {
+     "lo": 0.04,
+     "hi": 4.34,
+     "resolved": true,
+     "reversal": false,
+     "n": 2513,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -1.67,
+     "hi": 6.32,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi0|oftplus_sii": {
+    "point": 2.58,
+    "instance": {
+     "lo": 0.48,
+     "hi": 4.77,
+     "resolved": true,
+     "reversal": false,
+     "n": 2517,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -1.23,
+     "hi": 6.53,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi05|smolvla": {
+    "point": -21.21,
+    "instance": {
+     "lo": -23.55,
+     "hi": -18.82,
+     "resolved": true,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -29.33,
+     "hi": -14.61,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "pi05|smolvla_plus": {
+    "point": -50.6,
+    "instance": {
+     "lo": -53.06,
+     "hi": -48.13,
+     "resolved": true,
+     "reversal": true,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -53.65,
+     "hi": -47.58,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "pi05|vlajepa": {
+    "point": -1.47,
+    "instance": {
+     "lo": -3.3,
+     "hi": 0.36,
+     "resolved": false,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -3.6,
+     "hi": 0.59,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi05|molmoact2": {
+    "point": -1.35,
+    "instance": {
+     "lo": -3.26,
+     "hi": 0.56,
+     "resolved": false,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -3.6,
+     "hi": 0.7,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi05|evo1": {
+    "point": -2.42,
+    "instance": {
+     "lo": -4.37,
+     "hi": -0.44,
+     "resolved": true,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -4.76,
+     "hi": 0.0,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi05|xvla": {
+    "point": 0.83,
+    "instance": {
+     "lo": -0.91,
+     "hi": 2.54,
+     "resolved": false,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -0.56,
+     "hi": 2.09,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi05|oft": {
+    "point": 0.52,
+    "instance": {
+     "lo": -1.51,
+     "hi": 2.43,
+     "resolved": false,
+     "reversal": false,
+     "n": 2513,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -1.63,
+     "hi": 2.45,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi05|oftplus_sii": {
+    "point": 0.87,
+    "instance": {
+     "lo": -0.91,
+     "hi": 2.66,
+     "resolved": false,
+     "reversal": false,
+     "n": 2517,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -0.94,
+     "hi": 2.71,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "smolvla|smolvla_plus": {
+    "point": -29.39,
+    "instance": {
+     "lo": -32.01,
+     "hi": -26.85,
+     "resolved": true,
+     "reversal": true,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -36.74,
+     "hi": -21.82,
+     "resolved": true,
+     "reversal": true
+    }
+   },
+   "smolvla|vlajepa": {
+    "point": 19.74,
+    "instance": {
+     "lo": 17.59,
+     "hi": 21.88,
+     "resolved": true,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 13.21,
+     "hi": 28.34,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla|molmoact2": {
+    "point": 19.86,
+    "instance": {
+     "lo": 17.67,
+     "hi": 21.92,
+     "resolved": true,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 13.34,
+     "hi": 27.74,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla|evo1": {
+    "point": 18.78,
+    "instance": {
+     "lo": 16.56,
+     "hi": 20.97,
+     "resolved": true,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 12.94,
+     "hi": 26.87,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla|xvla": {
+    "point": 22.04,
+    "instance": {
+     "lo": 19.98,
+     "hi": 24.03,
+     "resolved": true,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 16.25,
+     "hi": 29.75,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla|oft": {
+    "point": 21.85,
+    "instance": {
+     "lo": 19.7,
+     "hi": 23.92,
+     "resolved": true,
+     "reversal": false,
+     "n": 2513,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 16.33,
+     "hi": 29.0,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla|oftplus_sii": {
+    "point": 22.09,
+    "instance": {
+     "lo": 20.1,
+     "hi": 24.08,
+     "resolved": true,
+     "reversal": false,
+     "n": 2517,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 16.18,
+     "hi": 29.75,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|vlajepa": {
+    "point": 49.13,
+    "instance": {
+     "lo": 46.94,
+     "hi": 51.51,
+     "resolved": true,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 45.47,
+     "hi": 53.08,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|molmoact2": {
+    "point": 49.25,
+    "instance": {
+     "lo": 47.02,
+     "hi": 51.59,
+     "resolved": true,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 46.55,
+     "hi": 52.32,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|evo1": {
+    "point": 48.17,
+    "instance": {
+     "lo": 45.87,
+     "hi": 50.48,
+     "resolved": true,
+     "reversal": true,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 44.86,
+     "hi": 51.42,
+     "resolved": true,
+     "reversal": true
+    }
+   },
+   "smolvla_plus|xvla": {
+    "point": 51.43,
+    "instance": {
+     "lo": 49.36,
+     "hi": 53.46,
+     "resolved": true,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 48.2,
+     "hi": 54.84,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|oft": {
+    "point": 51.13,
+    "instance": {
+     "lo": 48.79,
+     "hi": 53.32,
+     "resolved": true,
+     "reversal": false,
+     "n": 2513,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 47.38,
+     "hi": 55.16,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|oftplus_sii": {
+    "point": 51.45,
+    "instance": {
+     "lo": 49.38,
+     "hi": 53.52,
+     "resolved": true,
+     "reversal": false,
+     "n": 2517,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 47.8,
+     "hi": 55.49,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "vlajepa|molmoact2": {
+    "point": 0.12,
+    "instance": {
+     "lo": -1.39,
+     "hi": 1.59,
+     "resolved": false,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -2.55,
+     "hi": 2.37,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "vlajepa|evo1": {
+    "point": -0.95,
+    "instance": {
+     "lo": -2.62,
+     "hi": 0.64,
+     "resolved": false,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -2.49,
+     "hi": 0.57,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "vlajepa|xvla": {
+    "point": 2.3,
+    "instance": {
+     "lo": 1.03,
+     "hi": 3.57,
+     "resolved": true,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 0.73,
+     "hi": 3.75,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "vlajepa|oft": {
+    "point": 2.03,
+    "instance": {
+     "lo": 0.48,
+     "hi": 3.54,
+     "resolved": true,
+     "reversal": false,
+     "n": 2513,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 0.57,
+     "hi": 3.25,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "vlajepa|oftplus_sii": {
+    "point": 2.3,
+    "instance": {
+     "lo": 1.03,
+     "hi": 3.58,
+     "resolved": true,
+     "reversal": false,
+     "n": 2517,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 1.17,
+     "hi": 3.36,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "molmoact2|evo1": {
+    "point": -1.07,
+    "instance": {
+     "lo": -2.82,
+     "hi": 0.64,
+     "resolved": false,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -3.51,
+     "hi": 1.32,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "molmoact2|xvla": {
+    "point": 2.18,
+    "instance": {
+     "lo": 0.83,
+     "hi": 3.46,
+     "resolved": true,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 0.3,
+     "hi": 4.27,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "molmoact2|oft": {
+    "point": 1.95,
+    "instance": {
+     "lo": 0.44,
+     "hi": 3.54,
+     "resolved": true,
+     "reversal": false,
+     "n": 2513,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -0.45,
+     "hi": 4.71,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "molmoact2|oftplus_sii": {
+    "point": 2.22,
+    "instance": {
+     "lo": 0.83,
+     "hi": 3.62,
+     "resolved": true,
+     "reversal": false,
+     "n": 2517,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -0.16,
+     "hi": 5.2,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "evo1|xvla": {
+    "point": 3.26,
+    "instance": {
+     "lo": 1.91,
+     "hi": 4.73,
+     "resolved": true,
+     "reversal": false,
+     "n": 2518,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 1.79,
+     "hi": 4.68,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "evo1|oft": {
+    "point": 3.06,
+    "instance": {
+     "lo": 1.27,
+     "hi": 4.85,
+     "resolved": true,
+     "reversal": false,
+     "n": 2513,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 1.26,
+     "hi": 4.92,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "evo1|oftplus_sii": {
+    "point": 3.3,
+    "instance": {
+     "lo": 1.83,
+     "hi": 4.85,
+     "resolved": true,
+     "reversal": false,
+     "n": 2517,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 1.27,
+     "hi": 5.13,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "xvla|oft": {
+    "point": -0.2,
+    "instance": {
+     "lo": -1.55,
+     "hi": 1.15,
+     "resolved": false,
+     "reversal": false,
+     "n": 2513,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -1.39,
+     "hi": 1.16,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "xvla|oftplus_sii": {
+    "point": 0.04,
+    "instance": {
+     "lo": -1.03,
+     "hi": 1.19,
+     "resolved": false,
+     "reversal": false,
+     "n": 2517,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -1.33,
+     "hi": 1.53,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "oft|oftplus_sii": {
+    "point": 0.28,
+    "instance": {
+     "lo": -1.15,
+     "hi": 1.63,
+     "resolved": false,
+     "reversal": false,
+     "n": 2512,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -0.7,
+     "hi": 1.32,
+     "resolved": false,
+     "reversal": false
+    }
+   }
+  },
+  "resolved_instance": 30,
+  "resolved_cluster": 24,
+  "lost_under_clustering": [
+   "pi0|xvla",
+   "pi0|oft",
+   "pi0|oftplus_sii",
+   "pi05|evo1",
+   "molmoact2|oft",
+   "molmoact2|oftplus_sii"
+  ],
+  "gained_under_clustering": [],
+  "large_pairs": 17,
+  "large_pairs_resolved_cluster": 17,
+  "reversals_instance": 4,
+  "reversals_cluster": 3,
+  "mean_width_instance": 3.86,
+  "mean_width_cluster": 6.97
+ },
+ "libero_spatial": {
+  "n_instances": 2402,
+  "n_base_tasks": 10,
+  "pairs": {
+   "pi0|pi05": {
+    "point": 0.83,
+    "instance": {
+     "lo": -1.87,
+     "hi": 3.33,
+     "resolved": false,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -3.17,
+     "hi": 4.36,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi0|smolvla": {
+    "point": -17.11,
+    "instance": {
+     "lo": -20.15,
+     "hi": -14.11,
+     "resolved": true,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -30.46,
+     "hi": -2.47,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "pi0|smolvla_plus": {
+    "point": -27.81,
+    "instance": {
+     "lo": -31.06,
+     "hi": -24.4,
+     "resolved": true,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -43.2,
+     "hi": -11.19,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "pi0|vlajepa": {
+    "point": 1.42,
+    "instance": {
+     "lo": -0.92,
+     "hi": 3.79,
+     "resolved": false,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -1.45,
+     "hi": 4.6,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi0|molmoact2": {
+    "point": 1.17,
+    "instance": {
+     "lo": -1.08,
+     "hi": 3.54,
+     "resolved": false,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -2.32,
+     "hi": 4.5,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi0|evo1": {
+    "point": 0.92,
+    "instance": {
+     "lo": -1.67,
+     "hi": 3.58,
+     "resolved": false,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -1.39,
+     "hi": 3.43,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi0|xvla": {
+    "point": 0.0,
+    "instance": {
+     "lo": -2.29,
+     "hi": 2.37,
+     "resolved": false,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -3.97,
+     "hi": 4.01,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi0|oft": {
+    "point": -0.96,
+    "instance": {
+     "lo": -3.33,
+     "hi": 1.42,
+     "resolved": false,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -5.21,
+     "hi": 2.99,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi0|oftplus_sii": {
+    "point": -0.46,
+    "instance": {
+     "lo": -2.75,
+     "hi": 1.88,
+     "resolved": false,
+     "reversal": false,
+     "n": 2396,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -4.61,
+     "hi": 3.61,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi05|smolvla": {
+    "point": -17.94,
+    "instance": {
+     "lo": -20.57,
+     "hi": -15.24,
+     "resolved": true,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -31.41,
+     "hi": -1.36,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "pi05|smolvla_plus": {
+    "point": -28.64,
+    "instance": {
+     "lo": -31.35,
+     "hi": -25.69,
+     "resolved": true,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -44.56,
+     "hi": -9.93,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "pi05|vlajepa": {
+    "point": 0.58,
+    "instance": {
+     "lo": -1.33,
+     "hi": 2.58,
+     "resolved": false,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -2.61,
+     "hi": 3.84,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi05|molmoact2": {
+    "point": 0.33,
+    "instance": {
+     "lo": -1.37,
+     "hi": 2.16,
+     "resolved": false,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -2.19,
+     "hi": 2.5,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi05|evo1": {
+    "point": 0.08,
+    "instance": {
+     "lo": -2.0,
+     "hi": 2.12,
+     "resolved": false,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -2.96,
+     "hi": 2.89,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi05|xvla": {
+    "point": -0.83,
+    "instance": {
+     "lo": -2.5,
+     "hi": 1.0,
+     "resolved": false,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -4.06,
+     "hi": 1.76,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi05|oft": {
+    "point": -1.79,
+    "instance": {
+     "lo": -3.54,
+     "hi": 0.04,
+     "resolved": false,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -4.25,
+     "hi": 0.52,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi05|oftplus_sii": {
+    "point": -1.25,
+    "instance": {
+     "lo": -3.01,
+     "hi": 0.5,
+     "resolved": false,
+     "reversal": false,
+     "n": 2396,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -4.0,
+     "hi": 1.32,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "smolvla|smolvla_plus": {
+    "point": -10.7,
+    "instance": {
+     "lo": -13.49,
+     "hi": -7.91,
+     "resolved": true,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -21.79,
+     "hi": 2.78,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "smolvla|vlajepa": {
+    "point": 18.53,
+    "instance": {
+     "lo": 16.11,
+     "hi": 20.94,
+     "resolved": true,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 3.34,
+     "hi": 32.11,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla|molmoact2": {
+    "point": 18.28,
+    "instance": {
+     "lo": 15.9,
+     "hi": 20.61,
+     "resolved": true,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 2.43,
+     "hi": 31.66,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla|evo1": {
+    "point": 18.03,
+    "instance": {
+     "lo": 15.45,
+     "hi": 20.52,
+     "resolved": true,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 2.79,
+     "hi": 31.65,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla|xvla": {
+    "point": 17.11,
+    "instance": {
+     "lo": 14.74,
+     "hi": 19.48,
+     "resolved": true,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 0.0,
+     "hi": 32.15,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "smolvla|oft": {
+    "point": 16.15,
+    "instance": {
+     "lo": 13.86,
+     "hi": 18.53,
+     "resolved": true,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -0.34,
+     "hi": 29.74,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "smolvla|oftplus_sii": {
+    "point": 16.78,
+    "instance": {
+     "lo": 14.52,
+     "hi": 18.99,
+     "resolved": true,
+     "reversal": false,
+     "n": 2396,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 0.67,
+     "hi": 30.44,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|vlajepa": {
+    "point": 29.23,
+    "instance": {
+     "lo": 26.56,
+     "hi": 31.89,
+     "resolved": true,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 12.34,
+     "hi": 44.68,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|molmoact2": {
+    "point": 28.98,
+    "instance": {
+     "lo": 26.44,
+     "hi": 31.6,
+     "resolved": true,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 10.48,
+     "hi": 44.87,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|evo1": {
+    "point": 28.73,
+    "instance": {
+     "lo": 25.94,
+     "hi": 31.43,
+     "resolved": true,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 11.26,
+     "hi": 44.71,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|xvla": {
+    "point": 27.81,
+    "instance": {
+     "lo": 25.19,
+     "hi": 30.35,
+     "resolved": true,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 9.46,
+     "hi": 43.95,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|oft": {
+    "point": 26.85,
+    "instance": {
+     "lo": 24.31,
+     "hi": 29.43,
+     "resolved": true,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 8.36,
+     "hi": 42.48,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|oftplus_sii": {
+    "point": 27.38,
+    "instance": {
+     "lo": 24.96,
+     "hi": 29.92,
+     "resolved": true,
+     "reversal": false,
+     "n": 2396,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 9.24,
+     "hi": 43.79,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "vlajepa|molmoact2": {
+    "point": -0.25,
+    "instance": {
+     "lo": -1.67,
+     "hi": 1.29,
+     "resolved": false,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -3.08,
+     "hi": 2.87,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "vlajepa|evo1": {
+    "point": -0.5,
+    "instance": {
+     "lo": -2.25,
+     "hi": 1.21,
+     "resolved": false,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -2.39,
+     "hi": 1.79,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "vlajepa|xvla": {
+    "point": -1.42,
+    "instance": {
+     "lo": -2.91,
+     "hi": -0.04,
+     "resolved": true,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -4.08,
+     "hi": 0.93,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "vlajepa|oft": {
+    "point": -2.37,
+    "instance": {
+     "lo": -3.79,
+     "hi": -0.87,
+     "resolved": true,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -5.16,
+     "hi": 0.28,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "vlajepa|oftplus_sii": {
+    "point": -1.88,
+    "instance": {
+     "lo": -3.21,
+     "hi": -0.54,
+     "resolved": true,
+     "reversal": false,
+     "n": 2396,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -4.39,
+     "hi": 0.91,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "molmoact2|evo1": {
+    "point": -0.25,
+    "instance": {
+     "lo": -1.87,
+     "hi": 1.46,
+     "resolved": false,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -2.34,
+     "hi": 1.67,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "molmoact2|xvla": {
+    "point": -1.17,
+    "instance": {
+     "lo": -2.46,
+     "hi": 0.12,
+     "resolved": false,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -5.19,
+     "hi": 1.47,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "molmoact2|oft": {
+    "point": -2.12,
+    "instance": {
+     "lo": -3.46,
+     "hi": -0.79,
+     "resolved": true,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -3.73,
+     "hi": -0.33,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "molmoact2|oftplus_sii": {
+    "point": -1.59,
+    "instance": {
+     "lo": -2.84,
+     "hi": -0.38,
+     "resolved": true,
+     "reversal": false,
+     "n": 2396,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -4.25,
+     "hi": 0.52,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "evo1|xvla": {
+    "point": -0.92,
+    "instance": {
+     "lo": -2.46,
+     "hi": 0.62,
+     "resolved": false,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -3.71,
+     "hi": 1.51,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "evo1|oft": {
+    "point": -1.87,
+    "instance": {
+     "lo": -3.46,
+     "hi": -0.33,
+     "resolved": true,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -4.49,
+     "hi": 0.65,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "evo1|oftplus_sii": {
+    "point": -1.21,
+    "instance": {
+     "lo": -2.8,
+     "hi": 0.33,
+     "resolved": false,
+     "reversal": false,
+     "n": 2396,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -3.75,
+     "hi": 0.86,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "xvla|oft": {
+    "point": -0.96,
+    "instance": {
+     "lo": -2.21,
+     "hi": 0.33,
+     "resolved": false,
+     "reversal": false,
+     "n": 2402,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -3.41,
+     "hi": 2.3,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "xvla|oftplus_sii": {
+    "point": -0.42,
+    "instance": {
+     "lo": -1.59,
+     "hi": 0.83,
+     "resolved": false,
+     "reversal": false,
+     "n": 2396,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -2.57,
+     "hi": 1.81,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "oft|oftplus_sii": {
+    "point": 0.54,
+    "instance": {
+     "lo": -0.67,
+     "hi": 1.75,
+     "resolved": false,
+     "reversal": false,
+     "n": 2396,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -1.43,
+     "hi": 2.62,
+     "resolved": false,
+     "reversal": false
+    }
+   }
+  },
+  "resolved_instance": 23,
+  "resolved_cluster": 15,
+  "lost_under_clustering": [
+   "smolvla|smolvla_plus",
+   "smolvla|xvla",
+   "smolvla|oft",
+   "vlajepa|xvla",
+   "vlajepa|oft",
+   "vlajepa|oftplus_sii",
+   "molmoact2|oftplus_sii",
+   "evo1|oft"
+  ],
+  "gained_under_clustering": [],
+  "large_pairs": 17,
+  "large_pairs_resolved_cluster": 14,
+  "reversals_instance": 0,
+  "reversals_cluster": 0,
+  "mean_width_instance": 4.17,
+  "mean_width_cluster": 15.28
+ },
+ "libero_goal": {
+  "n_instances": 2591,
+  "n_base_tasks": 10,
+  "pairs": {
+   "pi0|pi05": {
+    "point": 7.37,
+    "instance": {
+     "lo": 5.02,
+     "hi": 10.0,
+     "resolved": true,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 1.65,
+     "hi": 13.82,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "pi0|smolvla": {
+    "point": -32.61,
+    "instance": {
+     "lo": -35.39,
+     "hi": -29.72,
+     "resolved": true,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -44.79,
+     "hi": -21.16,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "pi0|smolvla_plus": {
+    "point": -40.37,
+    "instance": {
+     "lo": -42.99,
+     "hi": -37.82,
+     "resolved": true,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -48.9,
+     "hi": -30.69,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "pi0|vlajepa": {
+    "point": 6.14,
+    "instance": {
+     "lo": 3.98,
+     "hi": 8.49,
+     "resolved": true,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 0.93,
+     "hi": 12.6,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "pi0|molmoact2": {
+    "point": 6.45,
+    "instance": {
+     "lo": 4.09,
+     "hi": 8.68,
+     "resolved": true,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -0.55,
+     "hi": 14.15,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi0|evo1": {
+    "point": 5.17,
+    "instance": {
+     "lo": 2.74,
+     "hi": 7.64,
+     "resolved": true,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -2.51,
+     "hi": 13.27,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi0|xvla": {
+    "point": 7.68,
+    "instance": {
+     "lo": 5.44,
+     "hi": 9.96,
+     "resolved": true,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -0.12,
+     "hi": 16.08,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi0|oft": {
+    "point": 3.82,
+    "instance": {
+     "lo": 1.58,
+     "hi": 6.18,
+     "resolved": true,
+     "reversal": false,
+     "n": 2590,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -1.16,
+     "hi": 9.29,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi0|oftplus_sii": {
+    "point": 8.19,
+    "instance": {
+     "lo": 5.91,
+     "hi": 10.44,
+     "resolved": true,
+     "reversal": false,
+     "n": 2587,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 2.77,
+     "hi": 14.76,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "pi05|smolvla": {
+    "point": -39.98,
+    "instance": {
+     "lo": -42.61,
+     "hi": -37.51,
+     "resolved": true,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -51.86,
+     "hi": -28.26,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "pi05|smolvla_plus": {
+    "point": -47.74,
+    "instance": {
+     "lo": -50.21,
+     "hi": -45.27,
+     "resolved": true,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -53.82,
+     "hi": -42.3,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "pi05|vlajepa": {
+    "point": -1.24,
+    "instance": {
+     "lo": -3.16,
+     "hi": 0.66,
+     "resolved": false,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -5.74,
+     "hi": 2.14,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi05|molmoact2": {
+    "point": -0.93,
+    "instance": {
+     "lo": -2.78,
+     "hi": 0.93,
+     "resolved": false,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -4.03,
+     "hi": 1.89,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi05|evo1": {
+    "point": -2.2,
+    "instance": {
+     "lo": -4.25,
+     "hi": 0.04,
+     "resolved": false,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -5.75,
+     "hi": 1.18,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi05|xvla": {
+    "point": 0.31,
+    "instance": {
+     "lo": -1.58,
+     "hi": 2.24,
+     "resolved": false,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -3.48,
+     "hi": 3.88,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi05|oft": {
+    "point": -3.51,
+    "instance": {
+     "lo": -5.64,
+     "hi": -1.47,
+     "resolved": true,
+     "reversal": false,
+     "n": 2590,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -7.41,
+     "hi": 0.0,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi05|oftplus_sii": {
+    "point": 0.81,
+    "instance": {
+     "lo": -1.12,
+     "hi": 2.74,
+     "resolved": false,
+     "reversal": false,
+     "n": 2587,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -1.16,
+     "hi": 2.63,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "smolvla|smolvla_plus": {
+    "point": -7.76,
+    "instance": {
+     "lo": -10.0,
+     "hi": -5.48,
+     "resolved": true,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -15.59,
+     "hi": -0.51,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla|vlajepa": {
+    "point": 38.75,
+    "instance": {
+     "lo": 36.36,
+     "hi": 41.03,
+     "resolved": true,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 27.02,
+     "hi": 51.12,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla|molmoact2": {
+    "point": 39.06,
+    "instance": {
+     "lo": 36.9,
+     "hi": 41.3,
+     "resolved": true,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 28.93,
+     "hi": 48.82,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla|evo1": {
+    "point": 37.78,
+    "instance": {
+     "lo": 35.31,
+     "hi": 40.33,
+     "resolved": true,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 26.7,
+     "hi": 48.96,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla|xvla": {
+    "point": 40.29,
+    "instance": {
+     "lo": 38.02,
+     "hi": 42.49,
+     "resolved": true,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 29.53,
+     "hi": 49.98,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla|oft": {
+    "point": 36.45,
+    "instance": {
+     "lo": 34.17,
+     "hi": 38.73,
+     "resolved": true,
+     "reversal": false,
+     "n": 2590,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 24.03,
+     "hi": 48.68,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla|oftplus_sii": {
+    "point": 40.82,
+    "instance": {
+     "lo": 38.69,
+     "hi": 43.02,
+     "resolved": true,
+     "reversal": false,
+     "n": 2587,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 29.33,
+     "hi": 52.24,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|vlajepa": {
+    "point": 46.51,
+    "instance": {
+     "lo": 44.19,
+     "hi": 48.78,
+     "resolved": true,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 39.66,
+     "hi": 53.37,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|molmoact2": {
+    "point": 46.82,
+    "instance": {
+     "lo": 44.58,
+     "hi": 49.05,
+     "resolved": true,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 43.06,
+     "hi": 51.1,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|evo1": {
+    "point": 45.54,
+    "instance": {
+     "lo": 43.07,
+     "hi": 48.05,
+     "resolved": true,
+     "reversal": true,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 40.69,
+     "hi": 51.52,
+     "resolved": true,
+     "reversal": true
+    }
+   },
+   "smolvla_plus|xvla": {
+    "point": 48.05,
+    "instance": {
+     "lo": 45.81,
+     "hi": 50.25,
+     "resolved": true,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 42.98,
+     "hi": 53.09,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|oft": {
+    "point": 44.21,
+    "instance": {
+     "lo": 41.93,
+     "hi": 46.53,
+     "resolved": true,
+     "reversal": false,
+     "n": 2590,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 36.57,
+     "hi": 51.58,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|oftplus_sii": {
+    "point": 48.63,
+    "instance": {
+     "lo": 46.58,
+     "hi": 50.87,
+     "resolved": true,
+     "reversal": false,
+     "n": 2587,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 43.32,
+     "hi": 54.13,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "vlajepa|molmoact2": {
+    "point": 0.31,
+    "instance": {
+     "lo": -1.2,
+     "hi": 1.89,
+     "resolved": false,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -3.65,
+     "hi": 5.91,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "vlajepa|evo1": {
+    "point": -0.96,
+    "instance": {
+     "lo": -2.7,
+     "hi": 0.89,
+     "resolved": false,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -5.31,
+     "hi": 3.71,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "vlajepa|xvla": {
+    "point": 1.54,
+    "instance": {
+     "lo": -0.08,
+     "hi": 3.2,
+     "resolved": false,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -3.9,
+     "hi": 8.9,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "vlajepa|oft": {
+    "point": -2.28,
+    "instance": {
+     "lo": -4.21,
+     "hi": -0.39,
+     "resolved": true,
+     "reversal": false,
+     "n": 2590,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -8.29,
+     "hi": 4.43,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "vlajepa|oftplus_sii": {
+    "point": 2.01,
+    "instance": {
+     "lo": 0.54,
+     "hi": 3.48,
+     "resolved": true,
+     "reversal": false,
+     "n": 2587,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -0.25,
+     "hi": 5.17,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "molmoact2|evo1": {
+    "point": -1.27,
+    "instance": {
+     "lo": -3.13,
+     "hi": 0.5,
+     "resolved": false,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -3.57,
+     "hi": 1.08,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "molmoact2|xvla": {
+    "point": 1.24,
+    "instance": {
+     "lo": -0.31,
+     "hi": 2.66,
+     "resolved": false,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -1.69,
+     "hi": 4.25,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "molmoact2|oft": {
+    "point": -2.59,
+    "instance": {
+     "lo": -4.36,
+     "hi": -0.77,
+     "resolved": true,
+     "reversal": false,
+     "n": 2590,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -7.76,
+     "hi": 2.01,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "molmoact2|oftplus_sii": {
+    "point": 1.74,
+    "instance": {
+     "lo": 0.08,
+     "hi": 3.21,
+     "resolved": true,
+     "reversal": false,
+     "n": 2587,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -1.13,
+     "hi": 4.44,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "evo1|xvla": {
+    "point": 2.51,
+    "instance": {
+     "lo": 0.66,
+     "hi": 4.25,
+     "resolved": true,
+     "reversal": false,
+     "n": 2591,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -1.39,
+     "hi": 6.52,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "evo1|oft": {
+    "point": -1.31,
+    "instance": {
+     "lo": -3.32,
+     "hi": 0.69,
+     "resolved": false,
+     "reversal": false,
+     "n": 2590,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -7.35,
+     "hi": 4.61,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "evo1|oftplus_sii": {
+    "point": 3.02,
+    "instance": {
+     "lo": 1.24,
+     "hi": 4.75,
+     "resolved": true,
+     "reversal": false,
+     "n": 2587,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 0.46,
+     "hi": 6.53,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "xvla|oft": {
+    "point": -3.82,
+    "instance": {
+     "lo": -5.52,
+     "hi": -2.16,
+     "resolved": true,
+     "reversal": false,
+     "n": 2590,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -8.86,
+     "hi": 1.46,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "xvla|oftplus_sii": {
+    "point": 0.5,
+    "instance": {
+     "lo": -1.01,
+     "hi": 2.16,
+     "resolved": false,
+     "reversal": false,
+     "n": 2587,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -4.02,
+     "hi": 4.49,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "oft|oftplus_sii": {
+    "point": 4.29,
+    "instance": {
+     "lo": 2.59,
+     "hi": 5.99,
+     "resolved": true,
+     "reversal": false,
+     "n": 2586,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -0.07,
+     "hi": 9.17,
+     "resolved": false,
+     "reversal": false
+    }
+   }
+  },
+  "resolved_instance": 33,
+  "resolved_cluster": 21,
+  "lost_under_clustering": [
+   "pi0|molmoact2",
+   "pi0|evo1",
+   "pi0|xvla",
+   "pi0|oft",
+   "pi05|oft",
+   "vlajepa|oft",
+   "vlajepa|oftplus_sii",
+   "molmoact2|oft",
+   "molmoact2|oftplus_sii",
+   "evo1|xvla",
+   "xvla|oft",
+   "oft|oftplus_sii"
+  ],
+  "gained_under_clustering": [],
+  "large_pairs": 16,
+  "large_pairs_resolved_cluster": 16,
+  "reversals_instance": 1,
+  "reversals_cluster": 1,
+  "mean_width_instance": 4.17,
+  "mean_width_cluster": 12.37
+ },
+ "libero_10": {
+  "n_instances": 2519,
+  "n_base_tasks": 10,
+  "pairs": {
+   "pi0|pi05": {
+    "point": 3.18,
+    "instance": {
+     "lo": 0.64,
+     "hi": 5.8,
+     "resolved": true,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -0.15,
+     "hi": 7.64,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi0|smolvla": {
+    "point": -15.68,
+    "instance": {
+     "lo": -18.54,
+     "hi": -12.82,
+     "resolved": true,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -23.76,
+     "hi": -7.04,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "pi0|smolvla_plus": {
+    "point": -35.61,
+    "instance": {
+     "lo": -38.59,
+     "hi": -32.67,
+     "resolved": true,
+     "reversal": true,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -43.53,
+     "hi": -28.06,
+     "resolved": true,
+     "reversal": true
+    }
+   },
+   "pi0|vlajepa": {
+    "point": 1.43,
+    "instance": {
+     "lo": -0.99,
+     "hi": 3.97,
+     "resolved": false,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -2.54,
+     "hi": 6.5,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi0|molmoact2": {
+    "point": 1.27,
+    "instance": {
+     "lo": -1.03,
+     "hi": 3.77,
+     "resolved": false,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -1.87,
+     "hi": 5.49,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi0|evo1": {
+    "point": 0.87,
+    "instance": {
+     "lo": -1.79,
+     "hi": 3.45,
+     "resolved": false,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -2.74,
+     "hi": 4.77,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi0|xvla": {
+    "point": 4.29,
+    "instance": {
+     "lo": 1.98,
+     "hi": 6.67,
+     "resolved": true,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 0.04,
+     "hi": 9.33,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "pi0|oft": {
+    "point": 2.15,
+    "instance": {
+     "lo": -0.29,
+     "hi": 4.66,
+     "resolved": false,
+     "reversal": false,
+     "n": 2423,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -1.65,
+     "hi": 6.51,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi0|oftplus_sii": {
+    "point": 2.5,
+    "instance": {
+     "lo": 0.0,
+     "hi": 5.0,
+     "resolved": false,
+     "reversal": false,
+     "n": 2482,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -2.19,
+     "hi": 7.64,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi05|smolvla": {
+    "point": -18.86,
+    "instance": {
+     "lo": -21.16,
+     "hi": -16.36,
+     "resolved": true,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -28.16,
+     "hi": -9.21,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "pi05|smolvla_plus": {
+    "point": -38.79,
+    "instance": {
+     "lo": -41.29,
+     "hi": -36.17,
+     "resolved": true,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -46.79,
+     "hi": -31.28,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "pi05|vlajepa": {
+    "point": -1.75,
+    "instance": {
+     "lo": -3.77,
+     "hi": 0.28,
+     "resolved": false,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -4.14,
+     "hi": 1.5,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi05|molmoact2": {
+    "point": -1.91,
+    "instance": {
+     "lo": -3.93,
+     "hi": 0.08,
+     "resolved": false,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -3.29,
+     "hi": -0.52,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "pi05|evo1": {
+    "point": -2.3,
+    "instance": {
+     "lo": -4.33,
+     "hi": -0.24,
+     "resolved": true,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -4.23,
+     "hi": -0.67,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "pi05|xvla": {
+    "point": 1.11,
+    "instance": {
+     "lo": -0.83,
+     "hi": 2.98,
+     "resolved": false,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -1.79,
+     "hi": 4.45,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi05|oft": {
+    "point": -1.07,
+    "instance": {
+     "lo": -2.97,
+     "hi": 1.03,
+     "resolved": false,
+     "reversal": false,
+     "n": 2423,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -4.67,
+     "hi": 2.62,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "pi05|oftplus_sii": {
+    "point": -0.77,
+    "instance": {
+     "lo": -2.7,
+     "hi": 1.09,
+     "resolved": false,
+     "reversal": false,
+     "n": 2482,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -3.98,
+     "hi": 2.49,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "smolvla|smolvla_plus": {
+    "point": -19.93,
+    "instance": {
+     "lo": -22.67,
+     "hi": -17.47,
+     "resolved": true,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -25.99,
+     "hi": -13.25,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla|vlajepa": {
+    "point": 17.11,
+    "instance": {
+     "lo": 14.73,
+     "hi": 19.37,
+     "resolved": true,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 7.75,
+     "hi": 26.04,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla|molmoact2": {
+    "point": 16.95,
+    "instance": {
+     "lo": 14.53,
+     "hi": 19.37,
+     "resolved": true,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 6.72,
+     "hi": 26.52,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla|evo1": {
+    "point": 16.55,
+    "instance": {
+     "lo": 14.21,
+     "hi": 18.98,
+     "resolved": true,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 6.89,
+     "hi": 25.8,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla|xvla": {
+    "point": 19.97,
+    "instance": {
+     "lo": 17.82,
+     "hi": 22.07,
+     "resolved": true,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 10.2,
+     "hi": 29.75,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla|oft": {
+    "point": 17.66,
+    "instance": {
+     "lo": 15.39,
+     "hi": 19.98,
+     "resolved": true,
+     "reversal": false,
+     "n": 2423,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 9.52,
+     "hi": 25.11,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla|oftplus_sii": {
+    "point": 18.29,
+    "instance": {
+     "lo": 16.08,
+     "hi": 20.47,
+     "resolved": true,
+     "reversal": false,
+     "n": 2482,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 7.89,
+     "hi": 28.45,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|vlajepa": {
+    "point": 37.04,
+    "instance": {
+     "lo": 34.46,
+     "hi": 39.58,
+     "resolved": true,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 28.69,
+     "hi": 46.21,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|molmoact2": {
+    "point": 36.88,
+    "instance": {
+     "lo": 34.3,
+     "hi": 39.46,
+     "resolved": true,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 28.91,
+     "hi": 45.03,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|evo1": {
+    "point": 36.48,
+    "instance": {
+     "lo": 33.9,
+     "hi": 39.06,
+     "resolved": true,
+     "reversal": true,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 29.14,
+     "hi": 44.06,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|xvla": {
+    "point": 39.9,
+    "instance": {
+     "lo": 37.55,
+     "hi": 42.32,
+     "resolved": true,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 32.93,
+     "hi": 46.71,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|oft": {
+    "point": 37.85,
+    "instance": {
+     "lo": 35.29,
+     "hi": 40.32,
+     "resolved": true,
+     "reversal": false,
+     "n": 2423,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 30.54,
+     "hi": 45.95,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "smolvla_plus|oftplus_sii": {
+    "point": 37.99,
+    "instance": {
+     "lo": 35.54,
+     "hi": 40.49,
+     "resolved": true,
+     "reversal": false,
+     "n": 2482,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 28.83,
+     "hi": 47.82,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "vlajepa|molmoact2": {
+    "point": -0.16,
+    "instance": {
+     "lo": -2.1,
+     "hi": 1.79,
+     "resolved": false,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -3.28,
+     "hi": 2.61,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "vlajepa|evo1": {
+    "point": -0.56,
+    "instance": {
+     "lo": -2.58,
+     "hi": 1.51,
+     "resolved": false,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -3.78,
+     "hi": 2.19,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "vlajepa|xvla": {
+    "point": 2.86,
+    "instance": {
+     "lo": 1.03,
+     "hi": 4.57,
+     "resolved": true,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -0.61,
+     "hi": 7.15,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "vlajepa|oft": {
+    "point": 0.91,
+    "instance": {
+     "lo": -1.11,
+     "hi": 2.77,
+     "resolved": false,
+     "reversal": false,
+     "n": 2423,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -1.98,
+     "hi": 3.13,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "vlajepa|oftplus_sii": {
+    "point": 1.29,
+    "instance": {
+     "lo": -0.4,
+     "hi": 3.02,
+     "resolved": false,
+     "reversal": false,
+     "n": 2482,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -1.26,
+     "hi": 3.76,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "molmoact2|evo1": {
+    "point": -0.4,
+    "instance": {
+     "lo": -2.38,
+     "hi": 1.63,
+     "resolved": false,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -2.42,
+     "hi": 1.26,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "molmoact2|xvla": {
+    "point": 3.02,
+    "instance": {
+     "lo": 1.31,
+     "hi": 4.72,
+     "resolved": true,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 0.12,
+     "hi": 6.04,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "molmoact2|oft": {
+    "point": 0.74,
+    "instance": {
+     "lo": -1.28,
+     "hi": 2.64,
+     "resolved": false,
+     "reversal": false,
+     "n": 2423,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -2.88,
+     "hi": 4.25,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "molmoact2|oftplus_sii": {
+    "point": 1.57,
+    "instance": {
+     "lo": -0.28,
+     "hi": 3.42,
+     "resolved": false,
+     "reversal": false,
+     "n": 2482,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -2.15,
+     "hi": 5.07,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "evo1|xvla": {
+    "point": 3.41,
+    "instance": {
+     "lo": 1.51,
+     "hi": 5.24,
+     "resolved": true,
+     "reversal": false,
+     "n": 2519,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": 1.06,
+     "hi": 5.95,
+     "resolved": true,
+     "reversal": false
+    }
+   },
+   "evo1|oft": {
+    "point": 1.11,
+    "instance": {
+     "lo": -0.91,
+     "hi": 3.26,
+     "resolved": false,
+     "reversal": false,
+     "n": 2423,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -2.42,
+     "hi": 4.57,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "evo1|oftplus_sii": {
+    "point": 1.69,
+    "instance": {
+     "lo": -0.16,
+     "hi": 3.71,
+     "resolved": false,
+     "reversal": false,
+     "n": 2482,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -2.12,
+     "hi": 5.4,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "xvla|oft": {
+    "point": -2.15,
+    "instance": {
+     "lo": -4.0,
+     "hi": -0.37,
+     "resolved": true,
+     "reversal": false,
+     "n": 2423,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -7.5,
+     "hi": 1.73,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "xvla|oftplus_sii": {
+    "point": -1.77,
+    "instance": {
+     "lo": -3.46,
+     "hi": -0.08,
+     "resolved": true,
+     "reversal": false,
+     "n": 2482,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -7.58,
+     "hi": 3.06,
+     "resolved": false,
+     "reversal": false
+    }
+   },
+   "oft|oftplus_sii": {
+    "point": 0.8,
+    "instance": {
+     "lo": -0.96,
+     "hi": 2.64,
+     "resolved": false,
+     "reversal": false,
+     "n": 2386,
+     "source": "ordering map"
+    },
+    "cluster": {
+     "lo": -2.53,
+     "hi": 4.36,
+     "resolved": false,
+     "reversal": false
+    }
+   }
+  },
+  "resolved_instance": 25,
+  "resolved_cluster": 22,
+  "lost_under_clustering": [
+   "pi0|pi05",
+   "vlajepa|xvla",
+   "xvla|oft",
+   "xvla|oftplus_sii"
+  ],
+  "gained_under_clustering": [
+   "pi05|molmoact2"
+  ],
+  "large_pairs": 17,
+  "large_pairs_resolved_cluster": 17,
+  "reversals_instance": 2,
+  "reversals_cluster": 1,
+  "mean_width_instance": 4.43,
+  "mean_width_cluster": 10.66
+ }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "task": "Can",
+    "restricted": 0.525,
+    "restricted_ci": [
+      0.35,
+      0.688
+    ],
+    "matched": 0.95,
+    "matched_ci": [
+      0.863,
+      1.0
+    ],
+    "broad": 0.9,
+    "broad_ci": [
+      0.775,
+      0.988
+    ]
+  },
+  {
+    "task": "Lift",
+    "restricted": 0.637,
+    "restricted_ci": [
+      0.45,
+      0.812
+    ],
+    "matched": 0.963,
+    "matched_ci": [
+      0.9,
+      1.0
+    ],
+    "broad": 0.975,
+    "broad_ci": [
+      0.9,
+      1.0
+    ]
+  },
+  {
+    "task": "Square",
+    "restricted": 0.075,
+    "restricted_ci": [
+      0.0,
+      0.175
+    ],
+    "matched": 0.312,
+    "matched_ci": [
+      0.125,
+      0.512
+    ],
+    "broad": 0.237,
+    "broad_ci": [
+      0.1,
+      0.388
+    ]
+  }
+]

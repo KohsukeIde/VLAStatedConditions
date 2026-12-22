@@ -1,0 +1,170 @@
+[
+ {
+  "policy": "evo1",
+  "suite": "libero_10",
+  "delta_pp": 16.5,
+  "source": "horizon extension 2026-09-16, common-instance intersection",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "pi0",
+  "suite": "libero_10",
+  "delta_pp": 5.3,
+  "source": "ver95 Atlas R41 final; rounded source delta",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "pi05",
+  "suite": "libero_10",
+  "delta_pp": 16.4,
+  "source": "ver95 Atlas R41 final; rounded source delta",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "smolvla",
+  "suite": "libero_10",
+  "delta_pp": 10.1,
+  "source": "ver95 Atlas R41 final; rounded source delta",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "smolvla_plus",
+  "suite": "libero_10",
+  "delta_pp": 18.7,
+  "source": "ver95 Atlas R41 final; rounded source delta",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "xvla",
+  "suite": "libero_10",
+  "delta_pp": -8.1,
+  "source": "horizon extension 2026-09-16, common-instance intersection",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "evo1",
+  "suite": "libero_goal",
+  "delta_pp": 15.2,
+  "source": "horizon extension 2026-09-16, common-instance intersection",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "pi0",
+  "suite": "libero_goal",
+  "delta_pp": 1.9,
+  "source": "ver95 Atlas R41 final; rounded source delta",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "pi05",
+  "suite": "libero_goal",
+  "delta_pp": 15.5,
+  "source": "ver95 Atlas R41 final; rounded source delta",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "smolvla",
+  "suite": "libero_goal",
+  "delta_pp": 8.3,
+  "source": "ver95 Atlas R41 final; rounded source delta",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "smolvla_plus",
+  "suite": "libero_goal",
+  "delta_pp": 8.8,
+  "source": "ver95 Atlas R41 final; rounded source delta",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "xvla",
+  "suite": "libero_goal",
+  "delta_pp": -5.4,
+  "source": "horizon extension 2026-09-16, common-instance intersection",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "evo1",
+  "suite": "libero_object",
+  "delta_pp": 33.4,
+  "source": "horizon extension 2026-09-16, common-instance intersection",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "pi0",
+  "suite": "libero_object",
+  "delta_pp": 7.2,
+  "source": "ver95 Atlas R41 final; rounded source delta",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "pi05",
+  "suite": "libero_object",
+  "delta_pp": 32.4,
+  "source": "ver95 Atlas R41 final; rounded source delta",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "smolvla",
+  "suite": "libero_object",
+  "delta_pp": 31.9,
+  "source": "ver95 Atlas R41 final; rounded source delta",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "smolvla_plus",
+  "suite": "libero_object",
+  "delta_pp": 20.4,
+  "source": "ver95 Atlas R41 final; rounded source delta",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "xvla",
+  "suite": "libero_object",
+  "delta_pp": -3.4,
+  "source": "horizon extension 2026-09-16, common-instance intersection",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "evo1",
+  "suite": "libero_spatial",
+  "delta_pp": 22.6,
+  "source": "horizon extension 2026-09-16, common-instance intersection",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "pi0",
+  "suite": "libero_spatial",
+  "delta_pp": 3.2,
+  "source": "ver95 Atlas R41 final; rounded source delta",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "pi05",
+  "suite": "libero_spatial",
+  "delta_pp": 23.9,
+  "source": "ver95 Atlas R41 final; rounded source delta",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "smolvla",
+  "suite": "libero_spatial",
+  "delta_pp": 19.0,
+  "source": "ver95 Atlas R41 final; rounded source delta",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "smolvla_plus",
+  "suite": "libero_spatial",
+  "delta_pp": 30.7,
+  "source": "ver95 Atlas R41 final; rounded source delta",
+  "status": "descriptive_process_rng"
+ },
+ {
+  "policy": "xvla",
+  "suite": "libero_spatial",
+  "delta_pp": -1.2,
+  "source": "horizon extension 2026-09-16, common-instance intersection",
+  "status": "descriptive_process_rng"
+ }
+]

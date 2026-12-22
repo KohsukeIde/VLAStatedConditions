@@ -1,0 +1,32 @@
+128a129,131
+>         # (patched 2026-09-13) re-bind this context; another context may have been freed since.
+>         if hasattr(self.gl_ctx, "make_current"):
+>             self.gl_ctx.make_current()
+166a170,172
+>         # (patched 2026-09-13) see render().
+>         if hasattr(self.gl_ctx, "make_current"):
+>             self.gl_ctx.make_current()
+197a204,218
+>         # (patched 2026-09-13) A stale context is usually finalized by the cyclic garbage
+>         # collector while another context is live. Free it under its own binding and restore
+>         # the previous binding; the unpatched code freed under the live context and then
+>         # released the thread's binding, which broke the live renderer's next pixel read.
+>         prev = None
+>         try:
+>             from robosuite.renderers.context import egl_context as _egl
+>             if isinstance(self.gl_ctx, _egl.EGLGLContext) and self.gl_ctx._context:
+>                 prev = _egl.EGL.eglGetCurrentContext()
+>                 if prev and prev.address == self.gl_ctx._context.address:
+>                     prev = None
+>                 else:
+>                     self.gl_ctx.make_current()
+>         except Exception:
+>             prev = None
+199a221,227
+>         if prev:
+>             try:
+>                 _egl.EGL.eglMakeCurrent(
+>                     _egl.EGL_DISPLAY, _egl.EGL.EGL_NO_SURFACE, _egl.EGL.EGL_NO_SURFACE, prev
+>                 )
+>             except Exception:
+>                 pass

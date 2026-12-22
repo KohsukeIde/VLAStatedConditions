@@ -1,0 +1,98 @@
+[
+  {
+    "suite": "libero_10",
+    "condition": "inclusive",
+    "n": 2519,
+    "counts": {
+      "interface-witnessed": 2503,
+      "privileged-only": 0,
+      "unresolved": 16
+    },
+    "pool": [],
+    "source": "ver95 all-suite ladder; fixed source pool"
+  },
+  {
+    "suite": "libero_10",
+    "condition": "strict",
+    "n": 2519,
+    "counts": {
+      "interface-witnessed": 2485,
+      "privileged-only": 0,
+      "unresolved": 34
+    },
+    "pool": [],
+    "source": "ver95 all-suite ladder; fixed source pool"
+  },
+  {
+    "suite": "libero_goal",
+    "condition": "inclusive",
+    "n": 2591,
+    "counts": {
+      "interface-witnessed": 2456,
+      "privileged-only": 0,
+      "unresolved": 135
+    },
+    "pool": [],
+    "source": "ver95 all-suite ladder; fixed source pool"
+  },
+  {
+    "suite": "libero_goal",
+    "condition": "strict",
+    "n": 2591,
+    "counts": {
+      "interface-witnessed": 2443,
+      "privileged-only": 0,
+      "unresolved": 148
+    },
+    "pool": [],
+    "source": "ver95 all-suite ladder; fixed source pool"
+  },
+  {
+    "suite": "libero_object",
+    "condition": "inclusive",
+    "n": 2518,
+    "counts": {
+      "interface-witnessed": 2501,
+      "privileged-only": 1,
+      "unresolved": 16
+    },
+    "pool": [],
+    "source": "ver95 all-suite ladder; fixed source pool"
+  },
+  {
+    "suite": "libero_object",
+    "condition": "strict",
+    "n": 2518,
+    "counts": {
+      "interface-witnessed": 2488,
+      "privileged-only": 3,
+      "unresolved": 27
+    },
+    "pool": [],
+    "source": "ver95 all-suite ladder; fixed source pool"
+  },
+  {
+    "suite": "libero_spatial",
+    "condition": "inclusive",
+    "n": 2402,
+    "counts": {
+      "interface-witnessed": 2395,
+      "privileged-only": 0,
+      "unresolved": 7
+    },
+    "pool": [],
+    "source": "ver95 all-suite ladder; fixed source pool"
+  },
+  {
+    "suite": "libero_spatial",
+    "condition": "strict",
+    "n": 2402,
+    "counts": {
+      "interface-witnessed": 2388,
+      "privileged-only": 0,
+      "unresolved": 14
+    },
+    "pool": [],
+    "source": "ver95 all-suite ladder; fixed source pool"
+  }
+]

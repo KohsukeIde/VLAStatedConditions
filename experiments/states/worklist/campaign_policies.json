@@ -1,0 +1,698 @@
+{
+ "seedci": [
+  "vlajepa_official_ckpt",
+  "pi05_libero_ckpt"
+ ],
+ "mt5_t1": [
+  "vlajepa_official_ckpt",
+  "pi0_official_ckpt",
+  "pi05_libero_ckpt",
+  "smolvla_official_ckpt",
+  "smolvlap_official_ckpt"
+ ],
+ "mt5_t2": [
+  "vlajepa_official_ckpt",
+  "pi0_official_ckpt",
+  "pi05_libero_ckpt",
+  "smolvla_official_ckpt",
+  "smolvlap_official_ckpt"
+ ],
+ "mt5_t3": [
+  "vlajepa_official_ckpt",
+  "pi0_official_ckpt",
+  "pi05_libero_ckpt",
+  "smolvla_official_ckpt",
+  "smolvlap_official_ckpt"
+ ],
+ "mt5_t4": [
+  "vlajepa_official_ckpt",
+  "pi0_official_ckpt",
+  "pi05_libero_ckpt",
+  "smolvla_official_ckpt",
+  "smolvlap_official_ckpt"
+ ],
+ "mt5_t5": [
+  "vlajepa_official_ckpt",
+  "pi0_official_ckpt",
+  "pi05_libero_ckpt",
+  "smolvla_official_ckpt",
+  "smolvlap_official_ckpt"
+ ],
+ "mt5_t6": [
+  "vlajepa_official_ckpt",
+  "pi0_official_ckpt",
+  "pi05_libero_ckpt",
+  "smolvla_official_ckpt",
+  "smolvlap_official_ckpt"
+ ],
+ "mt5_t7": [
+  "vlajepa_official_ckpt",
+  "pi0_official_ckpt",
+  "pi05_libero_ckpt",
+  "smolvla_official_ckpt",
+  "smolvlap_official_ckpt"
+ ],
+ "mt5_t8": [
+  "vlajepa_official_ckpt",
+  "pi0_official_ckpt",
+  "pi05_libero_ckpt",
+  "smolvla_official_ckpt",
+  "smolvlap_official_ckpt"
+ ],
+ "mt5_t9": [
+  "vlajepa_official_ckpt",
+  "pi0_official_ckpt",
+  "pi05_libero_ckpt",
+  "smolvla_official_ckpt",
+  "smolvlap_official_ckpt"
+ ],
+ "seed3p": [
+  "pi0_official_ckpt",
+  "smolvla_official_ckpt",
+  "smolvlap_official_ckpt"
+ ],
+ "sup2_t0": [
+  "ckpts/xvla"
+ ],
+ "sup4_t1": [
+  "ckpts/xvla"
+ ],
+ "sup4_t2": [
+  "ckpts/xvla"
+ ],
+ "sup4_t3": [
+  "ckpts/xvla"
+ ],
+ "sup4_t4": [
+  "ckpts/xvla"
+ ],
+ "sup4_t5": [
+  "ckpts/xvla"
+ ],
+ "sup4_t6": [
+  "ckpts/xvla"
+ ],
+ "sup4_t7": [
+  "ckpts/xvla"
+ ],
+ "sup4_t8": [
+  "ckpts/xvla"
+ ],
+ "sup4_t9": [
+  "ckpts/xvla"
+ ],
+ "hz10": [
+  "pi05_libero_ckpt",
+  "pi0_official_ckpt",
+  "smolvla_official_ckpt",
+  "smolvlap_official_ckpt"
+ ],
+ "hz10_t1": [
+  "pi05_libero_ckpt",
+  "pi0_official_ckpt",
+  "smolvla_official_ckpt",
+  "smolvlap_official_ckpt"
+ ],
+ "hz10_t2": [
+  "pi05_libero_ckpt",
+  "pi0_official_ckpt",
+  "smolvla_official_ckpt",
+  "smolvlap_official_ckpt"
+ ],
+ "hz10_t3": [
+  "pi05_libero_ckpt",
+  "pi0_official_ckpt",
+  "smolvla_official_ckpt",
+  "smolvlap_official_ckpt"
+ ],
+ "hz10_t4": [
+  "pi05_libero_ckpt",
+  "pi0_official_ckpt",
+  "smolvla_official_ckpt",
+  "smolvlap_official_ckpt"
+ ],
+ "hz10_t5": [
+  "pi05_libero_ckpt",
+  "pi0_official_ckpt",
+  "smolvla_official_ckpt",
+  "smolvlap_official_ckpt"
+ ],
+ "hz10_t6": [
+  "pi05_libero_ckpt",
+  "pi0_official_ckpt",
+  "smolvla_official_ckpt",
+  "smolvlap_official_ckpt"
+ ],
+ "hz10_t7": [
+  "pi05_libero_ckpt",
+  "pi0_official_ckpt",
+  "smolvla_official_ckpt",
+  "smolvlap_official_ckpt"
+ ],
+ "hz10_t8": [
+  "pi05_libero_ckpt",
+  "pi0_official_ckpt",
+  "smolvla_official_ckpt",
+  "smolvlap_official_ckpt"
+ ],
+ "hz10_t9": [
+  "pi05_libero_ckpt",
+  "pi0_official_ckpt",
+  "smolvla_official_ckpt",
+  "smolvlap_official_ckpt"
+ ],
+ "hz10x_t0": [
+  "ckpts/xvla"
+ ],
+ "hz10x_t1": [
+  "ckpts/xvla"
+ ],
+ "hz10x_t2": [
+  "ckpts/xvla"
+ ],
+ "hz10x_t3": [
+  "ckpts/xvla"
+ ],
+ "hz10x_t4": [
+  "ckpts/xvla"
+ ],
+ "hz10x_t5": [
+  "ckpts/xvla"
+ ],
+ "hz10x_t6": [
+  "ckpts/xvla"
+ ],
+ "hz10x_t7": [
+  "ckpts/xvla"
+ ],
+ "hz10x_t8": [
+  "ckpts/xvla"
+ ],
+ "hz10x_t9": [
+  "ckpts/xvla"
+ ],
+ "r3rep_t5_h5": [
+  "pi05_libero_ckpt",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3/checkpoints/last/pretrained_model"
+ ],
+ "o1bench_t5_h5": [
+  "pi05_libero_ckpt",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s11/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s11_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s11_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s11_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s12/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s12_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s12_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s12_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s13/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s13_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s13_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s13_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s11/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s11_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s11_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s11_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s12/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s12_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s12_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s12_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s13/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s13_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s13_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s13_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s11/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s11_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s11_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s11_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s12/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s12_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s12_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s12_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s13/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s13_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s13_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s13_ep_frz/checkpoints/last/pretrained_model"
+ ],
+ "r3rep_t0_h5": [
+  "outputs/train/pi05_vla_curated_n200_task0_ts2/checkpoints/last/pretrained_model",
+  "pi05_libero_ckpt",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3/checkpoints/last/pretrained_model"
+ ],
+ "o1bench_t0_h5": [
+  "pi05_libero_ckpt",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s11/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s11_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s11_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s11_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s12/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s12_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s12_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s12_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s13/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s13_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s13_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s13_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s11/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s11_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s11_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s11_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s12/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s12_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s12_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s12_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s13/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s13_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s13_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s13_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s11/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s11_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s11_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s11_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s12/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s12_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s12_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s12_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s13/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s13_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s13_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s13_ep_frz/checkpoints/last/pretrained_model"
+ ],
+ "r3rep_t8_h5": [
+  "pi05_libero_ckpt",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3/checkpoints/last/pretrained_model"
+ ],
+ "o1bench_t8_h5": [
+  "pi05_libero_ckpt",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s11/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s11_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s11_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s11_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s12/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s12_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s12_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s12_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s13/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s13_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s13_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s13_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s11/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s11_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s11_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s11_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s12/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s12_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s12_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s12_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s13/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s13_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s13_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s13_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s11/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s11_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s11_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s11_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s12/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s12_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s12_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s12_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s13/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s13_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s13_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s13_ep_frz/checkpoints/last/pretrained_model"
+ ],
+ "bs_t5_h5": [
+  "pi05_libero_ckpt",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_bs/checkpoints/last/pretrained_model"
+ ],
+ "bsbench_t5_h5": [
+  "pi05_libero_ckpt",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_bs/checkpoints/last/pretrained_model"
+ ],
+ "bs_t5_h10": [
+  "pi05_libero_ckpt",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_bs/checkpoints/last/pretrained_model"
+ ],
+ "bsbench_t5_h10": [
+  "pi05_libero_ckpt",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_bs/checkpoints/last/pretrained_model"
+ ],
+ "bs_t0_h5": [
+  "pi05_libero_ckpt",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_bs/checkpoints/last/pretrained_model"
+ ],
+ "bsbench_t0_h5": [
+  "pi05_libero_ckpt",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_bs/checkpoints/last/pretrained_model"
+ ],
+ "bs_t0_h10": [
+  "pi05_libero_ckpt",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_bs/checkpoints/last/pretrained_model"
+ ],
+ "bsbench_t0_h10": [
+  "pi05_libero_ckpt",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_bs/checkpoints/last/pretrained_model"
+ ],
+ "bs_t8_h5": [
+  "pi05_libero_ckpt",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_bs/checkpoints/last/pretrained_model"
+ ],
+ "bsbench_t8_h5": [
+  "pi05_libero_ckpt",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_bs/checkpoints/last/pretrained_model"
+ ],
+ "bs_t8_h10": [
+  "pi05_libero_ckpt",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_bs/checkpoints/last/pretrained_model"
+ ],
+ "bsbench_t8_h10": [
+  "pi05_libero_ckpt",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_bs/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_bs/checkpoints/last/pretrained_model"
+ ],
+ "r3rep_t5_h10": [
+  "pi05_libero_ckpt",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3/checkpoints/last/pretrained_model"
+ ],
+ "r3rep_t0_h10": [
+  "outputs/train/pi05_vla_curated_n200_task0_ts3/checkpoints/last/pretrained_model",
+  "pi05_libero_ckpt",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2/checkpoints/last/pretrained_model"
+ ],
+ "r3rep_t8_h10": [
+  "pi05_libero_ckpt",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3/checkpoints/last/pretrained_model"
+ ],
+ "zu_t5_h5": [
+  "pi05_libero_ckpt",
+  "zu_ckpts/t5_Z10",
+  "zu_ckpts/t5_Z01",
+  "zu_ckpts/t5_Z11",
+  "zu_ckpts/Z00rot0"
+ ],
+ "zubench_t5_h5": [
+  "pi05_libero_ckpt",
+  "zu_ckpts/t5_Z10",
+  "zu_ckpts/t5_Z01",
+  "zu_ckpts/t5_Z11",
+  "zu_ckpts/Z00rot0"
+ ],
+ "zu_t0_h5": [
+  "pi05_libero_ckpt",
+  "zu_ckpts/t0_Z10",
+  "zu_ckpts/t0_Z01",
+  "zu_ckpts/t0_Z11",
+  "zu_ckpts/Z00rot0"
+ ],
+ "zubench_t0_h5": [
+  "pi05_libero_ckpt",
+  "zu_ckpts/t0_Z10",
+  "zu_ckpts/t0_Z01",
+  "zu_ckpts/t0_Z11",
+  "zu_ckpts/Z00rot0"
+ ],
+ "zu_t8_h5": [
+  "pi05_libero_ckpt",
+  "zu_ckpts/t8_Z10",
+  "zu_ckpts/t8_Z01",
+  "zu_ckpts/t8_Z11",
+  "zu_ckpts/Z00rot0"
+ ],
+ "zubench_t8_h5": [
+  "pi05_libero_ckpt",
+  "zu_ckpts/t8_Z10",
+  "zu_ckpts/t8_Z01",
+  "zu_ckpts/t8_Z11",
+  "zu_ckpts/Z00rot0"
+ ],
+ "r3frz10_t5_h5": [
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_frz/checkpoints/last/pretrained_model"
+ ],
+ "r3frz10_t0_h5": [
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_frz/checkpoints/last/pretrained_model"
+ ],
+ "r3frz10_t8_h5": [
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_frz/checkpoints/last/pretrained_model"
+ ],
+ "r3dose10_t5_h5": [
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50/checkpoints/last/pretrained_model"
+ ],
+ "r3dose10_t0_h5": [
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50/checkpoints/last/pretrained_model"
+ ],
+ "r3dose10_t8_h5": [
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50/checkpoints/last/pretrained_model"
+ ],
+ "o1_t5_h5": [
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s11/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s11_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s11_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s11_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s12/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s12_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s12_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s12_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s13/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s13_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s13_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts1_n50s13_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s11/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s11_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s11_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s11_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s12/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s12_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s12_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s12_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s13/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s13_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s13_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts2_n50s13_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s11/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s11_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s11_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s11_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s12/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s12_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s12_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s12_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s13/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s13_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s13_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task5_ts3_n50s13_ep_frz/checkpoints/last/pretrained_model"
+ ],
+ "o1_t0_h5": [
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s11/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s11_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s11_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s11_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s12/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s12_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s12_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s12_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s13/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s13_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s13_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts1_n50s13_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s11/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s11_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s11_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s11_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s12/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s12_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s12_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s12_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s13/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s13_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s13_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts2_n50s13_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s11/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s11_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s11_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s11_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s12/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s12_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s12_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s12_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s13/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s13_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s13_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task0_ts3_n50s13_ep_frz/checkpoints/last/pretrained_model"
+ ],
+ "o1_t8_h5": [
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s11/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s11_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s11_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s11_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s12/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s12_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s12_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s12_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s13/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s13_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s13_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts1_n50s13_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s11/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s11_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s11_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s11_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s12/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s12_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s12_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s12_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s13/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s13_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s13_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts2_n50s13_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s11/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s11_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s11_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s11_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s12/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s12_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s12_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s12_ep_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s13/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s13_frz/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s13_ep/checkpoints/last/pretrained_model",
+  "outputs/train/pi05_vla_curated_n200_task8_ts3_n50s13_ep_frz/checkpoints/last/pretrained_model"
+ ],
+ "h5pi05_seedci": [
+  "pi05_libero_ckpt"
+ ],
+ "h5pi05_mt5_t1": [
+  "pi05_libero_ckpt"
+ ],
+ "h5pi05_mt5_t2": [
+  "pi05_libero_ckpt"
+ ],
+ "h5pi05_mt5_t3": [
+  "pi05_libero_ckpt"
+ ],
+ "h5pi05_mt5_t4": [
+  "pi05_libero_ckpt"
+ ],
+ "h5pi05_mt5_t5": [
+  "pi05_libero_ckpt"
+ ],
+ "h5pi05_mt5_t6": [
+  "pi05_libero_ckpt"
+ ],
+ "h5pi05_mt5_t7": [
+  "pi05_libero_ckpt"
+ ],
+ "h5pi05_mt5_t8": [
+  "pi05_libero_ckpt"
+ ],
+ "h5pi05_mt5_t9": [
+  "pi05_libero_ckpt"
+ ]
+}

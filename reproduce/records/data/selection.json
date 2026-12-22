@@ -1,0 +1,46 @@
+{
+  "n_strata": 16,
+  "n_pairs": 6,
+  "positive_pairs": 4,
+  "test_episodes": 29880,
+  "delta": 0.1858024691,
+  "ci95": [
+    0.1216049383,
+    0.2441358025
+  ],
+  "lower95": 0.1317901235,
+  "versus_base": -0.0577160494,
+  "versus_base_ci95": [
+    -0.087808642,
+    -0.025304784
+  ],
+  "rules": [
+    {
+      "rule": "Benchmark selector",
+      "bench": 0.919,
+      "field": 0.444
+    },
+    {
+      "rule": "Reference-field selector",
+      "bench": 0.912,
+      "field": 0.629
+    },
+    {
+      "rule": "Always base",
+      "bench": 0.872,
+      "field": 0.687
+    },
+    {
+      "rule": "Always final",
+      "bench": 0.73,
+      "field": 0.285
+    },
+    {
+      "rule": "Fixed random",
+      "bench": 0.743,
+      "field": 0.489
+    }
+  ],
+  "provenance": "released outcome calculation; reduced panel; historical provenance checks bypassed and disclosed",
+  "source": "ver92 review bundle READ_THIS_FIRST.md (2026-09-12; source_snapshots/phase2_ver92_readme.md, selection-rule table and per-stratum table), computed from results/phase2_rtest_released.csv.gz; closure numbers also in libero_impl/docs/PHASE2_PREREQS_2026-09-03.md section 15 and source_snapshots/phase2_analysis_unverified.json"
+}

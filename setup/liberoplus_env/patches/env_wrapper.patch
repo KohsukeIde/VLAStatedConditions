@@ -1,0 +1,28 @@
+--- libero/libero/envs/env_wrapper.py.orig	2026-09-11 03:06:39.000000000 +0900
++++ libero/libero/envs/env_wrapper.py	2026-09-11 03:39:53.000000000 +0900
+@@ -102,7 +102,7 @@
+     'mapsize' must be a power of two.
+     """
+     assert (mapsize & (mapsize - 1) == 0)
+-    maparray = np.empty((mapsize, mapsize), dtype=np.float_)
++    maparray = np.empty((mapsize, mapsize), dtype=np.float64)
+     maparray[0, 0] = 0
+     stepsize = mapsize
+     wibble = 100
+@@ -150,7 +150,12 @@
+     x = np.array(x) / 255.
+     max_val = x.max()
+     height_x, weight_x = x.shape[0], x.shape[1]
+-    x += c[0] * plasma_fractal(wibbledecay=c[1])[:height_x, :weight_x][..., np.newaxis]
++    # The fractal must cover the image: it used to be a fixed 256, which silently worked only
++    # for renders of 256 or less and raised a broadcast error above that (2026-09-11).
++    mapsize = 1
++    while mapsize < max(height_x, weight_x):
++        mapsize *= 2
++    x += c[0] * plasma_fractal(mapsize=mapsize, wibbledecay=c[1])[:height_x, :weight_x][..., np.newaxis]
+     return np.clip(x * max_val / (max_val + c[0]), 0, 1) * 255
+ 
+ def glass_blur(x, severity=1):
+=== upstream
+4976dc30028e805ff8094b55501d532c48fec182
+https://github.com/sylvestf/LIBERO-plus.git

@@ -1,0 +1,18 @@
+# Python and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.venv/
+venv/
+
+# Local environments and generated experiment outputs
+.env
+.DS_Store
+outputs/
+results/
+checkpoints/
+third_party/
+wandb/

@@ -1,0 +1,44 @@
+{
+ "what": "pi0.5 at ten executed actions on LeRobot's default LIBERO evaluation loop, which produced the published LeRobot results. Kept only for the published-parity check of Appendix D; every other standard-LIBERO value in the paper comes from the fixed-order rerun.",
+ "recovered_from": "git a61f52b^:data/e0_calibration.json (the last version before the fixed-order import)",
+ "documented": {
+  "libero_object": 99.0,
+  "libero_spatial": 97.0,
+  "libero_goal": 98.0,
+  "libero_10": 96.0
+ },
+ "rows": [
+  {
+   "policy": "pi05",
+   "suite": "libero_spatial",
+   "condition": "h10",
+   "n": 500,
+   "success_pct": 96.6,
+   "source": "ver95 Atlas R41 / campaign final E0"
+  },
+  {
+   "policy": "pi05",
+   "suite": "libero_object",
+   "condition": "h10",
+   "n": 500,
+   "success_pct": 99.6,
+   "source": "ver95 Atlas R41 / campaign final E0"
+  },
+  {
+   "policy": "pi05",
+   "suite": "libero_goal",
+   "condition": "h10",
+   "n": 500,
+   "success_pct": 97.8,
+   "source": "ver95 Atlas R41 / campaign final E0"
+  },
+  {
+   "policy": "pi05",
+   "suite": "libero_10",
+   "condition": "h10",
+   "n": 500,
+   "success_pct": 95.8,
+   "source": "ver95 Atlas R41 / campaign final E0"
+  }
+ ]
+}

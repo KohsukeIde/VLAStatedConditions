@@ -1,0 +1,757 @@
+{
+  "reference_model": "VLA-JEPA",
+  "checkpoint": "vlajepa_official_ckpt",
+  "raw_policy_labels": [
+    "vjepa",
+    "vlajepa_official_ckpt"
+  ],
+  "hugging_face_id": "lerobot/VLA-JEPA-LIBERO",
+  "checkpoint_revision": null,
+  "checkpoint_digest": null,
+  "threshold": 0.75,
+  "evaluation_seeds": [
+    0,
+    1,
+    2
+  ],
+  "initial_states": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "candidate_count": 50,
+  "kept_count": 27,
+  "candidates": [
+    {
+      "task": 0,
+      "dx": -0.08,
+      "dy": 0.0,
+      "successes": 51,
+      "trials": 60,
+      "success_rate": 0.85,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 18,
+        "1": 17,
+        "2": 16
+      }
+    },
+    {
+      "task": 0,
+      "dx": 0.0,
+      "dy": -0.08,
+      "successes": 50,
+      "trials": 60,
+      "success_rate": 0.8333333333333334,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 18,
+        "1": 15,
+        "2": 17
+      }
+    },
+    {
+      "task": 0,
+      "dx": 0.04,
+      "dy": 0.0,
+      "successes": 58,
+      "trials": 60,
+      "success_rate": 0.9666666666666667,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 20,
+        "1": 19,
+        "2": 19
+      }
+    },
+    {
+      "task": 0,
+      "dx": 0.08,
+      "dy": 0.0,
+      "successes": 53,
+      "trials": 60,
+      "success_rate": 0.8833333333333333,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 19,
+        "1": 17,
+        "2": 17
+      }
+    },
+    {
+      "task": 0,
+      "dx": 0.12,
+      "dy": 0.0,
+      "successes": 52,
+      "trials": 60,
+      "success_rate": 0.8666666666666667,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 18,
+        "1": 17,
+        "2": 17
+      }
+    },
+    {
+      "task": 1,
+      "dx": -0.08,
+      "dy": 0.0,
+      "successes": 60,
+      "trials": 60,
+      "success_rate": 1.0,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 20,
+        "1": 20,
+        "2": 20
+      }
+    },
+    {
+      "task": 1,
+      "dx": 0.0,
+      "dy": -0.08,
+      "successes": 56,
+      "trials": 60,
+      "success_rate": 0.9333333333333333,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 19,
+        "1": 19,
+        "2": 18
+      }
+    },
+    {
+      "task": 1,
+      "dx": 0.04,
+      "dy": 0.0,
+      "successes": 49,
+      "trials": 60,
+      "success_rate": 0.8166666666666667,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 17,
+        "1": 16,
+        "2": 16
+      }
+    },
+    {
+      "task": 1,
+      "dx": 0.08,
+      "dy": 0.0,
+      "successes": 13,
+      "trials": 60,
+      "success_rate": 0.21666666666666667,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 4,
+        "1": 3,
+        "2": 6
+      }
+    },
+    {
+      "task": 1,
+      "dx": 0.12,
+      "dy": 0.0,
+      "successes": 10,
+      "trials": 60,
+      "success_rate": 0.16666666666666666,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 4,
+        "1": 4,
+        "2": 2
+      }
+    },
+    {
+      "task": 2,
+      "dx": -0.08,
+      "dy": 0.0,
+      "successes": 52,
+      "trials": 60,
+      "success_rate": 0.8666666666666667,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 18,
+        "1": 18,
+        "2": 16
+      }
+    },
+    {
+      "task": 2,
+      "dx": 0.0,
+      "dy": -0.08,
+      "successes": 58,
+      "trials": 60,
+      "success_rate": 0.9666666666666667,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 19,
+        "1": 19,
+        "2": 20
+      }
+    },
+    {
+      "task": 2,
+      "dx": 0.04,
+      "dy": 0.0,
+      "successes": 58,
+      "trials": 60,
+      "success_rate": 0.9666666666666667,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 19,
+        "1": 19,
+        "2": 20
+      }
+    },
+    {
+      "task": 2,
+      "dx": 0.08,
+      "dy": 0.0,
+      "successes": 49,
+      "trials": 60,
+      "success_rate": 0.8166666666666667,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 15,
+        "1": 18,
+        "2": 16
+      }
+    },
+    {
+      "task": 2,
+      "dx": 0.12,
+      "dy": 0.0,
+      "successes": 11,
+      "trials": 60,
+      "success_rate": 0.18333333333333332,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 4,
+        "1": 5,
+        "2": 2
+      }
+    },
+    {
+      "task": 3,
+      "dx": -0.08,
+      "dy": 0.0,
+      "successes": 53,
+      "trials": 60,
+      "success_rate": 0.8833333333333333,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 18,
+        "1": 17,
+        "2": 18
+      }
+    },
+    {
+      "task": 3,
+      "dx": 0.0,
+      "dy": -0.08,
+      "successes": 37,
+      "trials": 60,
+      "success_rate": 0.6166666666666667,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 13,
+        "1": 10,
+        "2": 14
+      }
+    },
+    {
+      "task": 3,
+      "dx": 0.04,
+      "dy": 0.0,
+      "successes": 52,
+      "trials": 60,
+      "success_rate": 0.8666666666666667,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 18,
+        "1": 16,
+        "2": 18
+      }
+    },
+    {
+      "task": 3,
+      "dx": 0.08,
+      "dy": 0.0,
+      "successes": 15,
+      "trials": 60,
+      "success_rate": 0.25,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 3,
+        "1": 6,
+        "2": 6
+      }
+    },
+    {
+      "task": 3,
+      "dx": 0.12,
+      "dy": 0.0,
+      "successes": 0,
+      "trials": 60,
+      "success_rate": 0.0,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      }
+    },
+    {
+      "task": 4,
+      "dx": -0.08,
+      "dy": 0.0,
+      "successes": 17,
+      "trials": 60,
+      "success_rate": 0.2833333333333333,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 3,
+        "1": 9,
+        "2": 5
+      }
+    },
+    {
+      "task": 4,
+      "dx": 0.0,
+      "dy": -0.08,
+      "successes": 53,
+      "trials": 60,
+      "success_rate": 0.8833333333333333,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 17,
+        "1": 18,
+        "2": 18
+      }
+    },
+    {
+      "task": 4,
+      "dx": 0.04,
+      "dy": 0.0,
+      "successes": 53,
+      "trials": 60,
+      "success_rate": 0.8833333333333333,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 17,
+        "1": 18,
+        "2": 18
+      }
+    },
+    {
+      "task": 4,
+      "dx": 0.08,
+      "dy": 0.0,
+      "successes": 12,
+      "trials": 60,
+      "success_rate": 0.2,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 3,
+        "1": 3,
+        "2": 6
+      }
+    },
+    {
+      "task": 4,
+      "dx": 0.12,
+      "dy": 0.0,
+      "successes": 0,
+      "trials": 60,
+      "success_rate": 0.0,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      }
+    },
+    {
+      "task": 5,
+      "dx": -0.08,
+      "dy": 0.0,
+      "successes": 60,
+      "trials": 60,
+      "success_rate": 1.0,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 20,
+        "1": 20,
+        "2": 20
+      }
+    },
+    {
+      "task": 5,
+      "dx": 0.0,
+      "dy": -0.08,
+      "successes": 3,
+      "trials": 60,
+      "success_rate": 0.05,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 1,
+        "1": 1,
+        "2": 1
+      }
+    },
+    {
+      "task": 5,
+      "dx": 0.04,
+      "dy": 0.0,
+      "successes": 54,
+      "trials": 60,
+      "success_rate": 0.9,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 16,
+        "1": 19,
+        "2": 19
+      }
+    },
+    {
+      "task": 5,
+      "dx": 0.08,
+      "dy": 0.0,
+      "successes": 42,
+      "trials": 60,
+      "success_rate": 0.7,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 13,
+        "1": 15,
+        "2": 14
+      }
+    },
+    {
+      "task": 5,
+      "dx": 0.12,
+      "dy": 0.0,
+      "successes": 26,
+      "trials": 60,
+      "success_rate": 0.43333333333333335,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 6,
+        "1": 10,
+        "2": 10
+      }
+    },
+    {
+      "task": 6,
+      "dx": -0.08,
+      "dy": 0.0,
+      "successes": 40,
+      "trials": 60,
+      "success_rate": 0.6666666666666666,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 13,
+        "1": 13,
+        "2": 14
+      }
+    },
+    {
+      "task": 6,
+      "dx": 0.0,
+      "dy": -0.08,
+      "successes": 57,
+      "trials": 60,
+      "success_rate": 0.95,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 20,
+        "1": 18,
+        "2": 19
+      }
+    },
+    {
+      "task": 6,
+      "dx": 0.04,
+      "dy": 0.0,
+      "successes": 60,
+      "trials": 60,
+      "success_rate": 1.0,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 20,
+        "1": 20,
+        "2": 20
+      }
+    },
+    {
+      "task": 6,
+      "dx": 0.08,
+      "dy": 0.0,
+      "successes": 42,
+      "trials": 60,
+      "success_rate": 0.7,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 14,
+        "1": 13,
+        "2": 15
+      }
+    },
+    {
+      "task": 6,
+      "dx": 0.12,
+      "dy": 0.0,
+      "successes": 18,
+      "trials": 60,
+      "success_rate": 0.3,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 4,
+        "1": 8,
+        "2": 6
+      }
+    },
+    {
+      "task": 7,
+      "dx": -0.08,
+      "dy": 0.0,
+      "successes": 40,
+      "trials": 60,
+      "success_rate": 0.6666666666666666,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 13,
+        "1": 14,
+        "2": 13
+      }
+    },
+    {
+      "task": 7,
+      "dx": 0.0,
+      "dy": -0.08,
+      "successes": 28,
+      "trials": 60,
+      "success_rate": 0.4666666666666667,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 10,
+        "1": 11,
+        "2": 7
+      }
+    },
+    {
+      "task": 7,
+      "dx": 0.04,
+      "dy": 0.0,
+      "successes": 55,
+      "trials": 60,
+      "success_rate": 0.9166666666666666,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 19,
+        "1": 19,
+        "2": 17
+      }
+    },
+    {
+      "task": 7,
+      "dx": 0.08,
+      "dy": 0.0,
+      "successes": 3,
+      "trials": 60,
+      "success_rate": 0.05,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 1,
+        "1": 1,
+        "2": 1
+      }
+    },
+    {
+      "task": 7,
+      "dx": 0.12,
+      "dy": 0.0,
+      "successes": 0,
+      "trials": 60,
+      "success_rate": 0.0,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      }
+    },
+    {
+      "task": 8,
+      "dx": -0.08,
+      "dy": 0.0,
+      "successes": 49,
+      "trials": 60,
+      "success_rate": 0.8166666666666667,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 18,
+        "1": 16,
+        "2": 15
+      }
+    },
+    {
+      "task": 8,
+      "dx": 0.0,
+      "dy": -0.08,
+      "successes": 60,
+      "trials": 60,
+      "success_rate": 1.0,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 20,
+        "1": 20,
+        "2": 20
+      }
+    },
+    {
+      "task": 8,
+      "dx": 0.04,
+      "dy": 0.0,
+      "successes": 59,
+      "trials": 60,
+      "success_rate": 0.9833333333333333,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 20,
+        "1": 19,
+        "2": 20
+      }
+    },
+    {
+      "task": 8,
+      "dx": 0.08,
+      "dy": 0.0,
+      "successes": 45,
+      "trials": 60,
+      "success_rate": 0.75,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 15,
+        "1": 15,
+        "2": 15
+      }
+    },
+    {
+      "task": 8,
+      "dx": 0.12,
+      "dy": 0.0,
+      "successes": 11,
+      "trials": 60,
+      "success_rate": 0.18333333333333332,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 3,
+        "1": 4,
+        "2": 4
+      }
+    },
+    {
+      "task": 9,
+      "dx": -0.08,
+      "dy": 0.0,
+      "successes": 58,
+      "trials": 60,
+      "success_rate": 0.9666666666666667,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 20,
+        "1": 20,
+        "2": 18
+      }
+    },
+    {
+      "task": 9,
+      "dx": 0.0,
+      "dy": -0.08,
+      "successes": 27,
+      "trials": 60,
+      "success_rate": 0.45,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 9,
+        "1": 9,
+        "2": 9
+      }
+    },
+    {
+      "task": 9,
+      "dx": 0.04,
+      "dy": 0.0,
+      "successes": 59,
+      "trials": 60,
+      "success_rate": 0.9833333333333333,
+      "kept": true,
+      "successes_by_seed": {
+        "0": 20,
+        "1": 20,
+        "2": 19
+      }
+    },
+    {
+      "task": 9,
+      "dx": 0.08,
+      "dy": 0.0,
+      "successes": 8,
+      "trials": 60,
+      "success_rate": 0.13333333333333333,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 3,
+        "1": 3,
+        "2": 2
+      }
+    },
+    {
+      "task": 9,
+      "dx": 0.12,
+      "dy": 0.0,
+      "successes": 0,
+      "trials": 60,
+      "success_rate": 0.0,
+      "kept": false,
+      "successes_by_seed": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      }
+    }
+  ],
+  "cross_checks": {
+    "historical_mask_cells": 15,
+    "historical_mask_tasks": [
+      "0",
+      "5",
+      "8"
+    ],
+    "selection_json": "selection.json describes adaptation checkpoint selection and contains no condition mask; not a 50-cell cross-check"
+  },
+  "input_sha256": {
+    "data/pinned/C2_pinned_episodes.jsonl.gz": "10556f8e0e42666e7e194453ff4f2c415617547ba89d73d2002e6a2f7698d431",
+    "source_snapshots/REFERENCE_MASKS.v1.json": "2632113bd233cd5d3efd8a41276acc2a79b7d7b38085b0ed27620d36af5e8a4b",
+    "data/selection.json": "89048aef58ccce51139846aaca08af14283e09559cb741c45b78cba4400ad239"
+  }
+}

@@ -1,0 +1,422 @@
+[
+ {
+  "policy": "dbcogact",
+  "bench": "wx",
+  "chunk": 10,
+  "task": "widowx_carrot_on_plate",
+  "n": 24,
+  "successes": 10,
+  "success": 0.4167,
+  "job": "2353713"
+ },
+ {
+  "policy": "dbcogact",
+  "bench": "wx",
+  "chunk": 10,
+  "task": "widowx_put_eggplant_in_basket",
+  "n": 24,
+  "successes": 19,
+  "success": 0.7917,
+  "job": "2353713"
+ },
+ {
+  "policy": "dbcogact",
+  "bench": "wx",
+  "chunk": 10,
+  "task": "widowx_spoon_on_towel",
+  "n": 24,
+  "successes": 8,
+  "success": 0.3333,
+  "job": "2353713"
+ },
+ {
+  "policy": "dbcogact",
+  "bench": "wx",
+  "chunk": 10,
+  "task": "widowx_stack_cube",
+  "n": 24,
+  "successes": 7,
+  "success": 0.2917,
+  "job": "2353713"
+ },
+ {
+  "policy": "dbcogact",
+  "bench": "wx",
+  "chunk": 1,
+  "task": "widowx_carrot_on_plate",
+  "n": 24,
+  "successes": 0,
+  "success": 0.0,
+  "job": "2353712"
+ },
+ {
+  "policy": "dbcogact",
+  "bench": "wx",
+  "chunk": 1,
+  "task": "widowx_put_eggplant_in_basket",
+  "n": 24,
+  "successes": 8,
+  "success": 0.3333,
+  "job": "2353712"
+ },
+ {
+  "policy": "dbcogact",
+  "bench": "wx",
+  "chunk": 1,
+  "task": "widowx_spoon_on_towel",
+  "n": 24,
+  "successes": 0,
+  "success": 0.0,
+  "job": "2353712"
+ },
+ {
+  "policy": "dbcogact",
+  "bench": "wx",
+  "chunk": 1,
+  "task": "widowx_stack_cube",
+  "n": 24,
+  "successes": 0,
+  "success": 0.0,
+  "job": "2353712"
+ },
+ {
+  "policy": "dbcogact",
+  "bench": "wx",
+  "chunk": 5,
+  "task": "widowx_carrot_on_plate",
+  "n": 24,
+  "successes": 8,
+  "success": 0.3333,
+  "job": "2353522"
+ },
+ {
+  "policy": "dbcogact",
+  "bench": "wx",
+  "chunk": 5,
+  "task": "widowx_put_eggplant_in_basket",
+  "n": 24,
+  "successes": 17,
+  "success": 0.7083,
+  "job": "2353522"
+ },
+ {
+  "policy": "dbcogact",
+  "bench": "wx",
+  "chunk": 5,
+  "task": "widowx_spoon_on_towel",
+  "n": 24,
+  "successes": 10,
+  "success": 0.4167,
+  "job": "2353522"
+ },
+ {
+  "policy": "dbcogact",
+  "bench": "wx",
+  "chunk": 5,
+  "task": "widowx_stack_cube",
+  "n": 24,
+  "successes": 6,
+  "success": 0.25,
+  "job": "2353522"
+ },
+ {
+  "policy": "xvla_gr",
+  "bench": "gr_vm",
+  "chunk": 10,
+  "task": "google_robot_close_drawer",
+  "n": 24,
+  "successes": 2,
+  "success": 0.0833,
+  "job": "2353701"
+ },
+ {
+  "policy": "xvla_gr",
+  "bench": "gr_vm",
+  "chunk": 10,
+  "task": "google_robot_move_near",
+  "n": 24,
+  "successes": 24,
+  "success": 1.0,
+  "job": "2353701"
+ },
+ {
+  "policy": "xvla_gr",
+  "bench": "gr_vm",
+  "chunk": 10,
+  "task": "google_robot_open_drawer",
+  "n": 24,
+  "successes": 0,
+  "success": 0.0,
+  "job": "2353701"
+ },
+ {
+  "policy": "xvla_gr",
+  "bench": "gr_vm",
+  "chunk": 10,
+  "task": "google_robot_pick_coke_can",
+  "n": 24,
+  "successes": 24,
+  "success": 1.0,
+  "job": "2353701"
+ },
+ {
+  "policy": "xvla_gr",
+  "bench": "gr_vm",
+  "chunk": 10,
+  "task": "google_robot_pick_object",
+  "n": 24,
+  "successes": 24,
+  "success": 1.0,
+  "job": "2353701"
+ },
+ {
+  "policy": "xvla_gr",
+  "bench": "gr_vm",
+  "chunk": 10,
+  "task": "google_robot_place_in_closed_drawer",
+  "n": 24,
+  "successes": 0,
+  "success": 0.0,
+  "job": "2353701"
+ },
+ {
+  "policy": "xvla_gr",
+  "bench": "gr_vm",
+  "chunk": 30,
+  "task": "google_robot_close_drawer",
+  "n": 24,
+  "successes": 0,
+  "success": 0.0,
+  "job": "2353702"
+ },
+ {
+  "policy": "xvla_gr",
+  "bench": "gr_vm",
+  "chunk": 30,
+  "task": "google_robot_move_near",
+  "n": 24,
+  "successes": 23,
+  "success": 0.9583,
+  "job": "2353702"
+ },
+ {
+  "policy": "xvla_gr",
+  "bench": "gr_vm",
+  "chunk": 30,
+  "task": "google_robot_open_drawer",
+  "n": 24,
+  "successes": 0,
+  "success": 0.0,
+  "job": "2353702"
+ },
+ {
+  "policy": "xvla_gr",
+  "bench": "gr_vm",
+  "chunk": 30,
+  "task": "google_robot_pick_coke_can",
+  "n": 24,
+  "successes": 23,
+  "success": 0.9583,
+  "job": "2353702"
+ },
+ {
+  "policy": "xvla_gr",
+  "bench": "gr_vm",
+  "chunk": 30,
+  "task": "google_robot_pick_object",
+  "n": 24,
+  "successes": 24,
+  "success": 1.0,
+  "job": "2353702"
+ },
+ {
+  "policy": "xvla_gr",
+  "bench": "gr_vm",
+  "chunk": 30,
+  "task": "google_robot_place_in_closed_drawer",
+  "n": 24,
+  "successes": 0,
+  "success": 0.0,
+  "job": "2353702"
+ },
+ {
+  "policy": "xvla_gr",
+  "bench": "gr_vm",
+  "chunk": 5,
+  "task": "google_robot_close_drawer",
+  "n": 24,
+  "successes": 1,
+  "success": 0.0417,
+  "job": "2353700"
+ },
+ {
+  "policy": "xvla_gr",
+  "bench": "gr_vm",
+  "chunk": 5,
+  "task": "google_robot_move_near",
+  "n": 24,
+  "successes": 15,
+  "success": 0.625,
+  "job": "2353700"
+ },
+ {
+  "policy": "xvla_gr",
+  "bench": "gr_vm",
+  "chunk": 5,
+  "task": "google_robot_open_drawer",
+  "n": 24,
+  "successes": 0,
+  "success": 0.0,
+  "job": "2353700"
+ },
+ {
+  "policy": "xvla_gr",
+  "bench": "gr_vm",
+  "chunk": 5,
+  "task": "google_robot_pick_coke_can",
+  "n": 24,
+  "successes": 24,
+  "success": 1.0,
+  "job": "2353700"
+ },
+ {
+  "policy": "xvla_gr",
+  "bench": "gr_vm",
+  "chunk": 5,
+  "task": "google_robot_pick_object",
+  "n": 24,
+  "successes": 24,
+  "success": 1.0,
+  "job": "2353700"
+ },
+ {
+  "policy": "xvla_gr",
+  "bench": "gr_vm",
+  "chunk": 5,
+  "task": "google_robot_place_in_closed_drawer",
+  "n": 24,
+  "successes": 0,
+  "success": 0.0,
+  "job": "2353700"
+ },
+ {
+  "policy": "xvla_wx",
+  "bench": "wx",
+  "chunk": 10,
+  "task": "widowx_carrot_on_plate",
+  "n": 24,
+  "successes": 9,
+  "success": 0.375,
+  "job": "2353698"
+ },
+ {
+  "policy": "xvla_wx",
+  "bench": "wx",
+  "chunk": 10,
+  "task": "widowx_put_eggplant_in_basket",
+  "n": 24,
+  "successes": 0,
+  "success": 0.0,
+  "job": "2353698"
+ },
+ {
+  "policy": "xvla_wx",
+  "bench": "wx",
+  "chunk": 10,
+  "task": "widowx_spoon_on_towel",
+  "n": 24,
+  "successes": 14,
+  "success": 0.5833,
+  "job": "2353698"
+ },
+ {
+  "policy": "xvla_wx",
+  "bench": "wx",
+  "chunk": 10,
+  "task": "widowx_stack_cube",
+  "n": 24,
+  "successes": 6,
+  "success": 0.25,
+  "job": "2353698"
+ },
+ {
+  "policy": "xvla_wx",
+  "bench": "wx",
+  "chunk": 30,
+  "task": "widowx_carrot_on_plate",
+  "n": 24,
+  "successes": 24,
+  "success": 1.0,
+  "job": "2353699"
+ },
+ {
+  "policy": "xvla_wx",
+  "bench": "wx",
+  "chunk": 30,
+  "task": "widowx_put_eggplant_in_basket",
+  "n": 24,
+  "successes": 23,
+  "success": 0.9583,
+  "job": "2353699"
+ },
+ {
+  "policy": "xvla_wx",
+  "bench": "wx",
+  "chunk": 30,
+  "task": "widowx_spoon_on_towel",
+  "n": 24,
+  "successes": 23,
+  "success": 0.9583,
+  "job": "2353699"
+ },
+ {
+  "policy": "xvla_wx",
+  "bench": "wx",
+  "chunk": 30,
+  "task": "widowx_stack_cube",
+  "n": 24,
+  "successes": 20,
+  "success": 0.8333,
+  "job": "2353699"
+ },
+ {
+  "policy": "xvla_wx",
+  "bench": "wx",
+  "chunk": 5,
+  "task": "widowx_carrot_on_plate",
+  "n": 24,
+  "successes": 0,
+  "success": 0.0,
+  "job": "2353511"
+ },
+ {
+  "policy": "xvla_wx",
+  "bench": "wx",
+  "chunk": 5,
+  "task": "widowx_put_eggplant_in_basket",
+  "n": 24,
+  "successes": 0,
+  "success": 0.0,
+  "job": "2353511"
+ },
+ {
+  "policy": "xvla_wx",
+  "bench": "wx",
+  "chunk": 5,
+  "task": "widowx_spoon_on_towel",
+  "n": 24,
+  "successes": 0,
+  "success": 0.0,
+  "job": "2353511"
+ },
+ {
+  "policy": "xvla_wx",
+  "bench": "wx",
+  "chunk": 5,
+  "task": "widowx_stack_cube",
+  "n": 24,
+  "successes": 0,
+  "success": 0.0,
+  "job": "2353511"
+ }
+]

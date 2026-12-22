@@ -1,0 +1,92 @@
+[
+  {
+    "task": 2,
+    "direction": "pi0.5 - pi0",
+    "bench": -0.116667,
+    "bench_ci": [
+      -0.316667,
+      0.066667
+    ],
+    "field": 0.329167,
+    "field_ci": [
+      0.2625,
+      0.4
+    ],
+    "classification": "one-side"
+  },
+  {
+    "task": 2,
+    "direction": "pi0.5 - SmolVLA+",
+    "bench": -0.116667,
+    "bench_ci": [
+      -0.333333,
+      0.083333
+    ],
+    "field": 0.225,
+    "field_ci": [
+      0.1375,
+      0.316667
+    ],
+    "classification": "one-side"
+  },
+  {
+    "task": 4,
+    "direction": "SmolVLA+ - SmolVLA",
+    "bench": 0.1,
+    "bench_ci": [
+      -0.066667,
+      0.266667
+    ],
+    "field": -0.25,
+    "field_ci": [
+      -0.35,
+      -0.15
+    ],
+    "classification": "one-side"
+  },
+  {
+    "task": 6,
+    "direction": "SmolVLA+ - pi0.5",
+    "bench": 0.083333,
+    "bench_ci": [
+      -0.05,
+      0.25
+    ],
+    "field": -0.025,
+    "field_ci": [
+      -0.166667,
+      0.108333
+    ],
+    "classification": "directional"
+  },
+  {
+    "task": 9,
+    "direction": "SmolVLA - pi0.5",
+    "bench": 0.066667,
+    "bench_ci": [
+      -0.1,
+      0.25
+    ],
+    "field": -0.383333,
+    "field_ci": [
+      -0.55,
+      -0.225
+    ],
+    "classification": "one-side"
+  },
+  {
+    "task": 9,
+    "direction": "SmolVLA+ - pi0.5",
+    "bench": 0.216667,
+    "bench_ci": [
+      0.05,
+      0.383333
+    ],
+    "field": -0.316667,
+    "field_ci": [
+      -0.516667,
+      -0.116667
+    ],
+    "classification": "both-sides"
+  }
+]

@@ -1,0 +1,273 @@
+{
+ "task": 0,
+ "bddl": "pick_up_the_alphabet_soup_and_place_it_in_the_basket.bddl",
+ "state_index": 0,
+ "image_size": [
+  1024,
+  1024
+ ],
+ "settle": "env.reset(); set_init_state(s); 10 x step([0]*6+[-1])  (lerobot LiberoEnv.reset)",
+ "shift_hook": "flattened column 10 (+dx) = alphabet_soup_1_joint0 x",
+ "renders": {
+  "standard": {
+   "target_world_xyz_settled": [
+    -0.11909425574469137,
+    -0.2397812173509832,
+    0.03839291036997595
+   ],
+   "commanded_target_xy": [
+    -0.12,
+    -0.24000000000000002
+   ],
+   "top": {
+    "file": "task0_standard_top.png",
+    "camera": {
+     "pos": [
+      -0.019999999552965164,
+      0.0,
+      2.0
+     ],
+     "forward": [
+      -6.123234262925839e-17,
+      7.498798786105971e-33,
+      -1.0
+     ],
+     "up": [
+      -1.0,
+      1.2246468525851679e-16,
+      6.123234262925839e-17
+     ],
+     "frustum_center": 0.0,
+     "frustum_width": 0.0,
+     "frustum_bottom": -0.4000000059604645,
+     "frustum_top": 0.4000000059604645,
+     "frustum_near": 0.010609815828502178,
+     "orthographic": 1,
+     "note": "averaged mono camera (mjv_averageCamera)",
+     "type": "free",
+     "lookat": [
+      -0.02,
+      0.0,
+      0.0
+     ],
+     "distance": 2.0,
+     "elevation": -90.0,
+     "azimuth": 180.0,
+     "vertical_extent_m": 0.8,
+     "metres_per_pixel": 0.00078125,
+     "pixel_map": "u = (W-1)/2 + (y_world - lookat_y)/mpp ; v = (H-1)/2 + (x_world - lookat_x)/mpp  (image up = world -x, image right = world +y)"
+    },
+    "target_bbox_px": {
+     "x_min": 159,
+     "y_min": 343,
+     "x_max": 249,
+     "y_max": 427,
+     "cx": 202.24913434903047,
+     "cy": 384.78687673130196
+    },
+    "target_pixels": 5776
+   },
+   "agent": {
+    "file": "task0_standard_agent.png",
+    "camera": {
+     "pos": [
+      0.8965773582458496,
+      5.234032869338989e-07,
+      0.6499999761581421
+     ],
+     "forward": [
+      -0.8487653136253357,
+      -1.5430955500050914e-06,
+      -0.5287697315216064
+     ],
+     "up": [
+      -0.5287697315216064,
+      -7.823149417163222e-07,
+      0.8487653136253357
+     ],
+     "frustum_center": 0.0,
+     "frustum_width": 0.0,
+     "frustum_bottom": -0.004394729621708393,
+     "frustum_top": 0.004394729621708393,
+     "frustum_near": 0.010609815828502178,
+     "orthographic": 0,
+     "note": "averaged mono camera (mjv_averageCamera)",
+     "type": "fixed",
+     "name": "agentview",
+     "cam_pos_world": [
+      0.8965773716836134,
+      5.216182733499864e-07,
+      0.65
+     ],
+     "cam_xmat_world": [
+      -1.7233905013069872e-06,
+      -0.5287697435529835,
+      0.8487653140297038,
+      0.9999999999985034,
+      -7.823149652530503e-07,
+      1.5430955956352577e-06,
+      -1.5194045527300304e-07,
+      0.848765314031093,
+      0.5287697435535403
+     ],
+     "fovy_deg": 45.0
+    },
+    "target_bbox_px": {
+     "x_min": 219,
+     "y_min": 439,
+     "x_max": 295,
+     "y_max": 534,
+     "cx": 258.09056603773587,
+     "cy": 485.2649712879409
+    },
+    "target_pixels": 6095
+   },
+   "agent_mirrored": {
+    "file": "task0_standard_agent_mirrored.png",
+    "note": "agentview mirrored left-right, as in the paper's rollout frames",
+    "target_bbox_px": {
+     "x_min": 728,
+     "y_min": 439,
+     "x_max": 804,
+     "y_max": 534,
+     "cx": 764.9094339622641,
+     "cy": 485.2649712879409
+    }
+   }
+  },
+  "shift8x": {
+   "target_world_xyz_settled": [
+    -0.03909425574469146,
+    -0.23978121735098323,
+    0.03839291036997595
+   ],
+   "commanded_target_xy": [
+    -0.039999999999999994,
+    -0.24000000000000002
+   ],
+   "top": {
+    "file": "task0_shift8x_top.png",
+    "camera": {
+     "pos": [
+      -0.019999999552965164,
+      0.0,
+      2.0
+     ],
+     "forward": [
+      -6.123234262925839e-17,
+      7.498798786105971e-33,
+      -1.0
+     ],
+     "up": [
+      -1.0,
+      1.2246468525851679e-16,
+      6.123234262925839e-17
+     ],
+     "frustum_center": 0.0,
+     "frustum_width": 0.0,
+     "frustum_bottom": -0.4000000059604645,
+     "frustum_top": 0.4000000059604645,
+     "frustum_near": 0.010609815828502178,
+     "orthographic": 1,
+     "note": "averaged mono camera (mjv_averageCamera)",
+     "type": "free",
+     "lookat": [
+      -0.02,
+      0.0,
+      0.0
+     ],
+     "distance": 2.0,
+     "elevation": -90.0,
+     "azimuth": 180.0,
+     "vertical_extent_m": 0.8,
+     "metres_per_pixel": 0.00078125,
+     "pixel_map": "u = (W-1)/2 + (y_world - lookat_y)/mpp ; v = (H-1)/2 + (x_world - lookat_x)/mpp  (image up = world -x, image right = world +y)"
+    },
+    "target_bbox_px": {
+     "x_min": 159,
+     "y_min": 446,
+     "x_max": 249,
+     "y_max": 529,
+     "cx": 202.21327096327096,
+     "cy": 487.2420304920305
+    },
+    "target_pixels": 5772
+   },
+   "agent": {
+    "file": "task0_shift8x_agent.png",
+    "camera": {
+     "pos": [
+      0.8965773582458496,
+      5.234032869338989e-07,
+      0.6499999761581421
+     ],
+     "forward": [
+      -0.8487653136253357,
+      -1.5430955500050914e-06,
+      -0.5287697315216064
+     ],
+     "up": [
+      -0.5287697315216064,
+      -7.823149417163222e-07,
+      0.8487653136253357
+     ],
+     "frustum_center": 0.0,
+     "frustum_width": 0.0,
+     "frustum_bottom": -0.004394729621708393,
+     "frustum_top": 0.004394729621708393,
+     "frustum_near": 0.010609815828502178,
+     "orthographic": 0,
+     "note": "averaged mono camera (mjv_averageCamera)",
+     "type": "fixed",
+     "name": "agentview",
+     "cam_pos_world": [
+      0.8965773716836134,
+      5.216182733499864e-07,
+      0.65
+     ],
+     "cam_xmat_world": [
+      -1.7233905013069872e-06,
+      -0.5287697435529835,
+      0.8487653140297038,
+      0.9999999999985034,
+      -7.823149652530503e-07,
+      1.5430955956352577e-06,
+      -1.5194045527300304e-07,
+      0.848765314031093,
+      0.5287697435535403
+     ],
+     "fovy_deg": 45.0
+    },
+    "target_bbox_px": {
+     "x_min": 201,
+     "y_min": 482,
+     "x_max": 281,
+     "y_max": 588,
+     "cx": 236.03990086741015,
+     "cy": 514.6716232961586
+    },
+    "target_pixels": 4035
+   },
+   "agent_mirrored": {
+    "file": "task0_shift8x_agent_mirrored.png",
+    "note": "agentview mirrored left-right, as in the paper's rollout frames",
+    "target_bbox_px": {
+     "x_min": 742,
+     "y_min": 482,
+     "x_max": 822,
+     "y_max": 588,
+     "cx": 786.9600991325899,
+     "cy": 514.6716232961586
+    }
+   }
+  }
+ },
+ "top_centroid_shift_px": [
+  -0.03586338575951231,
+  102.45515376072854
+ ],
+ "agent_centroid_shift_px": [
+  -22.050665170325715,
+  29.40665200821769
+ ]
+}

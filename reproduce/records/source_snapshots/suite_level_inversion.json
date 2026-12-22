@@ -1,0 +1,468 @@
+{
+  "contrasts": [
+    {
+      "bench_difference": 0.108333,
+      "bench_holm_p": 0.00629969,
+      "bench_rowwise_ci_95": [
+        0.04,
+        0.176667
+      ],
+      "bench_simultaneous_ci_95": [
+        0.013539,
+        0.203128
+      ],
+      "familywise_survives": false,
+      "field_difference": 0.26825,
+      "field_holm_p": 0.00049998,
+      "field_rowwise_ci_95": [
+        0.221499,
+        0.314583
+      ],
+      "field_simultaneous_ci_95": [
+        0.203115,
+        0.333385
+      ],
+      "nominal_inversion": false,
+      "pair": "pi0.5 - SmolVLA",
+      "point_signs_opposed": false,
+      "policy_a": "pi0.5",
+      "policy_b": "SmolVLA"
+    },
+    {
+      "bench_difference": -0.015,
+      "bench_holm_p": 0.59697015,
+      "bench_rowwise_ci_95": [
+        -0.07,
+        0.04
+      ],
+      "bench_simultaneous_ci_95": [
+        -0.091536,
+        0.061536
+      ],
+      "familywise_survives": false,
+      "field_difference": 0.238,
+      "field_holm_p": 0.00049998,
+      "field_rowwise_ci_95": [
+        0.193306,
+        0.282306
+      ],
+      "field_simultaneous_ci_95": [
+        0.176799,
+        0.299201
+      ],
+      "nominal_inversion": false,
+      "pair": "pi0.5 - SmolVLA+",
+      "point_signs_opposed": true,
+      "policy_a": "pi0.5",
+      "policy_b": "SmolVLA+"
+    },
+    {
+      "bench_difference": 0.151667,
+      "bench_holm_p": 0.00049998,
+      "bench_rowwise_ci_95": [
+        0.083333,
+        0.22
+      ],
+      "bench_simultaneous_ci_95": [
+        0.05655,
+        0.246784
+      ],
+      "familywise_survives": false,
+      "field_difference": 0.315611,
+      "field_holm_p": 0.00049998,
+      "field_rowwise_ci_95": [
+        0.272833,
+        0.357889
+      ],
+      "field_simultaneous_ci_95": [
+        0.256674,
+        0.374548
+      ],
+      "nominal_inversion": false,
+      "pair": "pi0.5 - pi0",
+      "point_signs_opposed": false,
+      "policy_a": "pi0.5",
+      "policy_b": "pi0"
+    },
+    {
+      "bench_difference": -0.133333,
+      "bench_holm_p": 0.00049998,
+      "bench_rowwise_ci_95": [
+        -0.18,
+        -0.09
+      ],
+      "bench_simultaneous_ci_95": [
+        -0.195762,
+        -0.070905
+      ],
+      "familywise_survives": true,
+      "field_difference": 0.179111,
+      "field_holm_p": 0.00049998,
+      "field_rowwise_ci_95": [
+        0.133637,
+        0.224472
+      ],
+      "field_simultaneous_ci_95": [
+        0.116685,
+        0.241537
+      ],
+      "nominal_inversion": true,
+      "pair": "pi0.5 - X-VLA",
+      "point_signs_opposed": true,
+      "policy_a": "pi0.5",
+      "policy_b": "X-VLA"
+    },
+    {
+      "bench_difference": -0.123333,
+      "bench_holm_p": 0.00219989,
+      "bench_rowwise_ci_95": [
+        -0.188333,
+        -0.056667
+      ],
+      "bench_simultaneous_ci_95": [
+        -0.215178,
+        -0.031488
+      ],
+      "familywise_survives": false,
+      "field_difference": -0.03025,
+      "field_holm_p": 0.1679916,
+      "field_rowwise_ci_95": [
+        -0.072444,
+        0.012473
+      ],
+      "field_simultaneous_ci_95": [
+        -0.089838,
+        0.029338
+      ],
+      "nominal_inversion": false,
+      "pair": "SmolVLA - SmolVLA+",
+      "point_signs_opposed": false,
+      "policy_a": "SmolVLA",
+      "policy_b": "SmolVLA+"
+    },
+    {
+      "bench_difference": 0.043333,
+      "bench_holm_p": 0.54027299,
+      "bench_rowwise_ci_95": [
+        -0.033333,
+        0.12
+      ],
+      "bench_simultaneous_ci_95": [
+        -0.063333,
+        0.15
+      ],
+      "familywise_survives": false,
+      "field_difference": 0.047361,
+      "field_holm_p": 0.02029899,
+      "field_rowwise_ci_95": [
+        0.011694,
+        0.083945
+      ],
+      "field_simultaneous_ci_95": [
+        -0.002977,
+        0.097699
+      ],
+      "nominal_inversion": false,
+      "pair": "SmolVLA - pi0",
+      "point_signs_opposed": false,
+      "policy_a": "SmolVLA",
+      "policy_b": "pi0"
+    },
+    {
+      "bench_difference": -0.241667,
+      "bench_holm_p": 0.00049998,
+      "bench_rowwise_ci_95": [
+        -0.3,
+        -0.185
+      ],
+      "bench_simultaneous_ci_95": [
+        -0.320681,
+        -0.162652
+      ],
+      "familywise_survives": false,
+      "field_difference": -0.089139,
+      "field_holm_p": 0.00049998,
+      "field_rowwise_ci_95": [
+        -0.132223,
+        -0.047139
+      ],
+      "field_simultaneous_ci_95": [
+        -0.147722,
+        -0.030556
+      ],
+      "nominal_inversion": false,
+      "pair": "SmolVLA - X-VLA",
+      "point_signs_opposed": false,
+      "policy_a": "SmolVLA",
+      "policy_b": "X-VLA"
+    },
+    {
+      "bench_difference": 0.166667,
+      "bench_holm_p": 0.00049998,
+      "bench_rowwise_ci_95": [
+        0.103333,
+        0.231667
+      ],
+      "bench_simultaneous_ci_95": [
+        0.078196,
+        0.255137
+      ],
+      "familywise_survives": false,
+      "field_difference": 0.077611,
+      "field_holm_p": 0.00049998,
+      "field_rowwise_ci_95": [
+        0.045111,
+        0.11125
+      ],
+      "field_simultaneous_ci_95": [
+        0.031687,
+        0.123535
+      ],
+      "nominal_inversion": false,
+      "pair": "SmolVLA+ - pi0",
+      "point_signs_opposed": false,
+      "policy_a": "SmolVLA+",
+      "policy_b": "pi0"
+    },
+    {
+      "bench_difference": -0.118333,
+      "bench_holm_p": 0.00049998,
+      "bench_rowwise_ci_95": [
+        -0.158333,
+        -0.08
+      ],
+      "bench_simultaneous_ci_95": [
+        -0.173243,
+        -0.063423
+      ],
+      "familywise_survives": false,
+      "field_difference": -0.058889,
+      "field_holm_p": 0.01844908,
+      "field_rowwise_ci_95": [
+        -0.100751,
+        -0.017388
+      ],
+      "field_simultaneous_ci_95": [
+        -0.11691,
+        -0.000868
+      ],
+      "nominal_inversion": false,
+      "pair": "SmolVLA+ - X-VLA",
+      "point_signs_opposed": false,
+      "policy_a": "SmolVLA+",
+      "policy_b": "X-VLA"
+    },
+    {
+      "bench_difference": -0.285,
+      "bench_holm_p": 0.00049998,
+      "bench_rowwise_ci_95": [
+        -0.341667,
+        -0.231667
+      ],
+      "bench_simultaneous_ci_95": [
+        -0.362179,
+        -0.207821
+      ],
+      "familywise_survives": false,
+      "field_difference": -0.1365,
+      "field_holm_p": 0.00049998,
+      "field_rowwise_ci_95": [
+        -0.173056,
+        -0.1
+      ],
+      "field_simultaneous_ci_95": [
+        -0.186992,
+        -0.086008
+      ],
+      "nominal_inversion": false,
+      "pair": "pi0 - X-VLA",
+      "point_signs_opposed": false,
+      "policy_a": "pi0",
+      "policy_b": "X-VLA"
+    }
+  ],
+  "metadata": {
+    "accepted_rows": {
+      "task0": 108,
+      "task1": 108,
+      "task2": 108,
+      "task3": 108,
+      "task4": 108,
+      "task5": 108,
+      "task6": 108,
+      "task7": 108,
+      "task8": 108,
+      "task9": 108,
+      "total": 1080
+    },
+    "bootstrap_random_seed": 17072026,
+    "bootstrap_replicates": 20000,
+    "episodes_per_cell": 20,
+    "extension": {
+      "note": "X-VLA was measured after the registered four-policy analysis, on the same tasks, cells, seeds and reference masks. Enlarging the family widens the correction for every contrast, so the registered four-policy result stands as reported and this record is an extension of it.",
+      "policy": "X-VLA",
+      "registered_analysis": "inversion_multiplicity.json",
+      "rows_file": "xvla_support_rows.txt"
+    },
+    "generator_sha256": "bcffc5ba0c449b107b9f00c82e85978322b3294f786de9d6ead224eb62e7dcef",
+    "input_sha256s": {
+      "mt5_t1_results.txt": "879b813f3a8cd3c60761fd79ead4d31dc0317bc3e88952e10d679f51a60deb01",
+      "mt5_t2_results.txt": "78829cf991b9df0cc0ca3662e4b3f141fe61343de5fa7623437dcc64b0661b76",
+      "mt5_t3_results.txt": "98c7dfcaca2ebf655841e14afb1180332d5fb6128bbdc312b008cbaefa033b38",
+      "mt5_t4_results.txt": "4a89b85bb08d5c99636b0f196c5f7b43341ad045b0a73aa396237f5090f89867",
+      "mt5_t5_results.txt": "b0263911fde19bb3f59bd0aba346e40b3a94797880362027db7696c8b3dade6c",
+      "mt5_t6_results.txt": "0e7dedb18d939005cdd7a03e6866e9a0c943fe2c8fb28da6dcedc8ea1dc24611",
+      "mt5_t7_results.txt": "012909de7b0b11d98e4f73aaf6e64f8654e04cfc914c775ccb11f3dd5dcd5e0b",
+      "mt5_t8_results.txt": "359c87d9685476622173e367459b71f257f39d58c1ee141160c380e25681088b",
+      "mt5_t9_results.txt": "04c0a9cfa7e26a58b3d4dc0ea3585dda130792af3517777be5d2e1f73eaf2415",
+      "seed_3pol_results.txt": "7a3ea67def5a54ce1e2f0f5e0c04bb9f0c00c168462ee35149002c208c86de62",
+      "seed_ci_results.txt": "b65559ec41fdc51c486c4e22335f38a9cc8652d68881261434b88ba17535c928",
+      "seed_smol_results.txt": "7047ff48da889838d1984ca137c7169168a565345e326cd16720d5a328a4b7d8",
+      "seed_vjepa_results.txt": "505ccc36d5035fc3eda3ac2d9605193e6b68c6c98720fe7d47dc0e9c0dfe7759",
+      "xvla_support_rows.txt": "363d796d8e8069374f312e39c51b4002a2045c29251fd800106b0460b0833263"
+    },
+    "level": "suite (ten LIBERO-Object tasks pooled within each replicate)",
+    "pairs": 10,
+    "ranked_policies": [
+      "pi0.5",
+      "SmolVLA",
+      "SmolVLA+",
+      "pi0",
+      "X-VLA"
+    ],
+    "rejected_rows": {
+      "task0": {
+        "by_exit_code": {},
+        "by_file": {
+          "seed_3pol_results.txt": 0,
+          "seed_ci_results.txt": 0,
+          "seed_smol_results.txt": 0,
+          "seed_vjepa_results.txt": 0
+        },
+        "by_raw_policy": {},
+        "total": 0
+      },
+      "task1": {
+        "by_exit_code": {},
+        "by_file": {
+          "mt5_t1_results.txt": 0
+        },
+        "by_raw_policy": {},
+        "total": 0
+      },
+      "task2": {
+        "by_exit_code": {},
+        "by_file": {
+          "mt5_t2_results.txt": 0
+        },
+        "by_raw_policy": {},
+        "total": 0
+      },
+      "task3": {
+        "by_exit_code": {},
+        "by_file": {
+          "mt5_t3_results.txt": 0
+        },
+        "by_raw_policy": {},
+        "total": 0
+      },
+      "task4": {
+        "by_exit_code": {},
+        "by_file": {
+          "mt5_t4_results.txt": 0
+        },
+        "by_raw_policy": {},
+        "total": 0
+      },
+      "task5": {
+        "by_exit_code": {},
+        "by_file": {
+          "mt5_t5_results.txt": 0
+        },
+        "by_raw_policy": {},
+        "total": 0
+      },
+      "task6": {
+        "by_exit_code": {},
+        "by_file": {
+          "mt5_t6_results.txt": 0
+        },
+        "by_raw_policy": {},
+        "total": 0
+      },
+      "task7": {
+        "by_exit_code": {},
+        "by_file": {
+          "mt5_t7_results.txt": 0
+        },
+        "by_raw_policy": {},
+        "total": 0
+      },
+      "task8": {
+        "by_exit_code": {},
+        "by_file": {
+          "mt5_t8_results.txt": 0
+        },
+        "by_raw_policy": {},
+        "total": 0
+      },
+      "task9": {
+        "by_exit_code": {},
+        "by_file": {
+          "mt5_t9_results.txt": 0
+        },
+        "by_raw_policy": {},
+        "total": 0
+      }
+    },
+    "relation_to_registered": "the registered analysis is per task; this is the same design read at the level a benchmark user compares at, and is reported beside it rather than in place of it",
+    "sampling_unit": "initial_state",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "task_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "tasks_are_fixed_factors": true
+  },
+  "point_estimates": {
+    "SmolVLA": {
+      "bench": 0.748333,
+      "field": 0.133361
+    },
+    "SmolVLA+": {
+      "bench": 0.871667,
+      "field": 0.163611
+    },
+    "X-VLA": {
+      "bench": 0.99,
+      "field": 0.2225
+    },
+    "pi0": {
+      "bench": 0.705,
+      "field": 0.086
+    },
+    "pi0.5": {
+      "bench": 0.856667,
+      "field": 0.401611
+    }
+  },
+  "schema": "recoveryset-suite-level-inversion-v1",
+  "summary": {
+    "familywise_surviving_inversions": 1,
+    "nominal_inversions": 1,
+    "pairs": 10,
+    "point_signs_opposed": 2
+  }
+}

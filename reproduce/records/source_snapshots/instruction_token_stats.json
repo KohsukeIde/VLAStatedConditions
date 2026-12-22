@@ -1,0 +1,32 @@
+{
+ "tokenizer": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+ "tokenizer_max_length": 48,
+ "n_distinct": 10002,
+ "shipped": {
+  "min": 3,
+  "max": 54,
+  "median": 23.0,
+  "mean": 23.42
+ },
+ "repaired": {
+  "min": 3,
+  "max": 54,
+  "median": 12.0,
+  "mean": 12.57
+ },
+ "padded": {
+  "min": 3,
+  "max": 54,
+  "median": 17.0,
+  "mean": 17.63
+ },
+ "over_limit": [
+  {
+   "shipped": 54,
+   "repaired": 54,
+   "padded": 54,
+   "text": "place the porcelain container for hot beverages which predominantly features a white color on the ceramic disc designate"
+  }
+ ],
+ "padded_fewer_tokens_than_shipped": 8493
+}

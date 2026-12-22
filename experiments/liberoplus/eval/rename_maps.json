@@ -1,0 +1,10 @@
+{
+  "pi05": null,
+  "smolvla": {
+    "observation.images.image": "observation.images.camera1",
+    "observation.images.image2": "observation.images.camera2"
+  },
+  "molmoact2": {
+    "observation.images.image2": "observation.images.wrist_image"
+  }
+}

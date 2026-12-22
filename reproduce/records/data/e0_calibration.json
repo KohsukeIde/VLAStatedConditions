@@ -1,0 +1,482 @@
+[
+  {
+    "policy": "oft",
+    "suite": "libero_spatial",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 99.0,
+    "source": "ver95 Atlas R41 / campaign final E0"
+  },
+  {
+    "policy": "oft",
+    "suite": "libero_object",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 97.0,
+    "source": "ver95 Atlas R41 / campaign final E0"
+  },
+  {
+    "policy": "oft",
+    "suite": "libero_goal",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 97.6,
+    "source": "ver95 Atlas R41 / campaign final E0"
+  },
+  {
+    "policy": "oft",
+    "suite": "libero_10",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 94.8,
+    "source": "ver95 Atlas R41 / campaign final E0"
+  },
+  {
+    "policy": "xvla",
+    "suite": "libero_10",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 91.0,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "xvla",
+    "suite": "libero_10",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 91.0,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "xvla",
+    "suite": "libero_object",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 99.2,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "xvla",
+    "suite": "libero_object",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 98.2,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "xvla",
+    "suite": "libero_spatial",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 92.2,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "xvla",
+    "suite": "libero_spatial",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 94.4,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "xvla",
+    "suite": "libero_goal",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 97.6,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "xvla",
+    "suite": "libero_goal",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 93.2,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "pi0",
+    "suite": "libero_10",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 38.6,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "pi0",
+    "suite": "libero_10",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 43.4,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "pi0",
+    "suite": "libero_object",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 65.4,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "pi0",
+    "suite": "libero_object",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 80.8,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "pi0",
+    "suite": "libero_spatial",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 58.8,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "pi0",
+    "suite": "libero_spatial",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 69.0,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "pi0",
+    "suite": "libero_goal",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 81.2,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "pi0",
+    "suite": "libero_goal",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 84.6,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "smolvla",
+    "suite": "libero_10",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 46.8,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "smolvla",
+    "suite": "libero_10",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 70.6,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "smolvla",
+    "suite": "libero_object",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 69.0,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "smolvla",
+    "suite": "libero_object",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 92.8,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "smolvla",
+    "suite": "libero_spatial",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 58.8,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "smolvla",
+    "suite": "libero_spatial",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 75.4,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "smolvla",
+    "suite": "libero_goal",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 77.6,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "smolvla",
+    "suite": "libero_goal",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 89.0,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "evo1",
+    "suite": "libero_10",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 76.4,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "evo1",
+    "suite": "libero_10",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 91.8,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "evo1",
+    "suite": "libero_object",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 83.6,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "evo1",
+    "suite": "libero_object",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 99.8,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "evo1",
+    "suite": "libero_spatial",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 78.6,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "evo1",
+    "suite": "libero_spatial",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 91.6,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "evo1",
+    "suite": "libero_goal",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 89.0,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "evo1",
+    "suite": "libero_goal",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 95.4,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "pi05",
+    "suite": "libero_10",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 82.0,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "pi05",
+    "suite": "libero_10",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 94.2,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "pi05",
+    "suite": "libero_object",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 83.2,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "pi05",
+    "suite": "libero_object",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 99.4,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "pi05",
+    "suite": "libero_spatial",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 84.0,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "pi05",
+    "suite": "libero_spatial",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 95.4,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "pi05",
+    "suite": "libero_goal",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 87.4,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "pi05",
+    "suite": "libero_goal",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 95.2,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "smolvla_plus",
+    "suite": "libero_10",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 66.2,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "smolvla_plus",
+    "suite": "libero_10",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 85.8,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "smolvla_plus",
+    "suite": "libero_object",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 87.4,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "smolvla_plus",
+    "suite": "libero_object",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 98.0,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "smolvla_plus",
+    "suite": "libero_spatial",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 83.4,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "smolvla_plus",
+    "suite": "libero_spatial",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 91.6,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "smolvla_plus",
+    "suite": "libero_goal",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 87.2,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "smolvla_plus",
+    "suite": "libero_goal",
+    "condition": "h10",
+    "n": 500,
+    "success_pct": 95.4,
+    "source": "fixed-order rerun C1 rev2 2026-09-24"
+  },
+  {
+    "policy": "molmoact2",
+    "suite": "libero_10",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 93.2,
+    "source": "fixed-order rerun block 4 2026-09-25"
+  },
+  {
+    "policy": "molmoact2",
+    "suite": "libero_object",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 99.8,
+    "source": "fixed-order rerun block 4 2026-09-25"
+  },
+  {
+    "policy": "molmoact2",
+    "suite": "libero_spatial",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 97.4,
+    "source": "fixed-order rerun block 4 2026-09-25"
+  },
+  {
+    "policy": "molmoact2",
+    "suite": "libero_goal",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 97.6,
+    "source": "fixed-order rerun block 4 2026-09-25"
+  },
+  {
+    "policy": "vlajepa",
+    "suite": "libero_10",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 95.6,
+    "source": "fixed-order rerun block 4 2026-09-25"
+  },
+  {
+    "policy": "vlajepa",
+    "suite": "libero_object",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 99.8,
+    "source": "fixed-order rerun block 4 2026-09-25"
+  },
+  {
+    "policy": "vlajepa",
+    "suite": "libero_spatial",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 96.0,
+    "source": "fixed-order rerun block 4 2026-09-25"
+  },
+  {
+    "policy": "vlajepa",
+    "suite": "libero_goal",
+    "condition": "released",
+    "n": 500,
+    "success_pct": 96.8,
+    "source": "fixed-order rerun block 4 2026-09-25"
+  }
+]

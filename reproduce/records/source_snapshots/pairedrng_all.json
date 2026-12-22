@@ -1,0 +1,2460 @@
+{
+  "rows": [
+    {
+      "model": "pi0",
+      "suite": "libero_object",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 40.0,
+          "repaired_pct": 44.0,
+          "effect_pp": 4.0,
+          "instance_ci95": [
+            -2.0,
+            10.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 43.0,
+          "repaired_pct": 49.0,
+          "effect_pp": 6.0,
+          "instance_ci95": [
+            1.0,
+            12.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 38.0,
+          "repaired_pct": 39.0,
+          "effect_pp": 1.0,
+          "instance_ci95": [
+            -6.0,
+            8.0
+          ]
+        }
+      ],
+      "shipped_pct": 40.33333333333333,
+      "repaired_pct": 44.0,
+      "effect_pp": 3.6666666666666665,
+      "across_seed_sd_pp": 2.5166114784235836,
+      "instance_ci95": [
+        0.6666666666666667,
+        6.666666666666667
+      ],
+      "seed_ci95": [
+        1.0,
+        6.0
+      ]
+    },
+    {
+      "model": "pi0",
+      "suite": "libero_spatial",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 46.0,
+          "repaired_pct": 49.0,
+          "effect_pp": 3.0,
+          "instance_ci95": [
+            -6.0,
+            12.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 48.0,
+          "repaired_pct": 53.0,
+          "effect_pp": 5.0,
+          "instance_ci95": [
+            -3.0,
+            13.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 40.0,
+          "repaired_pct": 43.0,
+          "effect_pp": 3.0,
+          "instance_ci95": [
+            -5.0,
+            11.0
+          ]
+        }
+      ],
+      "shipped_pct": 44.666666666666664,
+      "repaired_pct": 48.333333333333336,
+      "effect_pp": 3.6666666666666665,
+      "across_seed_sd_pp": 1.1547005383792515,
+      "instance_ci95": [
+        -1.666666666666667,
+        9.333333333333332
+      ],
+      "seed_ci95": [
+        3.0,
+        5.0
+      ]
+    },
+    {
+      "model": "pi0",
+      "suite": "libero_goal",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 28.000000000000004,
+          "repaired_pct": 38.0,
+          "effect_pp": 10.0,
+          "instance_ci95": [
+            4.0,
+            17.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 30.0,
+          "repaired_pct": 36.0,
+          "effect_pp": 6.0,
+          "instance_ci95": [
+            0.0,
+            12.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 34.0,
+          "repaired_pct": 42.0,
+          "effect_pp": 8.0,
+          "instance_ci95": [
+            2.0,
+            15.0
+          ]
+        }
+      ],
+      "shipped_pct": 30.666666666666664,
+      "repaired_pct": 38.666666666666664,
+      "effect_pp": 8.0,
+      "across_seed_sd_pp": 2.0,
+      "instance_ci95": [
+        3.666666666666666,
+        12.666666666666664
+      ],
+      "seed_ci95": [
+        6.0,
+        10.0
+      ]
+    },
+    {
+      "model": "pi0",
+      "suite": "libero_10",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 25.0,
+          "repaired_pct": 34.0,
+          "effect_pp": 9.0,
+          "instance_ci95": [
+            2.0,
+            16.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 25.0,
+          "repaired_pct": 30.0,
+          "effect_pp": 5.0,
+          "instance_ci95": [
+            -4.0,
+            14.000000000000002
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 28.999999999999996,
+          "repaired_pct": 31.0,
+          "effect_pp": 2.0,
+          "instance_ci95": [
+            -7.000000000000001,
+            11.0
+          ]
+        }
+      ],
+      "shipped_pct": 26.333333333333332,
+      "repaired_pct": 31.666666666666664,
+      "effect_pp": 5.333333333333333,
+      "across_seed_sd_pp": 3.511884584284246,
+      "instance_ci95": [
+        -1.1102230246251565e-16,
+        10.666666666666668
+      ],
+      "seed_ci95": [
+        2.0,
+        9.0
+      ]
+    },
+    {
+      "model": "pi0",
+      "suite": "all",
+      "n_instances": 400,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 34.75,
+          "repaired_pct": 41.25,
+          "effect_pp": 6.5,
+          "instance_ci95": [
+            2.75,
+            10.25
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 36.5,
+          "repaired_pct": 42.0,
+          "effect_pp": 5.5,
+          "instance_ci95": [
+            2.0,
+            9.25
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 35.25,
+          "repaired_pct": 38.75,
+          "effect_pp": 3.5000000000000004,
+          "instance_ci95": [
+            -0.25,
+            7.249999999999999
+          ]
+        }
+      ],
+      "shipped_pct": 35.5,
+      "repaired_pct": 40.666666666666664,
+      "effect_pp": 5.166666666666667,
+      "across_seed_sd_pp": 1.5275252316519465,
+      "instance_ci95": [
+        2.833333333333333,
+        7.583333333333334
+      ],
+      "seed_ci95": [
+        3.5000000000000004,
+        6.5
+      ]
+    },
+    {
+      "model": "pi05",
+      "suite": "libero_object",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 54.0,
+          "repaired_pct": 57.99999999999999,
+          "effect_pp": 4.0,
+          "instance_ci95": [
+            0.0,
+            9.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 50.0,
+          "repaired_pct": 54.0,
+          "effect_pp": 4.0,
+          "instance_ci95": [
+            0.0,
+            9.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 56.99999999999999,
+          "repaired_pct": 53.0,
+          "effect_pp": -4.0,
+          "instance_ci95": [
+            -9.0,
+            1.0
+          ]
+        }
+      ],
+      "shipped_pct": 53.666666666666664,
+      "repaired_pct": 55.00000000000001,
+      "effect_pp": 1.3333333333333333,
+      "across_seed_sd_pp": 4.618802153517007,
+      "instance_ci95": [
+        -1.3333333333333335,
+        4.333333333333333
+      ],
+      "seed_ci95": [
+        -4.0,
+        4.0
+      ]
+    },
+    {
+      "model": "pi05",
+      "suite": "libero_spatial",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 71.0,
+          "repaired_pct": 69.0,
+          "effect_pp": -2.0,
+          "instance_ci95": [
+            -8.0,
+            4.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 73.0,
+          "repaired_pct": 74.0,
+          "effect_pp": 1.0,
+          "instance_ci95": [
+            -4.0,
+            6.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 71.0,
+          "repaired_pct": 69.0,
+          "effect_pp": -2.0,
+          "instance_ci95": [
+            -8.0,
+            4.0
+          ]
+        }
+      ],
+      "shipped_pct": 71.66666666666667,
+      "repaired_pct": 70.66666666666667,
+      "effect_pp": -1.0,
+      "across_seed_sd_pp": 1.7320508075688772,
+      "instance_ci95": [
+        -5.333333333333333,
+        3.0083333333332125
+      ],
+      "seed_ci95": [
+        -2.0,
+        1.0
+      ]
+    },
+    {
+      "model": "pi05",
+      "suite": "libero_goal",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 43.0,
+          "repaired_pct": 46.0,
+          "effect_pp": 3.0,
+          "instance_ci95": [
+            -2.0,
+            8.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 45.0,
+          "repaired_pct": 43.0,
+          "effect_pp": -2.0,
+          "instance_ci95": [
+            -9.0,
+            5.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 44.0,
+          "repaired_pct": 49.0,
+          "effect_pp": 5.0,
+          "instance_ci95": [
+            -1.0,
+            11.0
+          ]
+        }
+      ],
+      "shipped_pct": 44.0,
+      "repaired_pct": 46.0,
+      "effect_pp": 2.0,
+      "across_seed_sd_pp": 3.605551275463989,
+      "instance_ci95": [
+        -2.333333333333333,
+        6.333333333333332
+      ],
+      "seed_ci95": [
+        -2.0,
+        5.0
+      ]
+    },
+    {
+      "model": "pi05",
+      "suite": "libero_10",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 63.0,
+          "repaired_pct": 67.0,
+          "effect_pp": 4.0,
+          "instance_ci95": [
+            -3.0,
+            11.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 56.99999999999999,
+          "repaired_pct": 69.0,
+          "effect_pp": 12.0,
+          "instance_ci95": [
+            5.0,
+            20.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 68.0,
+          "repaired_pct": 71.0,
+          "effect_pp": 3.0,
+          "instance_ci95": [
+            -4.0,
+            10.0
+          ]
+        }
+      ],
+      "shipped_pct": 62.66666666666667,
+      "repaired_pct": 69.0,
+      "effect_pp": 6.333333333333333,
+      "across_seed_sd_pp": 4.932882862316247,
+      "instance_ci95": [
+        2.6666666666666665,
+        10.0
+      ],
+      "seed_ci95": [
+        3.0,
+        12.0
+      ]
+    },
+    {
+      "model": "pi05",
+      "suite": "all",
+      "n_instances": 400,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 57.75,
+          "repaired_pct": 60.0,
+          "effect_pp": 2.25,
+          "instance_ci95": [
+            -0.5,
+            5.25
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 56.25,
+          "repaired_pct": 60.0,
+          "effect_pp": 3.75,
+          "instance_ci95": [
+            0.75,
+            6.75
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 60.0,
+          "repaired_pct": 60.5,
+          "effect_pp": 0.5,
+          "instance_ci95": [
+            -2.5,
+            3.75
+          ]
+        }
+      ],
+      "shipped_pct": 57.99999999999999,
+      "repaired_pct": 60.16666666666667,
+      "effect_pp": 2.1666666666666665,
+      "across_seed_sd_pp": 1.626601774661928,
+      "instance_ci95": [
+        0.25,
+        4.166666666666666
+      ],
+      "seed_ci95": [
+        0.5,
+        3.75
+      ]
+    },
+    {
+      "model": "smolvla",
+      "suite": "libero_object",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 14.000000000000002,
+          "repaired_pct": 30.0,
+          "effect_pp": 16.0,
+          "instance_ci95": [
+            7.000000000000001,
+            25.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 13.0,
+          "repaired_pct": 30.0,
+          "effect_pp": 17.0,
+          "instance_ci95": [
+            8.0,
+            26.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 16.0,
+          "repaired_pct": 33.0,
+          "effect_pp": 17.0,
+          "instance_ci95": [
+            7.000000000000001,
+            27.0
+          ]
+        }
+      ],
+      "shipped_pct": 14.333333333333334,
+      "repaired_pct": 31.0,
+      "effect_pp": 16.666666666666668,
+      "across_seed_sd_pp": 0.5773502691896258,
+      "instance_ci95": [
+        8.0,
+        25.33333333333333
+      ],
+      "seed_ci95": [
+        16.0,
+        17.0
+      ]
+    },
+    {
+      "model": "smolvla",
+      "suite": "libero_spatial",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 14.000000000000002,
+          "repaired_pct": 42.0,
+          "effect_pp": 28.000000000000004,
+          "instance_ci95": [
+            18.0,
+            39.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 17.0,
+          "repaired_pct": 39.0,
+          "effect_pp": 22.0,
+          "instance_ci95": [
+            11.0,
+            33.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 20.0,
+          "repaired_pct": 36.0,
+          "effect_pp": 16.0,
+          "instance_ci95": [
+            5.0,
+            27.0
+          ]
+        }
+      ],
+      "shipped_pct": 17.0,
+      "repaired_pct": 39.0,
+      "effect_pp": 22.0,
+      "across_seed_sd_pp": 6.000000000000002,
+      "instance_ci95": [
+        12.333333333333332,
+        31.666666666666664
+      ],
+      "seed_ci95": [
+        16.0,
+        28.000000000000004
+      ]
+    },
+    {
+      "model": "smolvla",
+      "suite": "libero_goal",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 1.0,
+          "repaired_pct": 33.0,
+          "effect_pp": 32.0,
+          "instance_ci95": [
+            23.0,
+            41.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 2.0,
+          "repaired_pct": 35.0,
+          "effect_pp": 33.0,
+          "instance_ci95": [
+            24.0,
+            42.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 2.0,
+          "repaired_pct": 34.0,
+          "effect_pp": 32.0,
+          "instance_ci95": [
+            23.0,
+            41.0
+          ]
+        }
+      ],
+      "shipped_pct": 1.6666666666666667,
+      "repaired_pct": 34.0,
+      "effect_pp": 32.333333333333336,
+      "across_seed_sd_pp": 0.5773502691896258,
+      "instance_ci95": [
+        24.0,
+        40.66666666666667
+      ],
+      "seed_ci95": [
+        32.0,
+        33.0
+      ]
+    },
+    {
+      "model": "smolvla",
+      "suite": "libero_10",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 9.0,
+          "repaired_pct": 24.0,
+          "effect_pp": 15.0,
+          "instance_ci95": [
+            7.000000000000001,
+            24.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 9.0,
+          "repaired_pct": 24.0,
+          "effect_pp": 15.0,
+          "instance_ci95": [
+            6.0,
+            24.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 10.0,
+          "repaired_pct": 24.0,
+          "effect_pp": 14.000000000000002,
+          "instance_ci95": [
+            5.0,
+            23.0
+          ]
+        }
+      ],
+      "shipped_pct": 9.333333333333334,
+      "repaired_pct": 24.0,
+      "effect_pp": 14.666666666666666,
+      "across_seed_sd_pp": 0.5773502691896247,
+      "instance_ci95": [
+        7.333333333333333,
+        22.333333333333332
+      ],
+      "seed_ci95": [
+        14.000000000000002,
+        15.0
+      ]
+    },
+    {
+      "model": "smolvla",
+      "suite": "all",
+      "n_instances": 400,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 9.5,
+          "repaired_pct": 32.25,
+          "effect_pp": 22.75,
+          "instance_ci95": [
+            18.0,
+            27.500000000000004
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 10.25,
+          "repaired_pct": 32.0,
+          "effect_pp": 21.75,
+          "instance_ci95": [
+            16.75,
+            26.5
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 12.0,
+          "repaired_pct": 31.75,
+          "effect_pp": 19.75,
+          "instance_ci95": [
+            15.0,
+            24.75
+          ]
+        }
+      ],
+      "shipped_pct": 10.583333333333334,
+      "repaired_pct": 32.0,
+      "effect_pp": 21.416666666666668,
+      "across_seed_sd_pp": 1.5275252316519465,
+      "instance_ci95": [
+        17.083333333333332,
+        25.83333333333333
+      ],
+      "seed_ci95": [
+        19.75,
+        22.75
+      ]
+    },
+    {
+      "model": "smolvla_plus",
+      "suite": "libero_object",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 12.0,
+          "repaired_pct": 62.0,
+          "effect_pp": 50.0,
+          "instance_ci95": [
+            40.0,
+            60.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 9.0,
+          "repaired_pct": 62.0,
+          "effect_pp": 53.0,
+          "instance_ci95": [
+            43.0,
+            63.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 9.0,
+          "repaired_pct": 63.0,
+          "effect_pp": 54.0,
+          "instance_ci95": [
+            43.0,
+            65.0
+          ]
+        }
+      ],
+      "shipped_pct": 10.0,
+      "repaired_pct": 62.33333333333333,
+      "effect_pp": 52.333333333333336,
+      "across_seed_sd_pp": 2.0816659994661326,
+      "instance_ci95": [
+        43.33333333333333,
+        61.33333333333333
+      ],
+      "seed_ci95": [
+        50.0,
+        54.0
+      ]
+    },
+    {
+      "model": "smolvla_plus",
+      "suite": "libero_spatial",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 15.0,
+          "repaired_pct": 50.0,
+          "effect_pp": 35.0,
+          "instance_ci95": [
+            23.0,
+            47.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 23.0,
+          "repaired_pct": 43.0,
+          "effect_pp": 20.0,
+          "instance_ci95": [
+            8.0,
+            32.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 16.0,
+          "repaired_pct": 47.0,
+          "effect_pp": 31.0,
+          "instance_ci95": [
+            20.0,
+            42.0
+          ]
+        }
+      ],
+      "shipped_pct": 18.0,
+      "repaired_pct": 46.666666666666664,
+      "effect_pp": 28.666666666666668,
+      "across_seed_sd_pp": 7.767453465154029,
+      "instance_ci95": [
+        18.666666666666664,
+        38.333333333333336
+      ],
+      "seed_ci95": [
+        20.0,
+        35.0
+      ]
+    },
+    {
+      "model": "smolvla_plus",
+      "suite": "libero_goal",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 7.000000000000001,
+          "repaired_pct": 34.0,
+          "effect_pp": 27.0,
+          "instance_ci95": [
+            18.0,
+            36.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 8.0,
+          "repaired_pct": 34.0,
+          "effect_pp": 26.0,
+          "instance_ci95": [
+            17.0,
+            36.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 8.0,
+          "repaired_pct": 35.0,
+          "effect_pp": 27.0,
+          "instance_ci95": [
+            18.0,
+            37.0
+          ]
+        }
+      ],
+      "shipped_pct": 7.666666666666666,
+      "repaired_pct": 34.333333333333336,
+      "effect_pp": 26.666666666666668,
+      "across_seed_sd_pp": 0.5773502691896258,
+      "instance_ci95": [
+        18.333333333333332,
+        35.33333333333333
+      ],
+      "seed_ci95": [
+        26.0,
+        27.0
+      ]
+    },
+    {
+      "model": "smolvla_plus",
+      "suite": "libero_10",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 10.0,
+          "repaired_pct": 49.0,
+          "effect_pp": 39.0,
+          "instance_ci95": [
+            28.000000000000004,
+            50.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 15.0,
+          "repaired_pct": 51.0,
+          "effect_pp": 36.0,
+          "instance_ci95": [
+            25.0,
+            47.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 15.0,
+          "repaired_pct": 54.0,
+          "effect_pp": 39.0,
+          "instance_ci95": [
+            28.000000000000004,
+            50.0
+          ]
+        }
+      ],
+      "shipped_pct": 13.333333333333334,
+      "repaired_pct": 51.33333333333333,
+      "effect_pp": 38.0,
+      "across_seed_sd_pp": 1.7320508075688772,
+      "instance_ci95": [
+        29.333333333333332,
+        46.33333333333333
+      ],
+      "seed_ci95": [
+        36.0,
+        39.0
+      ]
+    },
+    {
+      "model": "smolvla_plus",
+      "suite": "all",
+      "n_instances": 400,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 11.0,
+          "repaired_pct": 48.75,
+          "effect_pp": 37.75,
+          "instance_ci95": [
+            32.5,
+            43.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 13.750000000000002,
+          "repaired_pct": 47.5,
+          "effect_pp": 33.75,
+          "instance_ci95": [
+            28.499999999999996,
+            39.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 12.0,
+          "repaired_pct": 49.75,
+          "effect_pp": 37.75,
+          "instance_ci95": [
+            32.5,
+            43.0
+          ]
+        }
+      ],
+      "shipped_pct": 12.25,
+      "repaired_pct": 48.66666666666667,
+      "effect_pp": 36.416666666666664,
+      "across_seed_sd_pp": 2.309401076758503,
+      "instance_ci95": [
+        32.0,
+        40.918749999999974
+      ],
+      "seed_ci95": [
+        33.75,
+        37.75
+      ]
+    },
+    {
+      "model": "vlajepa",
+      "suite": "libero_object",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 77.0,
+          "repaired_pct": 82.0,
+          "effect_pp": 5.0,
+          "instance_ci95": [
+            -1.0,
+            11.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 79.0,
+          "repaired_pct": 82.0,
+          "effect_pp": 3.0,
+          "instance_ci95": [
+            -1.0,
+            8.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 78.0,
+          "repaired_pct": 82.0,
+          "effect_pp": 4.0,
+          "instance_ci95": [
+            -2.0,
+            10.0
+          ]
+        }
+      ],
+      "shipped_pct": 78.0,
+      "repaired_pct": 82.0,
+      "effect_pp": 4.0,
+      "across_seed_sd_pp": 1.0,
+      "instance_ci95": [
+        -0.3333333333333335,
+        8.666666666666666
+      ],
+      "seed_ci95": [
+        3.0,
+        5.0
+      ]
+    },
+    {
+      "model": "vlajepa",
+      "suite": "libero_spatial",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 86.0,
+          "repaired_pct": 85.0,
+          "effect_pp": -1.0,
+          "instance_ci95": [
+            -5.0,
+            3.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 88.0,
+          "repaired_pct": 86.0,
+          "effect_pp": -2.0,
+          "instance_ci95": [
+            -8.0,
+            4.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 86.0,
+          "repaired_pct": 84.0,
+          "effect_pp": -2.0,
+          "instance_ci95": [
+            -8.0,
+            4.0
+          ]
+        }
+      ],
+      "shipped_pct": 86.66666666666667,
+      "repaired_pct": 85.0,
+      "effect_pp": -1.6666666666666667,
+      "across_seed_sd_pp": 0.5773502691896257,
+      "instance_ci95": [
+        -5.666666666666667,
+        2.0
+      ],
+      "seed_ci95": [
+        -2.0,
+        -1.0
+      ]
+    },
+    {
+      "model": "vlajepa",
+      "suite": "libero_goal",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 57.99999999999999,
+          "repaired_pct": 56.99999999999999,
+          "effect_pp": -1.0,
+          "instance_ci95": [
+            -7.000000000000001,
+            5.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 56.00000000000001,
+          "repaired_pct": 61.0,
+          "effect_pp": 5.0,
+          "instance_ci95": [
+            -1.0,
+            11.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 56.00000000000001,
+          "repaired_pct": 57.99999999999999,
+          "effect_pp": 2.0,
+          "instance_ci95": [
+            -4.0,
+            8.0
+          ]
+        }
+      ],
+      "shipped_pct": 56.666666666666664,
+      "repaired_pct": 58.666666666666664,
+      "effect_pp": 2.0,
+      "across_seed_sd_pp": 3.0,
+      "instance_ci95": [
+        -2.6666666666666665,
+        6.666666666666667
+      ],
+      "seed_ci95": [
+        -1.0,
+        5.0
+      ]
+    },
+    {
+      "model": "vlajepa",
+      "suite": "libero_10",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 74.0,
+          "repaired_pct": 79.0,
+          "effect_pp": 5.0,
+          "instance_ci95": [
+            -1.0,
+            12.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 76.0,
+          "repaired_pct": 72.0,
+          "effect_pp": -4.0,
+          "instance_ci95": [
+            -10.0,
+            1.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 78.0,
+          "repaired_pct": 75.0,
+          "effect_pp": -3.0,
+          "instance_ci95": [
+            -8.0,
+            2.0
+          ]
+        }
+      ],
+      "shipped_pct": 76.0,
+      "repaired_pct": 75.33333333333333,
+      "effect_pp": -0.6666666666666666,
+      "across_seed_sd_pp": 4.932882862316248,
+      "instance_ci95": [
+        -3.6666666666666665,
+        2.3333333333333335
+      ],
+      "seed_ci95": [
+        -4.0,
+        5.0
+      ]
+    },
+    {
+      "model": "vlajepa",
+      "suite": "all",
+      "n_instances": 400,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 73.75,
+          "repaired_pct": 75.75,
+          "effect_pp": 2.0,
+          "instance_ci95": [
+            -0.75,
+            5.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 74.75,
+          "repaired_pct": 75.25,
+          "effect_pp": 0.5,
+          "instance_ci95": [
+            -2.25,
+            3.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 74.5,
+          "repaired_pct": 74.75,
+          "effect_pp": 0.25,
+          "instance_ci95": [
+            -2.75,
+            3.25
+          ]
+        }
+      ],
+      "shipped_pct": 74.33333333333333,
+      "repaired_pct": 75.25,
+      "effect_pp": 0.9166666666666666,
+      "across_seed_sd_pp": 0.9464847243000457,
+      "instance_ci95": [
+        -1.1666666666666665,
+        2.9166666666666665
+      ],
+      "seed_ci95": [
+        0.25,
+        2.0
+      ]
+    },
+    {
+      "model": "molmoact2",
+      "suite": "libero_object",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 91.0,
+          "repaired_pct": 91.0,
+          "effect_pp": 0.0,
+          "instance_ci95": [
+            -5.0,
+            6.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 88.0,
+          "repaired_pct": 92.0,
+          "effect_pp": 4.0,
+          "instance_ci95": [
+            0.0,
+            9.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 88.0,
+          "repaired_pct": 89.0,
+          "effect_pp": 1.0,
+          "instance_ci95": [
+            -4.0,
+            6.0
+          ]
+        }
+      ],
+      "shipped_pct": 89.0,
+      "repaired_pct": 90.66666666666666,
+      "effect_pp": 1.6666666666666667,
+      "across_seed_sd_pp": 2.0816659994661326,
+      "instance_ci95": [
+        -2.0,
+        5.666666666666666
+      ],
+      "seed_ci95": [
+        0.0,
+        4.0
+      ]
+    },
+    {
+      "model": "molmoact2",
+      "suite": "libero_spatial",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 90.0,
+          "repaired_pct": 86.0,
+          "effect_pp": -4.0,
+          "instance_ci95": [
+            -10.0,
+            1.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 88.0,
+          "repaired_pct": 92.0,
+          "effect_pp": 4.0,
+          "instance_ci95": [
+            -1.0,
+            10.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 90.0,
+          "repaired_pct": 93.0,
+          "effect_pp": 3.0,
+          "instance_ci95": [
+            -3.0,
+            9.0
+          ]
+        }
+      ],
+      "shipped_pct": 89.33333333333333,
+      "repaired_pct": 90.33333333333333,
+      "effect_pp": 1.0,
+      "across_seed_sd_pp": 4.358898943540674,
+      "instance_ci95": [
+        -3.0,
+        4.666666666666666
+      ],
+      "seed_ci95": [
+        -4.0,
+        4.0
+      ]
+    },
+    {
+      "model": "molmoact2",
+      "suite": "libero_goal",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 50.0,
+          "repaired_pct": 60.0,
+          "effect_pp": 10.0,
+          "instance_ci95": [
+            4.0,
+            17.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 51.0,
+          "repaired_pct": 60.0,
+          "effect_pp": 9.0,
+          "instance_ci95": [
+            1.0,
+            17.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 50.0,
+          "repaired_pct": 56.99999999999999,
+          "effect_pp": 7.000000000000001,
+          "instance_ci95": [
+            -1.0,
+            15.0
+          ]
+        }
+      ],
+      "shipped_pct": 50.33333333333333,
+      "repaired_pct": 59.0,
+      "effect_pp": 8.666666666666666,
+      "across_seed_sd_pp": 1.5275252316519463,
+      "instance_ci95": [
+        3.0000000000000004,
+        14.666666666666666
+      ],
+      "seed_ci95": [
+        7.000000000000001,
+        10.0
+      ]
+    },
+    {
+      "model": "molmoact2",
+      "suite": "libero_10",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 84.0,
+          "repaired_pct": 83.0,
+          "effect_pp": -1.0,
+          "instance_ci95": [
+            -7.000000000000001,
+            5.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 85.0,
+          "repaired_pct": 84.0,
+          "effect_pp": -1.0,
+          "instance_ci95": [
+            -6.0,
+            4.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 83.0,
+          "repaired_pct": 81.0,
+          "effect_pp": -2.0,
+          "instance_ci95": [
+            -8.0,
+            4.0
+          ]
+        }
+      ],
+      "shipped_pct": 84.0,
+      "repaired_pct": 82.66666666666667,
+      "effect_pp": -1.3333333333333333,
+      "across_seed_sd_pp": 0.5773502691896257,
+      "instance_ci95": [
+        -5.008333333333327,
+        2.333333333333333
+      ],
+      "seed_ci95": [
+        -2.0,
+        -1.0
+      ]
+    },
+    {
+      "model": "molmoact2",
+      "suite": "all",
+      "n_instances": 400,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 78.75,
+          "repaired_pct": 80.0,
+          "effect_pp": 1.25,
+          "instance_ci95": [
+            -1.7500000000000002,
+            4.25
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 78.0,
+          "repaired_pct": 82.0,
+          "effect_pp": 4.0,
+          "instance_ci95": [
+            1.0,
+            7.000000000000001
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 77.75,
+          "repaired_pct": 80.0,
+          "effect_pp": 2.25,
+          "instance_ci95": [
+            -0.75,
+            5.5
+          ]
+        }
+      ],
+      "shipped_pct": 78.16666666666666,
+      "repaired_pct": 80.66666666666666,
+      "effect_pp": 2.5,
+      "across_seed_sd_pp": 1.3919410907075054,
+      "instance_ci95": [
+        0.2500000000000002,
+        4.666666666666667
+      ],
+      "seed_ci95": [
+        1.25,
+        4.0
+      ]
+    },
+    {
+      "model": "xvla",
+      "suite": "libero_object",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 68.0,
+          "repaired_pct": 70.0,
+          "effect_pp": 2.0,
+          "instance_ci95": [
+            0.0,
+            5.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 70.0,
+          "repaired_pct": 69.0,
+          "effect_pp": -1.0,
+          "instance_ci95": [
+            -4.0,
+            2.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 69.0,
+          "repaired_pct": 69.0,
+          "effect_pp": 0.0,
+          "instance_ci95": [
+            -3.0,
+            3.0
+          ]
+        }
+      ],
+      "shipped_pct": 69.0,
+      "repaired_pct": 69.33333333333334,
+      "effect_pp": 0.3333333333333333,
+      "across_seed_sd_pp": 1.5275252316519465,
+      "instance_ci95": [
+        -2.0,
+        3.0000000000000004
+      ],
+      "seed_ci95": [
+        -1.0,
+        2.0
+      ]
+    },
+    {
+      "model": "xvla",
+      "suite": "libero_spatial",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 72.0,
+          "repaired_pct": 74.0,
+          "effect_pp": 2.0,
+          "instance_ci95": [
+            0.0,
+            5.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 73.0,
+          "repaired_pct": 75.0,
+          "effect_pp": 2.0,
+          "instance_ci95": [
+            -3.0,
+            7.000000000000001
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 74.0,
+          "repaired_pct": 72.0,
+          "effect_pp": -2.0,
+          "instance_ci95": [
+            -6.0,
+            2.0
+          ]
+        }
+      ],
+      "shipped_pct": 73.0,
+      "repaired_pct": 73.66666666666667,
+      "effect_pp": 0.6666666666666666,
+      "across_seed_sd_pp": 2.3094010767585034,
+      "instance_ci95": [
+        -1.3333333333333335,
+        3.0
+      ],
+      "seed_ci95": [
+        -2.0,
+        2.0
+      ]
+    },
+    {
+      "model": "xvla",
+      "suite": "libero_goal",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 44.0,
+          "repaired_pct": 46.0,
+          "effect_pp": 2.0,
+          "instance_ci95": [
+            -2.0,
+            6.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 42.0,
+          "repaired_pct": 47.0,
+          "effect_pp": 5.0,
+          "instance_ci95": [
+            1.0,
+            10.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 45.0,
+          "repaired_pct": 44.0,
+          "effect_pp": -1.0,
+          "instance_ci95": [
+            -5.0,
+            3.0
+          ]
+        }
+      ],
+      "shipped_pct": 43.666666666666664,
+      "repaired_pct": 45.666666666666664,
+      "effect_pp": 2.0,
+      "across_seed_sd_pp": 3.0,
+      "instance_ci95": [
+        -0.3333333333333333,
+        4.666666666666667
+      ],
+      "seed_ci95": [
+        -1.0,
+        5.0
+      ]
+    },
+    {
+      "model": "xvla",
+      "suite": "libero_10",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 65.0,
+          "repaired_pct": 66.0,
+          "effect_pp": 1.0,
+          "instance_ci95": [
+            -4.0,
+            6.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 70.0,
+          "repaired_pct": 68.0,
+          "effect_pp": -2.0,
+          "instance_ci95": [
+            -6.0,
+            2.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 70.0,
+          "repaired_pct": 69.0,
+          "effect_pp": -1.0,
+          "instance_ci95": [
+            -5.0,
+            3.0
+          ]
+        }
+      ],
+      "shipped_pct": 68.33333333333333,
+      "repaired_pct": 67.66666666666666,
+      "effect_pp": -0.6666666666666666,
+      "across_seed_sd_pp": 1.5275252316519465,
+      "instance_ci95": [
+        -4.333333333333333,
+        3.0
+      ],
+      "seed_ci95": [
+        -2.0,
+        1.0
+      ]
+    },
+    {
+      "model": "xvla",
+      "suite": "all",
+      "n_instances": 400,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 62.25000000000001,
+          "repaired_pct": 64.0,
+          "effect_pp": 1.7500000000000002,
+          "instance_ci95": [
+            0.0,
+            3.75
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 63.74999999999999,
+          "repaired_pct": 64.75,
+          "effect_pp": 1.0,
+          "instance_ci95": [
+            -1.0,
+            3.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 64.5,
+          "repaired_pct": 63.5,
+          "effect_pp": -1.0,
+          "instance_ci95": [
+            -3.0,
+            1.0
+          ]
+        }
+      ],
+      "shipped_pct": 63.5,
+      "repaired_pct": 64.08333333333334,
+      "effect_pp": 0.5833333333333334,
+      "across_seed_sd_pp": 1.421560175769332,
+      "instance_ci95": [
+        -0.75,
+        2.0
+      ],
+      "seed_ci95": [
+        -1.0,
+        1.7500000000000002
+      ]
+    },
+    {
+      "model": "evo1",
+      "suite": "libero_object",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 36.0,
+          "repaired_pct": 43.0,
+          "effect_pp": 7.000000000000001,
+          "instance_ci95": [
+            0.0,
+            14.000000000000002
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 39.0,
+          "repaired_pct": 44.0,
+          "effect_pp": 5.0,
+          "instance_ci95": [
+            -2.0,
+            12.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 37.0,
+          "repaired_pct": 42.0,
+          "effect_pp": 5.0,
+          "instance_ci95": [
+            -2.0,
+            12.0
+          ]
+        }
+      ],
+      "shipped_pct": 37.333333333333336,
+      "repaired_pct": 43.0,
+      "effect_pp": 5.666666666666667,
+      "across_seed_sd_pp": 1.154700538379252,
+      "instance_ci95": [
+        0.9999999999999999,
+        10.666666666666666
+      ],
+      "seed_ci95": [
+        5.0,
+        7.000000000000001
+      ]
+    },
+    {
+      "model": "evo1",
+      "suite": "libero_spatial",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 54.0,
+          "repaired_pct": 53.0,
+          "effect_pp": -1.0,
+          "instance_ci95": [
+            -7.000000000000001,
+            5.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 54.0,
+          "repaired_pct": 49.0,
+          "effect_pp": -5.0,
+          "instance_ci95": [
+            -11.0,
+            1.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 51.0,
+          "repaired_pct": 49.0,
+          "effect_pp": -2.0,
+          "instance_ci95": [
+            -8.0,
+            4.0
+          ]
+        }
+      ],
+      "shipped_pct": 53.0,
+      "repaired_pct": 50.33333333333333,
+      "effect_pp": -2.6666666666666665,
+      "across_seed_sd_pp": 2.081665999466133,
+      "instance_ci95": [
+        -7.666666666666666,
+        1.9999999999999998
+      ],
+      "seed_ci95": [
+        -5.0,
+        -1.0
+      ]
+    },
+    {
+      "model": "evo1",
+      "suite": "libero_goal",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 23.0,
+          "repaired_pct": 27.0,
+          "effect_pp": 4.0,
+          "instance_ci95": [
+            1.0,
+            8.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 24.0,
+          "repaired_pct": 23.0,
+          "effect_pp": -1.0,
+          "instance_ci95": [
+            -5.0,
+            2.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 28.000000000000004,
+          "repaired_pct": 28.999999999999996,
+          "effect_pp": 1.0,
+          "instance_ci95": [
+            -4.0,
+            6.0
+          ]
+        }
+      ],
+      "shipped_pct": 25.0,
+      "repaired_pct": 26.333333333333332,
+      "effect_pp": 1.3333333333333333,
+      "across_seed_sd_pp": 2.516611478423583,
+      "instance_ci95": [
+        -0.6666666666666667,
+        3.6666666666666665
+      ],
+      "seed_ci95": [
+        -1.0,
+        4.0
+      ]
+    },
+    {
+      "model": "evo1",
+      "suite": "libero_10",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 49.0,
+          "repaired_pct": 50.0,
+          "effect_pp": 1.0,
+          "instance_ci95": [
+            -4.0,
+            6.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 48.0,
+          "repaired_pct": 48.0,
+          "effect_pp": 0.0,
+          "instance_ci95": [
+            -6.0,
+            6.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 47.0,
+          "repaired_pct": 45.0,
+          "effect_pp": -2.0,
+          "instance_ci95": [
+            -10.0,
+            6.0
+          ]
+        }
+      ],
+      "shipped_pct": 48.0,
+      "repaired_pct": 47.66666666666667,
+      "effect_pp": -0.3333333333333333,
+      "across_seed_sd_pp": 1.5275252316519468,
+      "instance_ci95": [
+        -4.333333333333333,
+        3.6666666666666665
+      ],
+      "seed_ci95": [
+        -2.0,
+        1.0
+      ]
+    },
+    {
+      "model": "evo1",
+      "suite": "all",
+      "n_instances": 400,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 40.5,
+          "repaired_pct": 43.25,
+          "effect_pp": 2.75,
+          "instance_ci95": [
+            0.0,
+            5.506249999999909
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 41.25,
+          "repaired_pct": 41.0,
+          "effect_pp": -0.25,
+          "instance_ci95": [
+            -3.25,
+            2.75
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 40.75,
+          "repaired_pct": 41.25,
+          "effect_pp": 0.5,
+          "instance_ci95": [
+            -3.0,
+            3.75
+          ]
+        }
+      ],
+      "shipped_pct": 40.833333333333336,
+      "repaired_pct": 41.833333333333336,
+      "effect_pp": 1.0,
+      "across_seed_sd_pp": 1.5612494995995996,
+      "instance_ci95": [
+        -1.083333333333333,
+        3.083333333333333
+      ],
+      "seed_ci95": [
+        -0.25,
+        2.75
+      ]
+    },
+    {
+      "model": "oft",
+      "suite": "libero_object",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 69.0,
+          "repaired_pct": 69.0,
+          "effect_pp": 0.0,
+          "instance_ci95": [
+            -7.000000000000001,
+            7.000000000000001
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 70.0,
+          "repaired_pct": 69.0,
+          "effect_pp": -1.0,
+          "instance_ci95": [
+            -8.0,
+            6.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 70.0,
+          "repaired_pct": 70.0,
+          "effect_pp": 0.0,
+          "instance_ci95": [
+            -7.000000000000001,
+            7.000000000000001
+          ]
+        }
+      ],
+      "shipped_pct": 69.66666666666667,
+      "repaired_pct": 69.33333333333334,
+      "effect_pp": -0.3333333333333333,
+      "across_seed_sd_pp": 0.5773502691896258,
+      "instance_ci95": [
+        -7.000000000000001,
+        6.008333333333212
+      ],
+      "seed_ci95": [
+        -1.0,
+        0.0
+      ]
+    },
+    {
+      "model": "oft",
+      "suite": "libero_spatial",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 83.0,
+          "repaired_pct": 85.0,
+          "effect_pp": 2.0,
+          "instance_ci95": [
+            0.0,
+            5.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 83.0,
+          "repaired_pct": 84.0,
+          "effect_pp": 1.0,
+          "instance_ci95": [
+            -2.0,
+            4.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 83.0,
+          "repaired_pct": 85.0,
+          "effect_pp": 2.0,
+          "instance_ci95": [
+            0.0,
+            5.0
+          ]
+        }
+      ],
+      "shipped_pct": 83.0,
+      "repaired_pct": 84.66666666666667,
+      "effect_pp": 1.6666666666666667,
+      "across_seed_sd_pp": 0.5773502691896257,
+      "instance_ci95": [
+        -0.6666666666666666,
+        5.0
+      ],
+      "seed_ci95": [
+        1.0,
+        2.0
+      ]
+    },
+    {
+      "model": "oft",
+      "suite": "libero_goal",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 44.0,
+          "repaired_pct": 46.0,
+          "effect_pp": 2.0,
+          "instance_ci95": [
+            -3.0,
+            7.000000000000001
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 44.0,
+          "repaired_pct": 46.0,
+          "effect_pp": 2.0,
+          "instance_ci95": [
+            -3.0,
+            7.000000000000001
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 44.0,
+          "repaired_pct": 46.0,
+          "effect_pp": 2.0,
+          "instance_ci95": [
+            -3.0,
+            7.000000000000001
+          ]
+        }
+      ],
+      "shipped_pct": 44.0,
+      "repaired_pct": 46.0,
+      "effect_pp": 2.0,
+      "across_seed_sd_pp": 0.0,
+      "instance_ci95": [
+        -3.0,
+        7.000000000000001
+      ],
+      "seed_ci95": [
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "model": "oft",
+      "suite": "libero_10",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 69.0,
+          "repaired_pct": 76.0,
+          "effect_pp": 7.000000000000001,
+          "instance_ci95": [
+            0.0,
+            15.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 69.0,
+          "repaired_pct": 76.0,
+          "effect_pp": 7.000000000000001,
+          "instance_ci95": [
+            0.0,
+            15.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 70.0,
+          "repaired_pct": 77.0,
+          "effect_pp": 7.000000000000001,
+          "instance_ci95": [
+            -1.0,
+            15.0
+          ]
+        }
+      ],
+      "shipped_pct": 69.33333333333334,
+      "repaired_pct": 76.33333333333333,
+      "effect_pp": 7.000000000000001,
+      "across_seed_sd_pp": 0.0,
+      "instance_ci95": [
+        -0.3333333333333335,
+        14.666666666666666
+      ],
+      "seed_ci95": [
+        7.000000000000001,
+        7.000000000000001
+      ]
+    },
+    {
+      "model": "oft",
+      "suite": "all",
+      "n_instances": 400,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 66.25,
+          "repaired_pct": 69.0,
+          "effect_pp": 2.75,
+          "instance_ci95": [
+            -0.25,
+            5.75
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 66.5,
+          "repaired_pct": 68.75,
+          "effect_pp": 2.25,
+          "instance_ci95": [
+            -0.75,
+            5.25
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 66.75,
+          "repaired_pct": 69.5,
+          "effect_pp": 2.75,
+          "instance_ci95": [
+            -0.25,
+            5.75
+          ]
+        }
+      ],
+      "shipped_pct": 66.5,
+      "repaired_pct": 69.08333333333333,
+      "effect_pp": 2.5833333333333335,
+      "across_seed_sd_pp": 0.2886751345948129,
+      "instance_ci95": [
+        -0.25,
+        5.5
+      ],
+      "seed_ci95": [
+        2.25,
+        2.75
+      ]
+    },
+    {
+      "model": "oftplus_sii",
+      "suite": "libero_object",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 83.0,
+          "repaired_pct": 81.0,
+          "effect_pp": -2.0,
+          "instance_ci95": [
+            -6.0,
+            2.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 83.0,
+          "repaired_pct": 81.0,
+          "effect_pp": -2.0,
+          "instance_ci95": [
+            -6.0,
+            2.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 83.0,
+          "repaired_pct": 81.0,
+          "effect_pp": -2.0,
+          "instance_ci95": [
+            -6.0,
+            2.0
+          ]
+        }
+      ],
+      "shipped_pct": 83.0,
+      "repaired_pct": 81.0,
+      "effect_pp": -2.0,
+      "across_seed_sd_pp": 0.0,
+      "instance_ci95": [
+        -6.0,
+        2.0
+      ],
+      "seed_ci95": [
+        -2.0,
+        -2.0
+      ]
+    },
+    {
+      "model": "oftplus_sii",
+      "suite": "libero_spatial",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 86.0,
+          "repaired_pct": 88.0,
+          "effect_pp": 2.0,
+          "instance_ci95": [
+            -2.0,
+            6.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 85.0,
+          "repaired_pct": 88.0,
+          "effect_pp": 3.0,
+          "instance_ci95": [
+            -1.0,
+            8.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 86.0,
+          "repaired_pct": 88.0,
+          "effect_pp": 2.0,
+          "instance_ci95": [
+            -2.0,
+            6.0
+          ]
+        }
+      ],
+      "shipped_pct": 85.66666666666667,
+      "repaired_pct": 88.0,
+      "effect_pp": 2.3333333333333335,
+      "across_seed_sd_pp": 0.5773502691896258,
+      "instance_ci95": [
+        -1.3333333333333335,
+        6.333333333333332
+      ],
+      "seed_ci95": [
+        2.0,
+        3.0
+      ]
+    },
+    {
+      "model": "oftplus_sii",
+      "suite": "libero_goal",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 41.0,
+          "repaired_pct": 40.0,
+          "effect_pp": -1.0,
+          "instance_ci95": [
+            -5.0,
+            2.0
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 41.0,
+          "repaired_pct": 39.0,
+          "effect_pp": -2.0,
+          "instance_ci95": [
+            -6.0,
+            2.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 41.0,
+          "repaired_pct": 40.0,
+          "effect_pp": -1.0,
+          "instance_ci95": [
+            -5.0,
+            2.0
+          ]
+        }
+      ],
+      "shipped_pct": 41.0,
+      "repaired_pct": 39.666666666666664,
+      "effect_pp": -1.3333333333333333,
+      "across_seed_sd_pp": 0.5773502691896257,
+      "instance_ci95": [
+        -5.0,
+        2.0
+      ],
+      "seed_ci95": [
+        -2.0,
+        -1.0
+      ]
+    },
+    {
+      "model": "oftplus_sii",
+      "suite": "libero_10",
+      "n_instances": 100,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 83.0,
+          "repaired_pct": 85.0,
+          "effect_pp": 2.0,
+          "instance_ci95": [
+            -3.0,
+            7.000000000000001
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 83.0,
+          "repaired_pct": 84.0,
+          "effect_pp": 1.0,
+          "instance_ci95": [
+            -4.0,
+            6.0
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 83.0,
+          "repaired_pct": 84.0,
+          "effect_pp": 1.0,
+          "instance_ci95": [
+            -4.0,
+            6.0
+          ]
+        }
+      ],
+      "shipped_pct": 83.0,
+      "repaired_pct": 84.33333333333334,
+      "effect_pp": 1.3333333333333333,
+      "across_seed_sd_pp": 0.5773502691896257,
+      "instance_ci95": [
+        -3.3333333333333335,
+        6.333333333333334
+      ],
+      "seed_ci95": [
+        1.0,
+        2.0
+      ]
+    },
+    {
+      "model": "oftplus_sii",
+      "suite": "all",
+      "n_instances": 400,
+      "per_seed": [
+        {
+          "seed": 101,
+          "shipped_pct": 73.25,
+          "repaired_pct": 73.5,
+          "effect_pp": 0.25,
+          "instance_ci95": [
+            -1.7500000000000002,
+            2.25
+          ]
+        },
+        {
+          "seed": 202,
+          "shipped_pct": 73.0,
+          "repaired_pct": 73.0,
+          "effect_pp": 0.0,
+          "instance_ci95": [
+            -2.25,
+            2.25
+          ]
+        },
+        {
+          "seed": 303,
+          "shipped_pct": 73.25,
+          "repaired_pct": 73.25,
+          "effect_pp": 0.0,
+          "instance_ci95": [
+            -2.0,
+            2.0
+          ]
+        }
+      ],
+      "shipped_pct": 73.16666666666667,
+      "repaired_pct": 73.25,
+      "effect_pp": 0.08333333333333333,
+      "across_seed_sd_pp": 0.14433756729740646,
+      "instance_ci95": [
+        -1.9166666666666665,
+        2.1666666666666665
+      ],
+      "seed_ci95": [
+        0.0,
+        0.25
+      ]
+    }
+  ],
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 20260924,
+    "instances": "paired across conditions and seeds, stratified by suite",
+    "seeds": "paired across conditions, roster fixed"
+  }
+}

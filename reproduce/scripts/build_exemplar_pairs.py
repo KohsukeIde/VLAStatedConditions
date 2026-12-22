@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+"""Three named LIBERO-Object pairs for the opening of the comparison section.
+
+Section 3.4 used to open with a null-model noise floor, so a reader met the residual of a
+common-offset model before meeting a single comparison it was about. The section now opens with
+pairs, and these are the pairs. Each is selected from data/ordering_map.json by a rule stated here
+rather than chosen by eye, so the prose moves with the record if the record changes.
+
+  reversal      the supported reversal with the largest |K| on Object
+  margin        the largest |K| among pairs whose order is resolved and unchanged
+  stable        among pairs resolved in both conditions with an unresolved K, the widest margin
+
+A pair is resolved when its interval excludes zero, and a supported reversal is a resolved order in
+both conditions with opposite sign, which is the definition the section states. Writes
+tables/exemplar_pairs.tex.
+"""
+import json
+from pathlib import Path
+
+ROOT = Path(__import__("os").environ["REPRODUCE_OUT"])
+SUITE = "libero_object"
+SHOW = {"pi0": r"$\piz$", "pi05": r"$\pif$", "smolvla": "SmolVLA", "smolvla_plus": "SmolVLA-LP",
+        "vlajepa": "VLA-JEPA", "xvla": "X-VLA", "evo1": "EVO-1", "molmoact2": "MolmoAct2",
+        "oft": "OpenVLA-OFT", "oftplus_sii": r"OpenVLA-OFT-LP"}
+
+
+def leader(pair, cond):
+    """Which of the two policies is ahead in this condition, and by how many points."""
+    i, j = pair["names"]
+    d = pair[cond]["point"]
+    return (i, d) if d > 0 else (j, -d)
+
+
+def signed(pair):
+    """The ordered-pair quantities, with the orientation fixed and stated.
+
+    The pair is oriented as the record stores it, i minus j, so D(0), D(1) and K are all differences
+    in the same direction and K = D(1) - D(0) holds as an identity. An earlier version printed the
+    magnitude of K beside the signed interval, which put a positive point estimate next to two
+    negative endpoints. If the orientation is ever flipped, the interval has to flip with it: [L, U]
+    becomes [-U, -L].
+    """
+    d0, d1 = pair["shipped"]["point"], pair["repaired"]["point"]
+    k = pair["K"]["point"]
+    if abs((d1 - d0) - k) > 0.15:
+        raise SystemExit("%s: K=%.2f but D(1)-D(0)=%.2f; the record is not self-consistent"
+                         % ("|".join(pair["names"]), k, d1 - d0))
+    return d0, d1, k
+
+
+def main():
+    rec = json.loads((ROOT / "data" / "ordering_map.json").read_text())
+    pairs = []
+    for key, v in rec["pairs"][SUITE].items():
+        i, j = key.split("|")
+        if i not in SHOW or j not in SHOW:
+            raise SystemExit("no display name for %s or %s" % (i, j))
+        v = dict(v)
+        v["names"] = (i, j)
+        pairs.append(v)
+    if not pairs:
+        raise SystemExit("no pairs on %s" % SUITE)
+
+    def resolved(p, cond):
+        return p[cond]["state"] in ("i>j", "j>i")
+
+    revs = [p for p in pairs if p["reversal"]]
+    if not revs:
+        raise SystemExit("no supported reversal on %s; the section's opening claim does not hold")
+    rev = max(revs, key=lambda p: abs(p["K"]["point"]))
+
+    movers = [p for p in pairs if not p["reversal"] and p["K"]["state"] != "unresolved"
+              and resolved(p, "shipped") and resolved(p, "repaired")]
+    if not movers:
+        raise SystemExit("no pair with a resolved margin change and an unchanged order")
+    mov = max(movers, key=lambda p: abs(p["K"]["point"]))
+
+    stills = [p for p in pairs if p["K"]["state"] == "unresolved"
+              and resolved(p, "shipped") and resolved(p, "repaired")]
+    if not stills:
+        raise SystemExit("no pair whose order is resolved in both conditions with an unresolved K")
+    still = max(stills, key=lambda p: abs(p["shipped"]["point"]))
+
+    out = []
+    for tag, p in (("Rev", rev), ("Mov", mov), ("Still", still)):
+        a, b = p["names"]
+        sl, sd = leader(p, "shipped")
+        rl, rd = leader(p, "repaired")
+        d0, d1, k = signed(p)
+        out += [
+            r"\newcommand{\Pair%sA}{%s}" % (tag, SHOW[a]),
+            r"\newcommand{\Pair%sB}{%s}" % (tag, SHOW[b]),
+            r"\newcommand{\Pair%sShippedLead}{%s}" % (tag, SHOW[sl]),
+            r"\newcommand{\Pair%sShipped}{%.1f}" % (tag, sd),
+            r"\newcommand{\Pair%sRepairedLead}{%s}" % (tag, SHOW[rl]),
+            r"\newcommand{\Pair%sRepaired}{%.1f}" % (tag, rd),
+            r"\newcommand{\Pair%sDBefore}{%+.1f}" % (tag, d0),
+            r"\newcommand{\Pair%sDAfter}{%+.1f}" % (tag, d1),
+            r"\newcommand{\Pair%sK}{%+.1f}" % (tag, k),
+            r"\newcommand{\Pair%sKLo}{%+.1f}" % (tag, p["K"]["lo"]),
+            r"\newcommand{\Pair%sKHi}{%+.1f}" % (tag, p["K"]["hi"]),
+        ]
+        print("%-6s %-12s %-12s shipped %s +%.1f, repaired %s +%.1f, K %.1f [%.1f, %.1f]"
+              % (tag, a, b, sl, sd, rl, rd, p["K"]["point"], p["K"]["lo"], p["K"]["hi"]))
+    (ROOT / "tables" / "exemplar_pairs.tex").write_text(
+        "%% Generated by scripts/build_exemplar_pairs.py from data/ordering_map.json (%s).\n"
+        % SUITE + "\n".join(out) + "\n")
+
+
+if __name__ == "__main__":
+    main()

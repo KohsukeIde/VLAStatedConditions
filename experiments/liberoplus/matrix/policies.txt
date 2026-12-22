@@ -1,0 +1,14 @@
+# label  checkpoint  backbone  [rename_map_json]
+# checkpoint: a checkpoint directory, relative to WORK_ROOT (these are the names that
+# setup/checkpoints/fetch_checkpoints.sh creates) or absolute; passed to --policy.path.
+# backbone selects the camera-key rename map in ../eval/rename_maps.json ("-" = none looked up
+# there); a fourth column, when present, is an explicit rename map and overrides the backbone
+# lookup (used for molmoact2 below).
+pi0 ckpts/pi0 pi0
+pi05 ckpts/pi05 pi05
+smolvla ckpts/smolvla smolvla
+smolvla_plus ckpts/smolvla_plus smolvla
+vlajepa ckpts/vlajepa vla_jepa
+molmoact2 ckpts/molmoact2 - {"observation.images.image2": "observation.images.wrist_image"}
+xvla ckpts/xvla -
+evo1 ckpts/evo1 -

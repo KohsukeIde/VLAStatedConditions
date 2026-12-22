@@ -1,0 +1,11 @@
+{
+  "import_horizon_curve.py": [
+    "data/pinned/B2_aggregate_e0_format.json"
+  ],
+  "import_suffix_curve.py": [
+    "data/pinned/B3_aggregate_suffix_format.json"
+  ],
+  "build_suffix_zero_control.py": [
+    "data/pinned/B3_aggregate_suffix_format.json"
+  ]
+}

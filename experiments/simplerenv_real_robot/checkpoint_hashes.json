@@ -1,0 +1,33 @@
+{
+ "artifact_tree_hash_algorithm": "lc-all-c-find-L-dot-type-f-print0-sort-z-sha256sum-sha256sum-v2",
+ "artifact_tree_hashes": {
+  "octo_snapshot": "9eba3bb7c350ac8d6d5104b9e706afc8e96aa6e22d6e4752e18c788445447fbc",
+  "t5_snapshot": "b2fd3801af56cd75348485071f100f2004345d07d8dd58a5644cc18328616fa6",
+  "tfhub_use_langembed": "d8a7ebbd6dc7c41bf0a2d30229742e858c87dad799cb7836c5eabdb6f19c5af9"
+ },
+ "checkpoint_tree_hash_algorithm": "lc-all-c-find-dot-type-f-print0-sort-z-sha256sum-sha256sum-v2",
+ "description": "SHA256 of the checkpoint trees, snapshot trees and controller sources used in the experiment; run_episodes.py --verify-checkpoints compares against them.",
+ "octo_hf_snapshot": {
+  "repo_id": "rail-berkeley/octo-base",
+  "revision": "39d6c88fdbbcf6f841481a7d732f68c612d04609"
+ },
+ "policy_hash_sources": {
+  "octo_base": "simpler_env/policies/octo/octo_model.py at the pinned SimplerEnv commit",
+  "rt1_*": "simpler_env/policies/rt1/rt1_model.py at the pinned SimplerEnv commit",
+  "scripted_reference": "reference/scripted_reference.py"
+ },
+ "policy_hashes": {
+  "octo_base": "240d6c2311fe1cf313d871b191d567fdb89584a5674195165eafdfde2aa37ddb",
+  "rt1_15pct": "819ef90dd7edaf25fa23709f65b8a276ee162b8aaf95a220948a10003289ae34",
+  "rt1_begin": "819ef90dd7edaf25fa23709f65b8a276ee162b8aaf95a220948a10003289ae34",
+  "rt1_converged": "819ef90dd7edaf25fa23709f65b8a276ee162b8aaf95a220948a10003289ae34",
+  "rt1_x": "819ef90dd7edaf25fa23709f65b8a276ee162b8aaf95a220948a10003289ae34",
+  "scripted_reference": "09cbae668afaffc6b0d0a60c7698763f2653505c660dba43487ec09c318b27bd"
+ },
+ "rt1_checkpoint_tree_hashes": {
+  "rt_1_tf_trained_for_000001120": "1a5f5dfbfffb7dff30b8f67c46b0c812773fbf2559addfbdaf029d73b4b5b4a1",
+  "rt_1_tf_trained_for_000058240": "e28fb535593623eb385c64062bcf32474a3ef3e1679ffe4d60ea9eb3dfae5987",
+  "rt_1_tf_trained_for_000400120": "28f8acbe74d9ccf3dad436e9db60e3a973ff27e15fd770060ba6af882487fbb7",
+  "rt_1_x_tf_trained_for_002272480_step": "fdd4675b0213b4b4b0e88637870bf70eb6d78112fdc2289c0e8f0413a9a40831"
+ }
+}
