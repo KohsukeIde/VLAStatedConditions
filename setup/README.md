@@ -43,4 +43,6 @@ The fetch scripts pin each repository to the Hub commit the study evaluated (fir
 | X-VLA (SimplerEnv) | `2toINF/X-VLA-WidowX`, `2toINF/X-VLA-Google-Robot` | `8d7ea1aaa948`, `afaad7ac52e4` |
 | DB-CogACT (SimplerEnv) | `Dexmal/simpler-db-cogact` | `32885fa2b214` |
 
+The π0 row is LeRobot's release, not the official OpenPI π0 weights. The converted OpenPI weights in its parent repository, `lerobot/pi0_libero_base`, were replaced by a LeRobot training run on 2025-09-12 (commit `63d287bd`), and users report that LeRobot's fine-tuned π0 makes little use of the camera images ([huggingface/lerobot#3591](https://github.com/huggingface/lerobot/issues/3591)). Our π0 results describe this checkpoint.
+
 Each model runs with the configuration it is distributed with, except for the executed horizon where a study sets it. X-VLA runs with `--env.control_mode=absolute`, and both SmolVLA models use the camera-key map in `experiments/liberoplus/eval/rename_maps.json`. In the LeRobot 0.5.2 environment, π0 and π0.5 load the PaliGemma tokenizer from `Shangy/extracted_paligemma_pi05`; the fetch script sets this in their preprocessor configuration. In the LeRobot 0.6.0 environment they load `google/paligemma-3b-pt-224`, which requires `huggingface-cli login` with access to that repository.
